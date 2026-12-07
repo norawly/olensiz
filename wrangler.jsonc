@@ -1,0 +1,45 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "olensiz",
+  "account_id": "a16f57ac4758b24e6a5e346dc0f8079a",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-28",
+  "workers_dev": false,
+  "routes": [{"pattern":"olensiz.zhengisbay.com/*","zone_name":"zhengisbay.com"}],
+  "preview_urls": false,
+  "assets": {
+    "directory": "./.dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api", "/api/*"],
+    "html_handling": "none",
+    "not_found_handling": "404-page"
+  },
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "olensiz-rankings",
+    // Production D1; staging has a separate database below.
+    "database_id": "9ac57577-201b-4861-9c8c-596698e82385",
+    "migrations_dir": "worker/migrations"
+  }],
+  "ratelimits": [
+    { "name": "READ_RATE", "namespace_id": "401", "simple": { "limit": 80, "period": 60 } },
+    { "name": "WRITE_RATE", "namespace_id": "402", "simple": { "limit": 20, "period": 60 } },
+    { "name": "PLAYER_RATE", "namespace_id": "403", "simple": { "limit": 10, "period": 60 } }
+  ],
+  "env": {
+    "staging": {
+      "name": "olensiz-staging",
+      "routes": [],
+      "workers_dev": true,
+      "preview_urls": false,
+      "d1_databases": [{"binding":"DB","database_name":"olensiz-rankings-staging","database_id":"d7b09a16-e318-45cd-9d32-7ea8150c3b20","migrations_dir":"worker/migrations"}],
+      "ratelimits": [
+        {"name":"READ_RATE","namespace_id":"411","simple":{"limit":80,"period":60}},
+        {"name":"WRITE_RATE","namespace_id":"412","simple":{"limit":20,"period":60}},
+        {"name":"PLAYER_RATE","namespace_id":"413","simple":{"limit":10,"period":60}}
+      ]
+    }
+  },
+  "triggers": { "crons": ["0 * * * *"] },
+  "observability": { "enabled": false }
+}

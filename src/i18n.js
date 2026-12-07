@@ -70,7 +70,7 @@ export function urlLocale() {
 export async function loadStrings(
   loc = urlLocale() || savedLocale() || CONFIG.DEFAULT_LOCALE
 ) {
-  const res = await fetch(`i18n/${loc}.json`);
+  const res = await fetch(new URL(`../i18n/${loc}.json`, import.meta.url));
   if (!res.ok) throw new Error(`i18n: не удалось загрузить ${loc}.json`);
   strings = await res.json();
   current = loc;

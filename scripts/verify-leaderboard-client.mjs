@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import {submitScore} from '../src/leaderboard.js';
+let calls=0, release;
+globalThis.fetch=()=>{calls++;return new Promise(r=>release=r)};
+const a=submitScore('same-game','Nurali',[]);
+const b=submitScore('same-game','Changed',[]);
+assert.equal(a,b);assert.equal(calls,1);
+release(Response.json({ok:true,score:100,nick:'Nurali'}));
+assert.equal((await a).nick,'Nurali');
+await submitScore('same-game','Again',[]);assert.equal(calls,1);
+globalThis.fetch=async()=>{calls++;return Response.json({ok:false,error:'rate-limited',retryAfterMs:10000},{status:429})};
+await assert.rejects(submitScore('retry-game','Nurali',[]),e=>e.retryAfterMs===10000);
+globalThis.fetch=async()=>{calls++;return Response.json({ok:true,score:100})};
+await submitScore('retry-game','Nurali',[]);assert.equal(calls,3);
+console.log('Client: pending/success deduplication and retry after rejected request passed.');

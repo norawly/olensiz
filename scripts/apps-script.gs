@@ -35,6 +35,9 @@
 /** Имя листа, куда пишутся результаты. Создастся автоматически. */
 var SHEET_NAME = 'scores';
 
+/** Bound JSON parsing work; Apps Script still receives the HTTP body first. */
+var MAX_BODY_CHARS = 8192;
+
 /** Теоретический максимум за партию. Должен совпадать с MAX_GAME_SCORE
  *  в src/scoring.js (5 раундов × 4050). Всё выше — отбрасываем. */
 var MAX_GAME_SCORE = 20250;
@@ -127,9 +130,11 @@ function doPost(e) {
   }
 
   try {
-    if (!e || !e.postData || !e.postData.contents) {
+    if (!e || !e.postData || typeof e.postData.contents !== 'string' || !e.postData.contents) {
       return json({ ok: false, error: 'empty-body' });
     }
+
+    if (e.postData.contents.length > MAX_BODY_CHARS) return json({ ok: false, error: 'body-too-large' });
 
     var body;
     try {
@@ -138,13 +143,15 @@ function doPost(e) {
       return json({ ok: false, error: 'bad-json' });
     }
 
+    if (!body || typeof body !== 'object' || Array.isArray(body)) return json({ ok: false, error: 'invalid-body' });
     if (body.action !== 'submit') return json({ ok: false, error: 'unknown-action' });
 
     var check = validate(body);
     if (!check.ok) return json(check);
+    if (check.score === 0) return json({ ok: true, saved: false, reason: 'zero-score', score: 0 });
 
     var sheet = getSheet();
-    var sessionHash = String(body.sessionHash || '').slice(0, 64);
+    var sessionHash = check.session;
 
     var tail = scanTail(sheet, sessionHash);
     if (tail.today >= MAX_ROWS_PER_DAY) return json({ ok: false, error: 'daily-limit' });
@@ -156,19 +163,19 @@ function doPost(e) {
       if (ageSec < RATE_LIMIT_SECONDS) return json({ ok: false, error: 'rate-limited' });
     }
 
-    var slice = normalizeSlice(body.slice);
+    var slice = check.slice;
     var nick = check.nick;
     if (!nick) nick = nextGuestName(sheet);   // не подписался — станет Qonaq N
 
     sheet.appendRow([
       new Date(),                // A. время записи на сервере (авторитетное)
-      nick,                      // B. ник (санитизированный)
+      literalSheetText(nick),     // B. literal text; no spreadsheet interpretation
       check.score,               // C. общий счёт
-      check.roundsText,          // D. разбивка по раундам
-      sessionHash,               // E. хэш сессии
-      String(body.date || ''),   // F. время по часам клиента (справочно)
-      String(body.v || ''),      // G. версия клиента
-      slice                      // H. срез: категория|режим|возраст
+      literalSheetText(check.roundsText), // D. typed round summary
+      literalSheetText(sessionHash), // E. client session identifier
+      literalSheetText(check.clientDate), // F. normalized optional client timestamp
+      literalSheetText(check.version), // G. bounded client version
+      literalSheetText(slice)    // H. validated category/mode/age
     ]);
 
     var places = placesOf(check.score, slice);
@@ -191,7 +198,44 @@ function doPost(e) {
 /* Валидация — единственная настоящая защита в системе                    */
 /* ====================================================================== */
 
+function literalSheetText(value) {
+  var s = String(value == null ? '' : value);
+  return /^[\s]*[=+\-@]/.test(s) ? "'" + s : s;
+}
+
+function requestSlice(value) {
+  if (typeof value !== 'string' || value.length > 120) return null;
+  var parts = value.split('|');
+  if (parts.length !== 3 || !/^(random|g:[a-z0-9_-]+(?:\+[a-z0-9_-]+)*)$/.test(parts[0])
+    || !Object.prototype.hasOwnProperty.call(MODES, parts[1])
+    || ['family', '18plus', 'both'].indexOf(parts[2]) === -1) return null;
+  return value;
+}
+
 function validate(body) {
+  if (!body || typeof body !== 'object' || Array.isArray(body)) return { ok: false, error: 'invalid-body' };
+  var slice = requestSlice(body.slice);
+  if (!slice) return { ok: false, error: 'bad-slice' };
+  if (typeof body.sessionHash !== 'string' || !/^[a-zA-Z0-9._-]{1,64}$/.test(body.sessionHash)) {
+    return { ok: false, error: 'bad-session' };
+  }
+  var clientDate = '';
+  if (body.date != null && body.date !== '') {
+    if (typeof body.date !== 'string' || body.date.length > 40
+      || !/^\d{4}-\d{2}-\d{2}T/.test(body.date) || !isFinite(Date.parse(body.date))) {
+      return { ok: false, error: 'bad-client-date' };
+    }
+    clientDate = new Date(body.date).toISOString();
+  }
+  var version = '';
+  if (body.v != null && body.v !== '') {
+    if ((typeof body.v !== 'number' && typeof body.v !== 'string') || !/^\d{1,4}$/.test(String(body.v))) {
+      return { ok: false, error: 'bad-version' };
+    }
+    version = String(body.v);
+  }
+  if (body.nick != null && typeof body.nick !== 'string') return { ok: false, error: 'nick-invalid' };
+
   // Пустой ник допустим: игрок не обязан подписываться, ему выдадут «Qonaq N».
   var nick = sanitizeNick(body.nick);
   if (nick.length === 1) return { ok: false, error: 'nick-too-short' };
@@ -204,12 +248,15 @@ function validate(body) {
   if (score > MAX_GAME_SCORE) return { ok: false, error: 'impossible-score' };
 
   var rounds = body.rounds;
-  if (!rounds || rounds.length !== ROUNDS) return { ok: false, error: 'bad-rounds' };
+  if (!Array.isArray(rounds) || rounds.length !== ROUNDS) return { ok: false, error: 'bad-rounds' };
 
   var sum = 0;
   var parts = [];
   for (var i = 0; i < rounds.length; i++) {
-    var r = rounds[i] || {};
+    var r = rounds[i];
+    if (!r || typeof r !== 'object' || Array.isArray(r)) return { ok: false, error: 'bad-rounds' };
+    if (r.level !== i + 1) return { ok: false, error: 'bad-round-level' };
+    if (typeof r.solved !== 'boolean') return { ok: false, error: 'bad-round-solved' };
     var p = r.points;
     if (typeof p !== 'number' || !isFinite(p) || p !== Math.floor(p)) {
       return { ok: false, error: 'bad-round-points' };
@@ -217,9 +264,9 @@ function validate(body) {
     if (p < 0 || p > MAX_ROUND_SCORE) return { ok: false, error: 'impossible-round' };
 
     var step = r.step;
-    if (typeof step !== 'number' || step < 1 || step > 6) return { ok: false, error: 'bad-step' };
+    if (typeof step !== 'number' || step !== Math.floor(step) || step < 1 || step > 6) return { ok: false, error: 'bad-step' };
     // Раунд не может стоить больше потолка своей ступени в своём режиме.
-    if (p > maxForStep(step, body.slice)) return { ok: false, error: 'round-exceeds-step-cap' };
+    if (p > maxForStep(step, slice)) return { ok: false, error: 'round-exceeds-step-cap' };
     // Непойманный раунд обязан быть нулевым.
     if (r.solved === false && p !== 0) return { ok: false, error: 'unsolved-with-points' };
 
@@ -228,7 +275,8 @@ function validate(body) {
   }
 
   if (sum !== score) return { ok: false, error: 'sum-mismatch' };
-  return { ok: true, nick: nick, score: score, roundsText: parts.join(' | ') };
+  return { ok: true, nick: nick, score: score, roundsText: parts.join(' | '),
+    session: body.sessionHash, slice: slice, clientDate: clientDate, version: version };
 }
 
 /**
@@ -252,7 +300,7 @@ function maxForStep(step, slice) {
 
 function modeOfSlice(slice) {
   var parts = String(slice || '').split('|');
-  return MODES[parts[1]] ? parts[1] : null;
+  return Object.prototype.hasOwnProperty.call(MODES, parts[1]) ? parts[1] : null;
 }
 
 /**
@@ -264,7 +312,7 @@ function normalizeSlice(raw) {
   s = s.replace(/[^a-z0-9+|:_-]/gi, '');
   var parts = s.split('|');
   var cat = parts[0] || 'random';
-  var mode = MODES[parts[1]] ? parts[1] : 'normal';
+  var mode = Object.prototype.hasOwnProperty.call(MODES, parts[1]) ? parts[1] : 'normal';
   var age = (parts[2] === '18plus' || parts[2] === 'both') ? parts[2] : 'family';
   return cat + '|' + mode + '|' + age;
 }
@@ -378,7 +426,7 @@ function readBoards(limit, slice) {
   for (var i = 0; i < values.length; i++) {
     var score = Number(values[i][2]);
     // мусор в таблице (ручные правки, старые версии) просто пропускаем
-    if (!isFinite(score) || score < 0 || score > MAX_GAME_SCORE) continue;
+    if (!isFinite(score) || score <= 0 || score > MAX_GAME_SCORE) continue;
 
     // Записи до появления срезов считаем обычным Random — иначе они
     // потерялись бы совсем.
@@ -467,10 +515,10 @@ function testEndpoints() {
 
   var good = [
     { level: 1, step: 1, points: 1250, solved: true },
-    { level: 2, step: 7, points: 0, solved: false },
-    { level: 3, step: 7, points: 0, solved: false },
-    { level: 4, step: 7, points: 0, solved: false },
-    { level: 5, step: 7, points: 0, solved: false }
+    { level: 2, step: 6, points: 0, solved: false },
+    { level: 3, step: 6, points: 0, solved: false },
+    { level: 4, step: 6, points: 0, solved: false },
+    { level: 5, step: 6, points: 0, solved: false }
   ];
 
   // 1. Честная запись — должно быть ok:true

@@ -4,15 +4,8 @@
  */
 
 export const CONFIG = {
-  /**
-   * URL Google Apps Script Web App для лидербордов.
-   * ПУСТАЯ СТРОКА = лидерборды полностью выключены, игра работает как обычно
-   * и не делает ни одного сетевого запроса к ним.
-   * Как получить URL — см. SETUP.md.
-   *
-   * Пример: 'https://script.google.com/macros/s/AKfycb.../exec'
-   */
-  LEADERBOARD_ENDPOINT: 'https://script.google.com/macros/s/AKfycbwAIgOrpKeIRzlZBdxPCgztyixs5loj2N3yWGN8HwZ8MrEiSGs0NifMj6K1Sa4rAcPz/exec',
+  /** API того же домена, обслуживается Cloudflare Worker. */
+  LEADERBOARD_ENDPOINT: '/api/v1',
 
   /** Сколько строк показывать в компактной таблице на стартовом экране. */
   LEADERBOARD_PREVIEW_N: 7,
@@ -25,7 +18,7 @@ export const CONFIG = {
   LOCALES: ['kk', 'ru'],
 
   /** Путь к собранному каталогу (scripts/build-catalog.mjs). */
-  CATALOG_URL: 'data/tracks.json',
+  CATALOG_URL: new URL('../data/tracks.json', import.meta.url).href,
 
   /**
    * Сколько вариантов показывать в выпадающем списке поиска.
@@ -51,11 +44,6 @@ export const CONFIG = {
   MODE_KEY: 'olensiz:mode',
   /** Возраст и жанры: человек не должен настраивать игру заново после F5. */
   FILTERS_KEY: 'olensiz:filters',
-  /** Сохранённые таблицы рекордов — чтобы они были на экране сразу. */
-  BOARDS_KEY: 'olensiz:boards:v1',
-  /** Сколько считать сохранённые таблицы свежими (мс). */
-  BOARDS_TTL_MS: 6 * 60 * 60 * 1000,
-
   /** Публичная ссылка на игру — подставляется в текст шеринга. */
   SHARE_URL: 'https://olensiz.zhengisbay.com',
 };

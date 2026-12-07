@@ -1,0 +1,5616 @@
+{
+ "sources": [
+  "https://music.apple.com/kz/playlist/pop-wave-kazakhstan/pl.7130c8d8257449f7a85cb3e8ff5a6c1d",
+  "https://www.youtube.com/channel/UCj9nsxTXTCiVWhh2Ruj5F6Q"
+ ],
+ "excludeArtists": [
+  "skryptonite",
+  "jah-khalib",
+  "bakr",
+  "zoloto",
+  "truwer",
+  "niman",
+  "104",
+  "ghetto-dogs",
+  "turan",
+  "lucaveros",
+  "imanbek",
+  "whole-lotta-swag",
+  "raida",
+  "maslo-chernogo-tmina",
+  "captown",
+  "motor-roller",
+  "adaptatsiya",
+  "mona-songz",
+  "nazima",
+  "abdr"
+ ],
+ "excludeTracks": [
+  {
+   "id": "1533785310",
+   "title": "5000",
+   "artist": "Ирина Кайратовна",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1617842180",
+   "title": "Майк, кроссовки",
+   "artist": "Ирина Кайратовна",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1771888881",
+   "title": "ВСЕМ САЛАМ!",
+   "artist": "Ирина Кайратовна",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1482628766",
+   "title": "Беги",
+   "artist": "Ирина Кайратовна",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1510041291",
+   "title": "Сиди дома",
+   "artist": "Ирина Кайратовна",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1533785782",
+   "title": "Молодёжь",
+   "artist": "Ирина Кайратовна",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1768734618",
+   "title": "30 не аут",
+   "artist": "Ирина Кайратовна",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1686192897",
+   "title": "Любовь настала",
+   "artist": "Roza Rymbaeva",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1625583433",
+   "title": "Как прежде мы с тобой",
+   "artist": "Roza Rymbaeva & Арай",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1625583444",
+   "title": "С тобою, музыка",
+   "artist": "Roza Rymbaeva & Арай",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1625583438",
+   "title": "Мой дворик",
+   "artist": "Roza Rymbaeva & Арай",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1586636481",
+   "title": "Я не твой",
+   "artist": "A'Studio",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1586634871",
+   "title": "Джулия",
+   "artist": "A'Studio",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1599072177",
+   "title": "Мосты",
+   "artist": "A'Studio & M'Dee",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1535968382",
+   "title": "Се ля ви",
+   "artist": "A'Studio",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1559103819",
+   "title": "Улетаю",
+   "artist": "A'Studio",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1535533695",
+   "title": "Тик-так",
+   "artist": "A'Studio",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1579543275",
+   "title": "Так же как все",
+   "artist": "A'Studio",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1586625528",
+   "title": "Папа, мама (Версия 1)",
+   "artist": "A'Studio",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1586636476",
+   "title": "Эти теплые летние дни",
+   "artist": "A'Studio",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1395859493",
+   "title": "Screaming",
+   "artist": "Dimash Qudaibergen",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1732298393",
+   "title": "When I’ve Got You",
+   "artist": "Dimash Qudaibergen",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1474223815",
+   "title": "If I Never Breathe Again",
+   "artist": "Dimash Qudaibergen",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1474223806",
+   "title": "War and Peace",
+   "artist": "Dimash Qudaibergen",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1647416048",
+   "title": "Requiem: The Story of One Sky",
+   "artist": "Dimash Qudaibergen",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1395854135",
+   "title": "Give Me Love",
+   "artist": "Dimash Qudaibergen",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1395856096",
+   "title": "Restart My Love",
+   "artist": "Dimash Qudaibergen",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1473933842",
+   "title": "Couldn't Leave (Interlude Song from TV Series \"Go Go Squid!\")",
+   "artist": "Dimash Qudaibergen",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1704633051",
+   "title": "Big City Life",
+   "artist": "V $ X V PRiNCE & De Lacure",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1635351541",
+   "title": "Мурашки",
+   "artist": "V $ X V PRiNCE",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1531905663",
+   "title": "Точка или запятая",
+   "artist": "V $ X V PRiNCE",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1692972433",
+   "title": "После дождя",
+   "artist": "V $ X V PRiNCE",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1519807092",
+   "title": "Для девчонок",
+   "artist": "V $ X V PRiNCE",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "799560724",
+   "title": "Девочка в платьице белом",
+   "artist": "Musicola",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1658556393",
+   "title": "Певица и саксофон",
+   "artist": "Musicola",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1839903163",
+   "title": "Певица и саксофон дуэт (feat. Batyr)",
+   "artist": "Musicola",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1330814694",
+   "title": "Арман жолдар последняя",
+   "artist": "Musicola",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1647591012",
+   "title": "Самая вышка (Radio DFM Mix)",
+   "artist": "RaiM & Artur",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1648878248",
+   "title": "Плачут Все Улицы (feat. Alina Gerc & Adil)",
+   "artist": "RaiM",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1541309376",
+   "title": "Воспоминания",
+   "artist": "Duman",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1803583680",
+   "title": "что такое счастье?",
+   "artist": "M'Dee",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1803583697",
+   "title": "нужна",
+   "artist": "M'Dee",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1841862620",
+   "title": "Дождь",
+   "artist": "M'Dee",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1538730945",
+   "title": "Температура",
+   "artist": "M'Dee",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1841862631",
+   "title": "Выдох-вдох (Nick Rouze Remix)",
+   "artist": "M'Dee",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1752476627",
+   "title": "Наверно, это любовь",
+   "artist": "Bonapart",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1693898334",
+   "title": "Fuck You (Freestyle)",
+   "artist": "Bonapart",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1636348622",
+   "title": "Ищу тебя",
+   "artist": "Bonapart",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1445889525",
+   "title": "Дилара",
+   "artist": "Bonapart",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1584485219",
+   "title": "Дождь",
+   "artist": "Batyr",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1584124750",
+   "title": "Твои шаги",
+   "artist": "Batyr",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1584121694",
+   "title": "Немного слез твоих и моей любви",
+   "artist": "Batyr",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1891136467",
+   "title": "LOVE",
+   "artist": "MARSEL",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "6778916204",
+   "title": "Не любовь",
+   "artist": "MARSEL",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1877782966",
+   "title": "Редкий сорт",
+   "artist": "MARSEL",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1730527590",
+   "title": "не моя",
+   "artist": "plecto",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1505352406",
+   "title": "Особа крутая",
+   "artist": "HIRO",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1474629444",
+   "title": "Люби",
+   "artist": "HIRO",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1688358610",
+   "title": "Adjare Gudju",
+   "artist": "HIRO & Ирина Кайратовна",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1678396183",
+   "title": "Матча чай",
+   "artist": "Dequine",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1678396264",
+   "title": "Движения",
+   "artist": "Dequine",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1786983794",
+   "title": "Убью",
+   "artist": "Dequine",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1612058720",
+   "title": "Синтезатор",
+   "artist": "Argonya",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1664010012",
+   "title": "Особая",
+   "artist": "Amre",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1743020155",
+   "title": "постепенно",
+   "artist": "DELIN & ния",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1606759711",
+   "title": "Невозможно",
+   "artist": "DELIN",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1532811723",
+   "title": "Один шаг",
+   "artist": "DELIN",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1679299715",
+   "title": "Когда была любовь",
+   "artist": "DELIN",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1724933921",
+   "title": "Клятвы",
+   "artist": "Asik",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1681554535",
+   "title": "Arabian",
+   "artist": "Asik",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1740153314",
+   "title": "Coco Chanel",
+   "artist": "Asik",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1500281767",
+   "title": "Свела с ума",
+   "artist": "AlZaBi",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1545394044",
+   "title": "Суетолог",
+   "artist": "AlZaBi",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1479441841",
+   "title": "Далида",
+   "artist": "Kental",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1479441621",
+   "title": "Космос",
+   "artist": "Kental",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1791575566",
+   "title": "Сезон дождей",
+   "artist": "Нағима Есқалиева",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1473816002",
+   "title": "Bisharashka",
+   "artist": "Say Mo",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1764342874",
+   "title": "COCO",
+   "artist": "Say Mo",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1490833470",
+   "title": "Я - ра",
+   "artist": "Say Mo",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1490833672",
+   "title": "Тестим тусим",
+   "artist": "Say Mo",
+   "reason": "not-kk-or-unconfirmed"
+  },
+  {
+   "id": "1778269295",
+   "title": "ALMATY - TASHKENT",
+   "artist": "Say Mo & King Macarella",
+   "reason": "not-kk-or-unconfirmed"
+  }
+ ],
+ "additions": [
+  {
+   "id": "6812253346",
+   "title": "Әдемі",
+   "artist": "Kairat Nurtas",
+   "artistId": 1457898868,
+   "artistKey": "kairat-nurtas",
+   "album": "Әдемі - Single",
+   "year": 2026,
+   "durationMs": 218162,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/db/e8/0edbe810-cd0b-0e2d-01d2-549f6bbae386/mzaf_2476621717034114504.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/f8/15/e1f81502-d1df-e455-36a5-b4f54e8fcc7a/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D3%99%D0%B4%D0%B5%D0%BC%D1%96/6812253340?i=6812253346&uo=4",
+   "tier": 3,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1840873494",
+   "title": "О Махаббат",
+   "artist": "Kairat Nurtas",
+   "artistId": 1457898868,
+   "artistKey": "kairat-nurtas",
+   "album": "О Махаббат - Single",
+   "year": 2025,
+   "durationMs": 165105,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/c9/2f/62c92fd1-1ad1-4bc6-aebd-ad70c453a7ef/mzaf_686521057340695688.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2b/f7/e6/2bf7e613-8770-6c56-9dd8-6a4bef9572fe/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%BE-%D0%BC%D0%B0%D1%85%D0%B0%D0%B1%D0%B1%D0%B0%D1%82/1840873366?i=1840873494&uo=4",
+   "tier": 3,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1800637203",
+   "title": "Сүйгенді сенде сүй",
+   "artist": "Kairat Nurtas",
+   "artistId": 1457898868,
+   "artistKey": "kairat-nurtas",
+   "album": "Сүйгенді сенде сүй - Single",
+   "year": 2025,
+   "durationMs": 248738,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/cd/9d/e1cd9d34-9bdf-02b2-1ca7-e0cad1db26d9/mzaf_17268013576771116239.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/50/c6/a450c67b-62b5-e8a6-e9b2-59fe8a6137ff/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D1%81%D2%AF%D0%B9%D0%B3%D0%B5%D0%BD%D0%B4%D1%96-%D1%81%D0%B5%D0%BD%D0%B4%D0%B5-%D1%81%D2%AF%D0%B9/1800637200?i=1800637203&uo=4",
+   "tier": 3,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6828451570",
+   "title": "Aq pen Qara",
+   "artist": "Kairat Nurtas & V $ X V PRiNCE",
+   "artistId": 1457898868,
+   "artistKey": "kairat-nurtas",
+   "album": "Aq pen Qara - Single",
+   "year": 2026,
+   "durationMs": 162865,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/9c/88/789c8835-0beb-19d3-c2f1-afb945e9f888/mzaf_9210757337887688625.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/ff/b7/cfffb7e2-083a-a3f3-f6a9-924d02641c3a/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/aq-pen-qara/6828451564?i=6828451570&uo=4",
+   "tier": 3,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1873041600",
+   "title": "Аяулым (\"\"Из к/ф \"Қызым\")",
+   "artist": "Kairat Nurtas & Бауыржан Исаев",
+   "artistId": 1457898868,
+   "artistKey": "kairat-nurtas",
+   "album": "Аяулым (\"\"Из к/ф \"Қызым\") - Single",
+   "year": 2026,
+   "durationMs": 238205,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/02/26/a4022624-9d3a-df7e-fc52-0a234142680f/mzaf_5523810150553029540.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/02/40/af02408f-c073-2779-550d-9b87da7b32b6/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B0%D1%8F%D1%83%D0%BB%D1%8B%D0%BC-%D0%B8%D0%B7-%D0%BA-%D1%84-%D2%9B%D1%8B%D0%B7%D1%8B%D0%BC/1873041593?i=1873041600&uo=4",
+   "tier": 3,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1839889723",
+   "title": "IYA IYA",
+   "artist": "Ninety One",
+   "artistId": 515898220,
+   "artistKey": "ninety-one",
+   "album": "IYA IYA - Single",
+   "year": 2025,
+   "durationMs": 225737,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/8b/09/d98b09c4-409d-8c25-f23f-8f441c8997b7/mzaf_16463206985936601873.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/c5/f2/15c5f2f8-cf5f-923d-7ded-aa28ff465989/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/iya-iya/1839889412?i=1839889723&uo=4",
+   "tier": 1,
+   "genres": [
+    "pop",
+    "qpop"
+   ],
+   "tags": [
+    "pop",
+    "qpop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1696081918",
+   "title": "ÁPEREM AI",
+   "artist": "Ninety One",
+   "artistId": 515898220,
+   "artistKey": "ninety-one",
+   "album": "GAP",
+   "year": 2023,
+   "durationMs": 211000,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/17/88/f517887f-7a46-c96d-3768-8ac1598bebb0/mzaf_8008859365105292973.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cb/eb/63/cbeb631d-232e-b0bb-a3b0-9362329f3fc6/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%C3%A1perem-ai/1696081729?i=1696081918&uo=4",
+   "tier": 1,
+   "genres": [
+    "pop",
+    "qpop"
+   ],
+   "tags": [
+    "pop",
+    "qpop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1807046054",
+   "title": "Атты оқ",
+   "artist": "Aikyn Tolepbergen",
+   "artistId": 1535953295,
+   "artistKey": "aikyn",
+   "album": "ЖАП-ЖАҢА 2025",
+   "year": 2025,
+   "durationMs": 178411,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/b5/2a/6eb52a70-8e12-3490-107c-c21bd42e66cc/mzaf_3162044038755954315.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/86/9c/dd869c35-2c50-5653-42eb-d35f48ca88c2/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B0%D1%82%D1%82%D1%8B-%D0%BE%D2%9B/1807045661?i=1807046054&uo=4",
+   "tier": 1,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6770552002",
+   "title": "сүйдім сені",
+   "artist": "Aikyn Tolepbergen",
+   "artistId": 1535953295,
+   "artistKey": "aikyn",
+   "album": "сүйдім сені - Single",
+   "year": 2026,
+   "durationMs": 168159,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/17/3d/50173d97-3bc7-6f30-1e72-795a1cb59aa4/mzaf_1529138088216823200.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/69/d0/4a69d051-a6eb-0916-1e5f-fc9c110ffc2d/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D1%81%D2%AF%D0%B9%D0%B4%D1%96%D0%BC-%D1%81%D0%B5%D0%BD%D1%96/6770551888?i=6770552002&uo=4",
+   "tier": 1,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1807046056",
+   "title": "Кетпе",
+   "artist": "Aikyn Tolepbergen",
+   "artistId": 1535953295,
+   "artistKey": "aikyn",
+   "album": "ЖАП-ЖАҢА 2025",
+   "year": 2025,
+   "durationMs": 142279,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/0b/77/1c0b77a5-60bd-8631-433d-8b575e2a7537/mzaf_16628916589254209931.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/86/9c/dd869c35-2c50-5653-42eb-d35f48ca88c2/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%BA%D0%B5%D1%82%D0%BF%D0%B5/1807045661?i=1807046056&uo=4",
+   "tier": 1,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1825665903",
+   "title": "Qaragym-ai",
+   "artist": "Sadraddin",
+   "artistId": 1522808556,
+   "artistKey": "sadraddin",
+   "album": "Qaragym-ai - Single",
+   "year": 2025,
+   "durationMs": 153061,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/a1/45/95a14511-89be-a421-bdb5-4b3fa7719d70/mzaf_7933414094879099040.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/d7/1b/bed71bee-70af-e410-854d-c4d71ed7e680/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/qaragym-ai/1825665440?i=1825665903&uo=4",
+   "tier": 1,
+   "genres": [
+    "pop",
+    "rnb"
+   ],
+   "tags": [
+    "pop",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6766889613",
+   "title": "Altynym",
+   "artist": "Sadraddin",
+   "artistId": 1522808556,
+   "artistKey": "sadraddin",
+   "album": "ZEIIN",
+   "year": 2026,
+   "durationMs": 179830,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/eb/42/0feb4263-1272-2aef-126b-23c82bbc52a2/mzaf_1869148299694074768.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/d3/89/0bd38959-b628-8b8c-a2ab-7b8d2553c77a/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/altynym/6766889006?i=6766889613&uo=4",
+   "tier": 1,
+   "genres": [
+    "pop",
+    "rnb"
+   ],
+   "tags": [
+    "pop",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6766889805",
+   "title": "Kimdi kinalaisyn?",
+   "artist": "Sadraddin",
+   "artistId": 1522808556,
+   "artistKey": "sadraddin",
+   "album": "ZEIIN",
+   "year": 2026,
+   "durationMs": 258000,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/51/f8/c351f822-76ac-a000-0f5b-401e7bc86585/mzaf_10793817138368466814.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/d3/89/0bd38959-b628-8b8c-a2ab-7b8d2553c77a/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/kimdi-kinalaisyn/6766889006?i=6766889805&uo=4",
+   "tier": 1,
+   "genres": [
+    "pop",
+    "rnb"
+   ],
+   "tags": [
+    "pop",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1816703319",
+   "title": "Telefon",
+   "artist": "Sadraddin",
+   "artistId": 1522808556,
+   "artistKey": "sadraddin",
+   "album": "Telefon - Single",
+   "year": 2025,
+   "durationMs": 160000,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/b4/27/7bb42772-3870-55dd-52b7-be44d6ac058f/mzaf_11807604555423647695.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/0e/28/cc0e2842-111c-ab47-a02e-f76229084815/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/telefon/1816703312?i=1816703319&uo=4",
+   "tier": 1,
+   "genres": [
+    "pop",
+    "rnb"
+   ],
+   "tags": [
+    "pop",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1876888863",
+   "title": "Qolymnan usta",
+   "artist": "Sadraddin",
+   "artistId": 1522808556,
+   "artistKey": "sadraddin",
+   "album": "Qolymnan usta - Single",
+   "year": 2026,
+   "durationMs": 190154,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/40/6b/24406b93-4b4e-a594-d272-cd80e93a3833/mzaf_17140582440276530188.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/37/7c/f9377c59-f7ae-a741-9002-b490c1dcc885/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/qolymnan-usta/1876888710?i=1876888863&uo=4",
+   "tier": 1,
+   "genres": [
+    "pop",
+    "rnb"
+   ],
+   "tags": [
+    "pop",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6766889615",
+   "title": "Jastyq shaq",
+   "artist": "Sadraddin",
+   "artistId": 1522808556,
+   "artistKey": "sadraddin",
+   "album": "ZEIIN",
+   "year": 2026,
+   "durationMs": 168595,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/da/8d/c1da8d04-4f79-17bf-d78e-0364b3446e37/mzaf_13773069488879730096.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/d3/89/0bd38959-b628-8b8c-a2ab-7b8d2553c77a/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/jastyq-shaq/6766889006?i=6766889615&uo=4",
+   "tier": 1,
+   "genres": [
+    "pop",
+    "rnb"
+   ],
+   "tags": [
+    "pop",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6766889023",
+   "title": "Suraq",
+   "artist": "Sadraddin",
+   "artistId": 1522808556,
+   "artistKey": "sadraddin",
+   "album": "ZEIIN",
+   "year": 2026,
+   "durationMs": 144545,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3e/fa/a7/3efaa7cb-aa83-2f25-8ec3-c89b91161cf2/mzaf_2787425090067035024.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/d3/89/0bd38959-b628-8b8c-a2ab-7b8d2553c77a/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/suraq/6766889006?i=6766889023&uo=4",
+   "tier": 1,
+   "genres": [
+    "pop",
+    "rnb"
+   ],
+   "tags": [
+    "pop",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6766889410",
+   "title": "Seni oilai",
+   "artist": "Sadraddin",
+   "artistId": 1522808556,
+   "artistKey": "sadraddin",
+   "album": "ZEIIN",
+   "year": 2026,
+   "durationMs": 189153,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/e3/54/76e35439-4715-de88-be3c-3f8f90b29d18/mzaf_5072670314649414379.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/d3/89/0bd38959-b628-8b8c-a2ab-7b8d2553c77a/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/seni-oilai/6766889006?i=6766889410&uo=4",
+   "tier": 1,
+   "genres": [
+    "pop",
+    "rnb"
+   ],
+   "tags": [
+    "pop",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1833517543",
+   "title": "Dosym",
+   "artist": "Sadraddin",
+   "artistId": 1522808556,
+   "artistKey": "sadraddin",
+   "album": "Dosym - Single",
+   "year": 2025,
+   "durationMs": 153825,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/1c/2d/741c2d6c-ce4c-b8b0-227b-f9dcf8cc9868/mzaf_7165263871722912351.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/88/a7/c288a792-b15c-445d-a23a-5a999e036c27/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/dosym/1833517542?i=1833517543&uo=4",
+   "tier": 1,
+   "genres": [
+    "pop",
+    "rnb"
+   ],
+   "tags": [
+    "pop",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6766889183",
+   "title": "Aldi",
+   "artist": "Sadraddin",
+   "artistId": 1522808556,
+   "artistKey": "sadraddin",
+   "album": "ZEIIN",
+   "year": 2026,
+   "durationMs": 242330,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/f3/15/7bf315d3-84d1-1308-780c-b1f2371ce7d7/mzaf_5818402328438098673.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/d3/89/0bd38959-b628-8b8c-a2ab-7b8d2553c77a/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/aldi/6766889006?i=6766889183&uo=4",
+   "tier": 1,
+   "genres": [
+    "pop",
+    "rnb"
+   ],
+   "tags": [
+    "pop",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1839496674",
+   "title": "ESTELIKTER",
+   "artist": "Moldanazar",
+   "artistId": 885269979,
+   "artistKey": "moldanazar",
+   "album": "ESTELIKTER - Single",
+   "year": 2025,
+   "durationMs": 185891,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/e7/3b/00e73be6-4efe-64a8-6086-de72c0e3e88b/mzaf_10027661349144249332.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/13/a0/5713a003-a0b7-39cc-a1da-42a14ea5971f/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/estelikter/1839496669?i=1839496674&uo=4",
+   "tier": 2,
+   "genres": [
+    "indie"
+   ],
+   "tags": [
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1844309922",
+   "title": "Dal bugin",
+   "artist": "Moldanazar",
+   "artistId": 885269979,
+   "artistKey": "moldanazar",
+   "album": "Dal bugin - Single",
+   "year": 2025,
+   "durationMs": 194852,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/06/ed/d406ed89-cc18-28d8-9b7e-2aba2b3965c3/mzaf_16269389207525392702.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/22/26/b722260f-bef9-ef87-a951-21d2aa71635c/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/dal-bugin/1844309921?i=1844309922&uo=4",
+   "tier": 2,
+   "genres": [
+    "indie"
+   ],
+   "tags": [
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1872427735",
+   "title": "ESTI ZHI",
+   "artist": "Moldanazar",
+   "artistId": 885269979,
+   "artistKey": "moldanazar",
+   "album": "ESTI ZHI - Single",
+   "year": 2026,
+   "durationMs": 125207,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/a2/e1/65a2e117-5b96-6015-2404-b91228760e04/mzaf_17452346761349871741.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/3a/be/763abe16-8a3b-4766-9482-78ea944fb5f1/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/esti-zhi/1872427732?i=1872427735&uo=4",
+   "tier": 2,
+   "genres": [
+    "indie"
+   ],
+   "tags": [
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6824502112",
+   "title": "Bilgim keledi",
+   "artist": "Moldanazar",
+   "artistId": 885269979,
+   "artistKey": "moldanazar",
+   "album": "Bilgim keledi - Single",
+   "year": 2026,
+   "durationMs": 172423,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/6f/fd/4a6ffdf9-23fe-aeb1-27bd-1934524ffd70/mzaf_15533878947489775629.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/83/7d/92837d12-18e4-fd70-3c5a-06cc29fbed94/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/bilgim-keledi/6824501961?i=6824502112&uo=4",
+   "tier": 2,
+   "genres": [
+    "indie"
+   ],
+   "tags": [
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1826529541",
+   "title": "Aqyldym",
+   "artist": "Moldanazar",
+   "artistId": 885269979,
+   "artistKey": "moldanazar",
+   "album": "Aqyldym - Single",
+   "year": 2025,
+   "durationMs": 199922,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/f1/08/04f10835-61c0-eb09-980d-a09c30ed5f49/mzaf_13950214196149708979.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/e2/4a/5ee24afe-7e7e-20ed-3044-7996c607abfe/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/aqyldym/1826529531?i=1826529541&uo=4",
+   "tier": 2,
+   "genres": [
+    "indie"
+   ],
+   "tags": [
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1815286493",
+   "title": "arbir jurek (feat. Shashoo)",
+   "artist": "Moldanazar",
+   "artistId": 885269979,
+   "artistKey": "moldanazar",
+   "album": "YA - EP",
+   "year": 2025,
+   "durationMs": 140124,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/aa/f2/d1aaf281-704e-32e5-2a1a-ceeeecd4d720/mzaf_13758634219137971868.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/21/dc/1121dced-920a-2c3c-f3fd-26760f54bcc0/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/arbir-jurek-feat-shashoo/1815286016?i=1815286493&uo=4",
+   "tier": 2,
+   "genres": [
+    "indie"
+   ],
+   "tags": [
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6763002983",
+   "title": "omir kures",
+   "artist": "Moldanazar",
+   "artistId": 885269979,
+   "artistKey": "moldanazar",
+   "album": "omir kures - Single",
+   "year": 2026,
+   "durationMs": 298819,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/c8/49/7ac8498c-673b-90fc-f457-09a59632ee46/mzaf_16898104769100521054.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/0e/81/e60e817b-99c1-78be-7c78-c1cd2ddbfac5/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/omir-kures/1895116698?i=6763002983&uo=4",
+   "tier": 2,
+   "genres": [
+    "indie"
+   ],
+   "tags": [
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6797508189",
+   "title": "kim ol",
+   "artist": "Moldanazar",
+   "artistId": 885269979,
+   "artistKey": "moldanazar",
+   "album": "Kim ol? - Single",
+   "year": 2026,
+   "durationMs": 214776,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/e5/35/a4e5351f-b100-7165-ce92-4da8ade95053/mzaf_8934992143933747253.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/b8/37/6bb837df-c3bd-dfcd-b373-32a40524924a/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/kim-ol/6797507873?i=6797508189&uo=4",
+   "tier": 2,
+   "genres": [
+    "indie"
+   ],
+   "tags": [
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1815286306",
+   "title": "qaytar",
+   "artist": "Moldanazar",
+   "artistId": 885269979,
+   "artistKey": "moldanazar",
+   "album": "YA - EP",
+   "year": 2025,
+   "durationMs": 217685,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/8a/0f/978a0f4d-e349-b3e5-a7e6-cef6f5ab7c86/mzaf_3034917344694266862.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/21/dc/1121dced-920a-2c3c-f3fd-26760f54bcc0/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/qaytar/1815286016?i=1815286306&uo=4",
+   "tier": 2,
+   "genres": [
+    "indie"
+   ],
+   "tags": [
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6797508184",
+   "title": "ai kunim",
+   "artist": "Moldanazar",
+   "artistId": 885269979,
+   "artistKey": "moldanazar",
+   "album": "Kim ol? - Single",
+   "year": 2026,
+   "durationMs": 142951,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/7a/97/857a9716-8de5-adf2-01a9-758bfd455550/mzaf_11323550323671137671.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/b8/37/6bb837df-c3bd-dfcd-b373-32a40524924a/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/ai-kunim/6797507873?i=6797508184&uo=4",
+   "tier": 2,
+   "genres": [
+    "indie"
+   ],
+   "tags": [
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6817801159",
+   "title": "Ashyq Aspan",
+   "artist": "Moldanazar",
+   "artistId": 885269979,
+   "artistKey": "moldanazar",
+   "album": "7 Қарақшы (Original Motion Picture Soundtrack)",
+   "year": 2026,
+   "durationMs": 266750,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/3a/67/0b3a6722-0b54-4d1a-4fc8-fae9896fe2a3/mzaf_17326045384706745249.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/84/b6/27/84b627a3-238a-d511-0e98-167cd5e0e031/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/ashyq-aspan/6817800978?i=6817801159&uo=4",
+   "tier": 2,
+   "genres": [
+    "indie"
+   ],
+   "tags": [
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6787939065",
+   "title": "Magan Unaidy",
+   "artist": "Moldanazar",
+   "artistId": 885269979,
+   "artistKey": "moldanazar",
+   "album": "Magan Unaidy - Single",
+   "year": 2026,
+   "durationMs": 159468,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/3d/69/d23d691b-6f59-454d-6f67-0ca07ac644ab/mzaf_7721980545046383115.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/f8/79/b7f87954-7be4-d7bb-d0bb-82c38d34c03a/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/magan-unaidy/6787938995?i=6787939065&uo=4",
+   "tier": 2,
+   "genres": [
+    "indie"
+   ],
+   "tags": [
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6797507874",
+   "title": "tek seni súıu",
+   "artist": "Moldanazar",
+   "artistId": 885269979,
+   "artistKey": "moldanazar",
+   "album": "Kim ol? - Single",
+   "year": 2026,
+   "durationMs": 211831,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/0c/e0/d90ce082-ce30-52bf-15d6-268d5b84bc50/mzaf_9453508327142492604.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/b8/37/6bb837df-c3bd-dfcd-b373-32a40524924a/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/tek-seni-s%C3%BA%C4%B1u/6797507873?i=6797507874&uo=4",
+   "tier": 2,
+   "genres": [
+    "indie"
+   ],
+   "tags": [
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1815286320",
+   "title": "bul senbi",
+   "artist": "Moldanazar",
+   "artistId": 885269979,
+   "artistKey": "moldanazar",
+   "album": "YA - EP",
+   "year": 2025,
+   "durationMs": 137899,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/3e/1d/393e1dc4-0776-1b08-4470-ddac31e4274b/mzaf_17267235357958620811.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/21/dc/1121dced-920a-2c3c-f3fd-26760f54bcc0/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/bul-senbi/1815286016?i=1815286320&uo=4",
+   "tier": 2,
+   "genres": [
+    "indie"
+   ],
+   "tags": [
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1864367251",
+   "title": "menin tilegim",
+   "artist": "Moldanazar & Shashoo",
+   "artistId": 885269979,
+   "artistKey": "moldanazar",
+   "album": "menin tilegim - Single",
+   "year": 2025,
+   "durationMs": 260412,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/21/89/752189e5-cb7d-ea46-119f-f704df80cf98/mzaf_5925408265052466042.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/01/7b/2f/017b2f4c-7d6a-89b3-0d3d-0353b61d927a/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/menin-tilegim/1864367240?i=1864367251&uo=4",
+   "tier": 2,
+   "genres": [
+    "indie"
+   ],
+   "tags": [
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6763306994",
+   "title": "Kobelek",
+   "artist": "Moldanazar & dudeontheguitar",
+   "artistId": 885269979,
+   "artistKey": "moldanazar",
+   "album": "Kobelek - Single",
+   "year": 2026,
+   "durationMs": 209949,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/66/bf/9c66bfb0-39e0-0bfb-13d4-8d3bc8909e1b/mzaf_14530088403021675500.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b1/97/c9/b197c93d-8536-dbb9-8ff6-5fa60baff05c/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/kobelek/1895256313?i=6763306994&uo=4",
+   "tier": 2,
+   "genres": [
+    "indie"
+   ],
+   "tags": [
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1821169635",
+   "title": "Жүрегімнің ішіндегі жүрегім (feat. Gazizkhan Shekerbekov, Serik Ibragimov & Әбдіжаппар Әлқожа)",
+   "artist": "Ernar Aidar",
+   "artistId": 1531005853,
+   "artistKey": "ernar-aidar",
+   "album": "Жүрегімнің ішіндегі жүрегім (feat. Gazizkhan Shekerbekov, Serik Ibragimov & Әбдіжаппар Әлқожа) - Single",
+   "year": 2025,
+   "durationMs": 259396,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/63/e2/5363e29b-8e19-ce0c-689c-e59bf5b90390/mzaf_2149778239605915324.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d0/62/bc/d062bc52-231b-1dfc-e003-0e5d30965932/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B6%D2%AF%D1%80%D0%B5%D0%B3%D1%96%D0%BC%D0%BD%D1%96%D2%A3-%D1%96%D1%88%D1%96%D0%BD%D0%B4%D0%B5%D0%B3%D1%96-%D0%B6%D2%AF%D1%80%D0%B5%D0%B3%D1%96%D0%BC-feat-gazizkhan-shekerbekov/1821169633?i=1821169635&uo=4",
+   "tier": 2,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1853000632",
+   "title": "Түсінші мені",
+   "artist": "Ernar Aidar",
+   "artistId": 1531005853,
+   "artistKey": "ernar-aidar",
+   "album": "Түсінші мені - Single",
+   "year": 2025,
+   "durationMs": 192493,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/4a/c4/504ac4c7-d10b-9e53-2a9e-0f22aea67b94/mzaf_9580416204376678276.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/37/55/f6/3755f693-7711-6316-0109-04736b8151cc/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D1%82%D2%AF%D1%81%D1%96%D0%BD%D1%88%D1%96-%D0%BC%D0%B5%D0%BD%D1%96/1853000476?i=1853000632&uo=4",
+   "tier": 2,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1842206279",
+   "title": "Бауырым",
+   "artist": "Ernar Aidar",
+   "artistId": 1531005853,
+   "artistKey": "ernar-aidar",
+   "album": "Бауырым - Single",
+   "year": 2025,
+   "durationMs": 212114,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/32/c0/3d32c034-b517-2e51-9eff-5f4cb4d0134c/mzaf_12197901368239423370.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/14/36/e51436b7-f758-fbeb-bcfc-d45045298016/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B1%D0%B0%D1%83%D1%8B%D1%80%D1%8B%D0%BC/1842206276?i=1842206279&uo=4",
+   "tier": 2,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1838739499",
+   "title": "Неге қарамайсың?",
+   "artist": "Ernar Aidar",
+   "artistId": 1531005853,
+   "artistKey": "ernar-aidar",
+   "album": "Неге қарамайсың? - Single",
+   "year": 2025,
+   "durationMs": 183673,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/5a/05/ee5a051c-aa2d-f7d3-febb-d2c4b93b381e/mzaf_10895650651556475241.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e9/18/c3/e918c3f6-75f0-ea2e-0bbf-88ced0b560d9/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%BD%D0%B5%D0%B3%D0%B5-%D2%9B%D0%B0%D1%80%D0%B0%D0%BC%D0%B0%D0%B9%D1%81%D1%8B%D2%A3/1838739493?i=1838739499&uo=4",
+   "tier": 2,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1849715491",
+   "title": "Жүрек кілті",
+   "artist": "Ernar Aidar",
+   "artistId": 1531005853,
+   "artistKey": "ernar-aidar",
+   "album": "Жүрек кілті - Single",
+   "year": 2025,
+   "durationMs": 165171,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/a6/f4/09a6f4ea-e8af-740b-a027-d943cfe54b48/mzaf_6338251509989888345.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c8/ca/3c/c8ca3c5b-c859-98f9-7551-d748ed1cd10d/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B6%D2%AF%D1%80%D0%B5%D0%BA-%D0%BA%D1%96%D0%BB%D1%82%D1%96/1849715484?i=1849715491&uo=4",
+   "tier": 2,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6826166610",
+   "title": "Бақытты бол",
+   "artist": "Nurzhan Kermenbayev",
+   "artistId": 1534890793,
+   "artistKey": "nurzhan-kermenbayev",
+   "album": "Бақытты бол - Single",
+   "year": 2026,
+   "durationMs": 194167,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/44/88/fb448880-5f6c-0a4b-e451-1b6fffe792ed/mzaf_15828989034455055084.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/01/2f/40012fb4-5f5b-60c8-41a7-a0887d029109/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B1%D0%B0%D2%9B%D1%8B%D1%82%D1%82%D1%8B-%D0%B1%D0%BE%D0%BB/6826166605?i=6826166610&uo=4",
+   "tier": 2,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1816941386",
+   "title": "Есте сақта",
+   "artist": "Nurzhan Kermenbayev",
+   "artistId": 1534890793,
+   "artistKey": "nurzhan-kermenbayev",
+   "album": "Есте сақта - Single",
+   "year": 2025,
+   "durationMs": 159296,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/21/f4/ca21f4d8-e728-f56b-845e-c571137105e1/mzaf_4191234629252420042.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/d2/4c/9cd24c79-b3d7-1a41-e31e-19c4dcdc8a82/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B5%D1%81%D1%82%D0%B5-%D1%81%D0%B0%D2%9B%D1%82%D0%B0/1816941380?i=1816941386&uo=4",
+   "tier": 2,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1827117304",
+   "title": "Айтшы жаным",
+   "artist": "Nurzhan Kermenbayev",
+   "artistId": 1534890793,
+   "artistKey": "nurzhan-kermenbayev",
+   "album": "Айтшы жаным - Single",
+   "year": 2025,
+   "durationMs": 183396,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/96/09/6096099d-ec40-66e7-be70-02635b6490a8/mzaf_1299082455372194278.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e4/37/1c/e4371cbf-5047-db11-6cfc-806072a182c1/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B0%D0%B9%D1%82%D1%88%D1%8B-%D0%B6%D0%B0%D0%BD%D1%8B%D0%BC/1827117301?i=1827117304&uo=4",
+   "tier": 2,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1814078621",
+   "title": "Алтыным-ай",
+   "artist": "Nurzhan Kermenbayev",
+   "artistId": 1534890793,
+   "artistKey": "nurzhan-kermenbayev",
+   "album": "Алтыным-ай - Single",
+   "year": 2025,
+   "durationMs": 217751,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/6a/78/036a788f-4e41-f350-0c13-2be5ab31cca4/mzaf_3460188209600172620.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/05/34/a9053457-03cc-278f-6f3f-de7b0fa18926/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B0%D0%BB%D1%82%D1%8B%D0%BD%D1%8B%D0%BC-%D0%B0%D0%B9/1814078619?i=1814078621&uo=4",
+   "tier": 2,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1864951221",
+   "title": "Ғашықтар",
+   "artist": "Nurzhan Kermenbayev",
+   "artistId": 1534890793,
+   "artistKey": "nurzhan-kermenbayev",
+   "album": "Ғашықтар - Single",
+   "year": 2025,
+   "durationMs": 179464,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/0e/41/820e415a-e481-40c8-4cf9-c5b7a581da68/mzaf_7747184026109608322.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7e/48/31/7e4831de-c12e-132e-6197-05abf6d7d148/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D2%93%D0%B0%D1%88%D1%8B%D2%9B%D1%82%D0%B0%D1%80/1864951212?i=1864951221&uo=4",
+   "tier": 2,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1818672451",
+   "title": "Сырласу вальсі",
+   "artist": "Nurzhan Kermenbayev",
+   "artistId": 1534890793,
+   "artistKey": "nurzhan-kermenbayev",
+   "album": "Сырласу вальсі - Single",
+   "year": 2025,
+   "durationMs": 163167,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/9e/b5/739eb5ae-ad75-9247-be44-0216508af7de/mzaf_4250715409938381942.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f1/49/8a/f1498ae7-a199-0589-4d7e-49e75ce420fe/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D1%81%D1%8B%D1%80%D0%BB%D0%B0%D1%81%D1%83-%D0%B2%D0%B0%D0%BB%D1%8C%D1%81%D1%96/1818672445?i=1818672451&uo=4",
+   "tier": 2,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6788522332",
+   "title": "Өзіңді аңсап",
+   "artist": "Nurzhan Kermenbayev",
+   "artistId": 1534890793,
+   "artistKey": "nurzhan-kermenbayev",
+   "album": "Өзіңді аңсап - Single",
+   "year": 2026,
+   "durationMs": 174194,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/8e/d1/288ed16d-5f85-169a-e9e1-da5c317ca552/mzaf_8023548924706896270.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b3/0a/88/b30a880a-4f83-8655-7656-e471ebcb2af8/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D3%A9%D0%B7%D1%96%D2%A3%D0%B4%D1%96-%D0%B0%D2%A3%D1%81%D0%B0%D0%BF/6788522325?i=6788522332&uo=4",
+   "tier": 2,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1890258106",
+   "title": "Кейіпкерім",
+   "artist": "Nurzhan Kermenbayev",
+   "artistId": 1534890793,
+   "artistKey": "nurzhan-kermenbayev",
+   "album": "Кейіпкерім - Single",
+   "year": 2026,
+   "durationMs": 170400,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/1e/2f/601e2f7b-b9d3-5b22-d62c-dce35eb27f25/mzaf_7712530215149885190.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/ba/22/48ba223c-e12d-554a-13c5-18632d4bb0bb/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%BA%D0%B5%D0%B9%D1%96%D0%BF%D0%BA%D0%B5%D1%80%D1%96%D0%BC/1890258104?i=1890258106&uo=4",
+   "tier": 2,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6764342586",
+   "title": "Жолама",
+   "artist": "Nurzhan Kermenbayev",
+   "artistId": 1534890793,
+   "artistKey": "nurzhan-kermenbayev",
+   "album": "Жолама - Single",
+   "year": 2026,
+   "durationMs": 175714,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/ad/c1/feadc118-0043-c5bb-a5ca-79283abd9796/mzaf_9965865983628186199.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/6c/53/2e6c53bd-b9da-d888-1c13-d049cd0e16ab/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B6%D0%BE%D0%BB%D0%B0%D0%BC%D0%B0/6764342583?i=6764342586&uo=4",
+   "tier": 2,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1811640107",
+   "title": "Жан Ана",
+   "artist": "Nurzhan Kermenbayev",
+   "artistId": 1534890793,
+   "artistKey": "nurzhan-kermenbayev",
+   "album": "Жан Ана - Single",
+   "year": 2025,
+   "durationMs": 161999,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/14/c1/f314c13e-30af-e96c-cbd2-b77a0298b151/mzaf_7806838481529619009.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/95/a9/c8/95a9c832-8ab2-210d-228a-ae973c5c763e/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B6%D0%B0%D0%BD-%D0%B0%D0%BD%D0%B0/1811640101?i=1811640107&uo=4",
+   "tier": 2,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1848321196",
+   "title": "Оңай ма?",
+   "artist": "Nurzhan Kermenbayev & Diana Ismail",
+   "artistId": 1534890793,
+   "artistKey": "nurzhan-kermenbayev",
+   "album": "Оңай ма? - Single",
+   "year": 2025,
+   "durationMs": 188733,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/41/02/87410276-8573-88bf-605b-ce2a87233f44/mzaf_9734628917006670893.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4a/7d/ca/4a7dcaf0-b31f-1fdd-bcd1-aa3e05945f0e/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%BE%D2%A3%D0%B0%D0%B9-%D0%BC%D0%B0/1848321195?i=1848321196&uo=4",
+   "tier": 2,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1854067520",
+   "title": "Аңсар әнім",
+   "artist": "Nurzhan Kermenbayev & Altynai Tulembetova",
+   "artistId": 1534890793,
+   "artistKey": "nurzhan-kermenbayev",
+   "album": "Аңсар әнім - Single",
+   "year": 2025,
+   "durationMs": 182521,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/52/65/9b5265e7-a916-9391-6f23-5a12defb5e99/mzaf_231081655743928822.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d2/59/de/d259def4-a2df-02b7-9534-203f6ac7b1f9/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B0%D2%A3%D1%81%D0%B0%D1%80-%D3%99%D0%BD%D1%96%D0%BC/1854067515?i=1854067520&uo=4",
+   "tier": 2,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6800721030",
+   "title": "Kansha gulder (feat. Alisher Bayniyazov)",
+   "artist": "Adilet Zhaugashar",
+   "artistId": 1548443009,
+   "artistKey": "adilet-zhaugashar",
+   "album": "Kansha gulder (feat. Alisher Bayniyazov) - Single",
+   "year": 2026,
+   "durationMs": 176274,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/30/73/3c3073a8-0d18-7c2e-4c75-d1247df034bf/mzaf_253795233022370118.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/ba/ee/1fbaeeaa-9baa-bc1e-37e8-dd69b3bedf62/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/kansha-gulder-feat-alisher-bayniyazov/6800721022?i=6800721030&uo=4",
+   "tier": 2,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1805151621",
+   "title": "Бір баян бақ",
+   "artist": "Adilet Zhaugashar",
+   "artistId": 1548443009,
+   "artistKey": "adilet-zhaugashar",
+   "album": "Бір баян бақ - Single",
+   "year": 2025,
+   "durationMs": 215301,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/01/91/7401912b-41d6-dac9-9889-78299021a5af/mzaf_1046802083579141436.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d7/9e/b4/d79eb415-15d6-d384-e590-1f81f3e097ca/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B1%D1%96%D1%80-%D0%B1%D0%B0%D1%8F%D0%BD-%D0%B1%D0%B0%D2%9B/1805151285?i=1805151621&uo=4",
+   "tier": 2,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6766286269",
+   "title": "Гүл ап барам (feat. Elnur Nauryzbek)",
+   "artist": "Adilet Zhaugashar",
+   "artistId": 1548443009,
+   "artistKey": "adilet-zhaugashar",
+   "album": "Гүл ап барам (feat. Elnur Nauryzbek) - Single",
+   "year": 2026,
+   "durationMs": 189852,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/5e/ee/0f5eee3c-0e8c-e96e-5fb1-bafb295d11f6/mzaf_5456382368990931474.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0c/c1/ac/0cc1ac86-d757-099e-f5ef-20ef2a71374a/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B3%D2%AF%D0%BB-%D0%B0%D0%BF-%D0%B1%D0%B0%D1%80%D0%B0%D0%BC-feat-elnur-nauryzbek/6766286115?i=6766286269&uo=4",
+   "tier": 2,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1798406387",
+   "title": "Ойға аласың ба?",
+   "artist": "Adilet Zhaugashar",
+   "artistId": 1548443009,
+   "artistKey": "adilet-zhaugashar",
+   "album": "Ойға аласың ба? - Single",
+   "year": 2025,
+   "durationMs": 172453,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/ec/8d/91ec8d23-8bcc-f61c-ad2d-5b0fe6eca01f/mzaf_5538502090445006556.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/db/37/f4db37cb-f233-0451-e183-621b4a866656/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%BE%D0%B9%D2%93%D0%B0-%D0%B0%D0%BB%D0%B0%D1%81%D1%8B%D2%A3-%D0%B1%D0%B0/1798406380?i=1798406387&uo=4",
+   "tier": 2,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1832071747",
+   "title": "Әке болғым келеді",
+   "artist": "Adilet Zhaugashar",
+   "artistId": 1548443009,
+   "artistKey": "adilet-zhaugashar",
+   "album": "Әке болғым келеді - Single",
+   "year": 2025,
+   "durationMs": 167009,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/e8/29/35e829eb-64cb-a53b-003e-8054686ac803/mzaf_7237824947275985026.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/08/21/570821dd-ba87-3135-4939-15cd0ff559f9/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D3%99%D0%BA%D0%B5-%D0%B1%D0%BE%D0%BB%D2%93%D1%8B%D0%BC-%D0%BA%D0%B5%D0%BB%D0%B5%D0%B4%D1%96/1832071743?i=1832071747&uo=4",
+   "tier": 2,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1817321070",
+   "title": "Қара түн",
+   "artist": "Adilet Zhaugashar",
+   "artistId": 1548443009,
+   "artistKey": "adilet-zhaugashar",
+   "album": "Қара түн - Single",
+   "year": 2025,
+   "durationMs": 205000,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/2d/fe/522dfe24-09ec-23a3-8f07-84601d7de052/mzaf_93948187674906362.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/92/13/99921319-eb35-dfca-044a-d26ab3b2d62b/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D2%9B%D0%B0%D1%80%D0%B0-%D1%82%D2%AF%D0%BD/1817320648?i=1817321070&uo=4",
+   "tier": 2,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1813844421",
+   "title": "Өзбек қыз",
+   "artist": "Adilet Zhaugashar",
+   "artistId": 1548443009,
+   "artistKey": "adilet-zhaugashar",
+   "album": "Өзбек қыз - Single",
+   "year": 2025,
+   "durationMs": 159692,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/1f/00/191f00a8-36dd-7b31-cdc7-21b9451811b8/mzaf_9181803084279525837.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/40/58/bb405843-eacc-381b-ce4a-5c116097f915/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D3%A9%D0%B7%D0%B1%D0%B5%D0%BA-%D2%9B%D1%8B%D0%B7/1813844418?i=1813844421&uo=4",
+   "tier": 2,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1848415879",
+   "title": "Кездесу керек еді",
+   "artist": "Adilet Zhaugashar",
+   "artistId": 1548443009,
+   "artistKey": "adilet-zhaugashar",
+   "album": "Кездесу керек еді - Single",
+   "year": 2025,
+   "durationMs": 159844,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/99/bb/8999bb57-adb3-c002-fab2-40dbaf0342f7/mzaf_10091617114735105059.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dd/15/df/dd15dfc4-cfd2-2332-6ffb-693ff70d6f03/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%BA%D0%B5%D0%B7%D0%B4%D0%B5%D1%81%D1%83-%D0%BA%D0%B5%D1%80%D0%B5%D0%BA-%D0%B5%D0%B4%D1%96/1848415878?i=1848415879&uo=4",
+   "tier": 2,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1859748869",
+   "title": "Жан гүлім",
+   "artist": "Adilet Zhaugashar & Зарина Омарова",
+   "artistId": 1548443009,
+   "artistKey": "adilet-zhaugashar",
+   "album": "Жан гүлім - Single",
+   "year": 2025,
+   "durationMs": 184948,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/74/d8/bf74d85a-c7f9-2f71-0da8-e7fa2fab3925/mzaf_13537459686561453574.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/f6/d9/4df6d9e5-b37f-a89a-3c8d-60982b12ffef/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B6%D0%B0%D0%BD-%D0%B3%D2%AF%D0%BB%D1%96%D0%BC/1859748829?i=1859748869&uo=4",
+   "tier": 2,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1796811147",
+   "title": "Біздің достық",
+   "artist": "Adilet Zhaugashar, Жандос Қаржаубай, Мәлік Жамбылұлы & Алмасхан Насыров",
+   "artistId": 1548443009,
+   "artistKey": "adilet-zhaugashar",
+   "album": "Біздің достық - Single",
+   "year": 2025,
+   "durationMs": 209423,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/46/2b/08462b9f-ae27-2dbc-385e-ddd9c92b9f9f/mzaf_13741614890541762114.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2a/7a/a0/2a7aa0ee-8f78-6218-3ea7-a55a407291ee/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B1%D1%96%D0%B7%D0%B4%D1%96%D2%A3-%D0%B4%D0%BE%D1%81%D1%82%D1%8B%D2%9B/1796810895?i=1796811147&uo=4",
+   "tier": 2,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1842280159",
+   "title": "Бала кез",
+   "artist": "Adilet Zhaugashar & Karlov",
+   "artistId": 1548443009,
+   "artistKey": "adilet-zhaugashar",
+   "album": "Бала кез - Single",
+   "year": 2025,
+   "durationMs": 134322,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/f5/cd/16f5cdeb-fa1f-0461-ee96-11c9c8e57a86/mzaf_10938031859771042094.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/c4/c1/22c4c1ae-09ad-d51a-da77-ba4b1cf1ca8d/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B1%D0%B0%D0%BB%D0%B0-%D0%BA%D0%B5%D0%B7/1842280157?i=1842280159&uo=4",
+   "tier": 2,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6835480081",
+   "title": "Qaitem",
+   "artist": "Abzal Uteshov",
+   "artistId": 1795922058,
+   "artistKey": "abzal-uteshov",
+   "album": "Qaitem - Single",
+   "year": 2026,
+   "durationMs": 180703,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/da/2c/88da2c4e-d710-fa34-920b-8eae55fdbea2/mzaf_15658240494476683316.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/09/1e/0d/091e0d21-1b3b-e2ac-30e1-fa28481a8313/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/qaitem/6835480074?i=6835480081&uo=4",
+   "tier": 2,
+   "genres": [
+    "pop",
+    "toi"
+   ],
+   "tags": [
+    "pop",
+    "toi"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6807380147",
+   "title": "Кездесіп қалайық (From \"38. Соңғы нүкте\")",
+   "artist": "Abzal Uteshov",
+   "artistId": 1795922058,
+   "artistKey": "abzal-uteshov",
+   "album": "Кездесіп қалайық  (From \"38. Соңғы нүкте\") - Single",
+   "year": 2026,
+   "durationMs": 194328,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/71/b2/6f71b277-1a28-6847-6aab-21aee65e591f/mzaf_9688246409008783508.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/0b/92/cb0b9218-2caf-f281-688a-3c696b39bbd0/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%BA%D0%B5%D0%B7%D0%B4%D0%B5%D1%81%D1%96%D0%BF-%D2%9B%D0%B0%D0%BB%D0%B0%D0%B9%D1%8B%D2%9B-from-38-%D1%81%D0%BE%D2%A3%D2%93%D1%8B-%D0%BD%D2%AF%D0%BA%D1%82%D0%B5/6807379956?i=6807380147&uo=4",
+   "tier": 2,
+   "genres": [
+    "pop",
+    "toi"
+   ],
+   "tags": [
+    "pop",
+    "toi"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6813099516",
+   "title": "Аялдама",
+   "artist": "Abzal Uteshov",
+   "artistId": 1795922058,
+   "artistKey": "abzal-uteshov",
+   "album": "Аялдама - Single",
+   "year": 2025,
+   "durationMs": 192234,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/55/ce/a655ce61-16d9-2659-c91e-0c62a64de178/mzaf_8969009699212803421.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/81/e9/9d81e9cb-0c3a-1424-54cc-ca295bc29fb5/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B0%D1%8F%D0%BB%D0%B4%D0%B0%D0%BC%D0%B0/6813099515?i=6813099516&uo=4",
+   "tier": 2,
+   "genres": [
+    "pop",
+    "toi"
+   ],
+   "tags": [
+    "pop",
+    "toi"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6820637496",
+   "title": "Aru",
+   "artist": "Ernar Amandyq",
+   "artistId": 1553732896,
+   "artistKey": "ernar-amandyq",
+   "album": "Aru - Single",
+   "year": 2026,
+   "durationMs": 159701,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/03/42/6c034222-bbf9-e693-ffda-917a50b70660/mzaf_4600054586069741346.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/71/10/3f711080-aa9e-bcf7-0e09-f0d8efea0fd1/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/aru/6820637485?i=6820637496&uo=4",
+   "tier": 2,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1833323723",
+   "title": "Жақыным",
+   "artist": "Ernar Amandyq",
+   "artistId": 1553732896,
+   "artistKey": "ernar-amandyq",
+   "album": "Жақыным - Single",
+   "year": 2025,
+   "durationMs": 240000,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/7e/2c/467e2cbe-1b4c-cbc3-f72c-6d99f52125b0/mzaf_6806849327362711387.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/57/e0/5b57e0d5-8a7e-b0d5-a702-96b3782a152c/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B6%D0%B0%D2%9B%D1%8B%D0%BD%D1%8B%D0%BC/1833323564?i=1833323723&uo=4",
+   "tier": 2,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1820931848",
+   "title": "КЕТ",
+   "artist": "Ernar Amandyq",
+   "artistId": 1553732896,
+   "artistKey": "ernar-amandyq",
+   "album": "КЕТ - Single",
+   "year": 2025,
+   "durationMs": 192917,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/f2/1e/c5f21ed6-4812-f28c-8d04-446b714644e8/mzaf_2798775030646735152.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/20/59/2320597f-bdea-fbb1-6c4c-6e403f758734/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%BA%D0%B5%D1%82/1820931833?i=1820931848&uo=4",
+   "tier": 2,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1812400110",
+   "title": "Tynda",
+   "artist": "Ernar Amandyq",
+   "artistId": 1553732896,
+   "artistKey": "ernar-amandyq",
+   "album": "Tynda - Single",
+   "year": 2025,
+   "durationMs": 211111,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/b7/13/e1b71329-ca52-492f-12a8-2e92f223ca86/mzaf_16103165603749025756.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/8d/e1/0b8de165-2117-5606-d87f-9e4e86b12659/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/tynda/1812400102?i=1812400110&uo=4",
+   "tier": 2,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1879865292",
+   "title": "Ana",
+   "artist": "Ernar Amandyq",
+   "artistId": 1553732896,
+   "artistKey": "ernar-amandyq",
+   "album": "Ana - Single",
+   "year": 2026,
+   "durationMs": 229762,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/95/0e/a7950eac-b3f8-5cf1-37bc-ea61f5033ce0/mzaf_9940670670083427656.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/6d/44/656d4479-3f7a-6d2b-3164-4139794ec6c8/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/ana/1879865288?i=1879865292&uo=4",
+   "tier": 2,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6810141089",
+   "title": "Sende qalai?",
+   "artist": "Ernar Amandyq & KOBA",
+   "artistId": 1553732896,
+   "artistKey": "ernar-amandyq",
+   "album": "Sende qalai? - Single",
+   "year": 2026,
+   "durationMs": 214002,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/37/71/363771c7-13db-3455-bb79-633af39bc2d5/mzaf_62985331542354693.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/1a/ae/001aae70-45e3-5180-5fc2-f0d8e3b3f1ec/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/sende-qalai/6810141085?i=6810141089&uo=4",
+   "tier": 2,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1835757764",
+   "title": "QYLYQ",
+   "artist": "Kalifarniya",
+   "artistId": 1503068955,
+   "artistKey": "kalifarniya",
+   "album": "QYLYQ - Single",
+   "year": 2025,
+   "durationMs": 183051,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/79/68/2b7968f7-1618-1d27-3924-0fa343eb2c0c/mzaf_7325208282452291128.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/f9/db/d1f9dbd6-c2c0-3b80-52b6-f30cd64804b9/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/qylyq/1835757753?i=1835757764&uo=4",
+   "tier": 2,
+   "genres": [
+    "rap",
+    "pop"
+   ],
+   "tags": [
+    "rap",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1845905019",
+   "title": "Balausa",
+   "artist": "Kalifarniya",
+   "artistId": 1503068955,
+   "artistKey": "kalifarniya",
+   "album": "Balausa - Single",
+   "year": 2025,
+   "durationMs": 198545,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/56/2f/d9562fdf-2d5e-1bce-052e-f000c47c704b/mzaf_6196255491810000747.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/0f/26/3d0f266b-e44b-f607-7c25-4460cfb00321/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/balausa/1845905009?i=1845905019&uo=4",
+   "tier": 2,
+   "genres": [
+    "rap",
+    "pop"
+   ],
+   "tags": [
+    "rap",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6834015696",
+   "title": "Basqasha",
+   "artist": "Kalifarniya",
+   "artistId": 1503068955,
+   "artistKey": "kalifarniya",
+   "album": "Basqasha - Single",
+   "year": 2026,
+   "durationMs": 198510,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/5d/bc/555dbc8e-59e9-42d9-8961-6bbcb3711a5f/mzaf_1878122242592780550.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/4f/ff/ad4fffaa-e223-07b9-d5ab-6d0c51ca2e7b/129489.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/basqasha/6834015694?i=6834015696&uo=4",
+   "tier": 2,
+   "genres": [
+    "rap",
+    "pop"
+   ],
+   "tags": [
+    "rap",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1819454360",
+   "title": "Almaty",
+   "artist": "Kalifarniya",
+   "artistId": 1503068955,
+   "artistKey": "kalifarniya",
+   "album": "Almaty - Single",
+   "year": 2025,
+   "durationMs": 120000,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/d7/82/a2d7826f-3e3f-4da6-fd80-0e0c125dad47/mzaf_3410682966462177829.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/51/85/0b518568-78ad-17a9-14df-d3260e5f459b/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/almaty/1819454357?i=1819454360&uo=4",
+   "tier": 2,
+   "genres": [
+    "rap",
+    "pop"
+   ],
+   "tags": [
+    "rap",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6768723975",
+   "title": "Tolgan-ai",
+   "artist": "Kalifarniya",
+   "artistId": 1503068955,
+   "artistKey": "kalifarniya",
+   "album": "Tolgan-ai - Single",
+   "year": 2026,
+   "durationMs": 197778,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/d3/f1/76d3f10c-5963-b09d-5076-505108c9e161/mzaf_16731466533185767082.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/62/9f/14629f18-aa21-242b-427b-c2377efab622/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/tolgan-ai/6768723969?i=6768723975&uo=4",
+   "tier": 2,
+   "genres": [
+    "rap",
+    "pop"
+   ],
+   "tags": [
+    "rap",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1875927301",
+   "title": "Janym Sen",
+   "artist": "Kalifarniya",
+   "artistId": 1503068955,
+   "artistKey": "kalifarniya",
+   "album": "Janym Sen - Single",
+   "year": 2026,
+   "durationMs": 165600,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/de/8c/01de8cb8-b67e-64a5-4bdc-fc79f37bee04/mzaf_3553029042031910145.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8b/50/5f/8b505f94-448d-553a-de15-25615671d3d9/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/janym-sen/1875927300?i=1875927301&uo=4",
+   "tier": 2,
+   "genres": [
+    "rap",
+    "pop"
+   ],
+   "tags": [
+    "rap",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1813927388",
+   "title": "Sheber",
+   "artist": "Kalifarniya",
+   "artistId": 1503068955,
+   "artistKey": "kalifarniya",
+   "album": "Sheber - Single",
+   "year": 2025,
+   "durationMs": 231864,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/31/c5/2a31c50a-2f5a-7bee-70c2-ba36d51ba1e8/mzaf_2337230699402324246.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/ea/89/8cea89fe-8e59-a80b-faa1-dc271953000d/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/sheber/1813927380?i=1813927388&uo=4",
+   "tier": 2,
+   "genres": [
+    "rap",
+    "pop"
+   ],
+   "tags": [
+    "rap",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6816837374",
+   "title": "Kelsh",
+   "artist": "Kalifarniya",
+   "artistId": 1503068955,
+   "artistKey": "kalifarniya",
+   "album": "Kelsh - Single",
+   "year": 2026,
+   "durationMs": 187251,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/4d/fe/2c4dfe15-adc7-5a70-883d-4a5cf32484b1/mzaf_15891917697942209634.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/59/23/f2592312-5700-7063-8177-397937ae857f/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/kelsh/6816837373?i=6816837374&uo=4",
+   "tier": 2,
+   "genres": [
+    "rap",
+    "pop"
+   ],
+   "tags": [
+    "rap",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1869093943",
+   "title": "Nege?",
+   "artist": "Kalifarniya",
+   "artistId": 1503068955,
+   "artistKey": "kalifarniya",
+   "album": "Nege? - Single",
+   "year": 2026,
+   "durationMs": 197161,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/06/65/0e0665c5-6d26-7cc7-5496-ffe228580422/mzaf_15702931991794927380.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/bd/54/d5bd54cc-64e0-068a-8925-683605cb8bf2/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/nege/1869093936?i=1869093943&uo=4",
+   "tier": 2,
+   "genres": [
+    "rap",
+    "pop"
+   ],
+   "tags": [
+    "rap",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1891691323",
+   "title": "Bireuge",
+   "artist": "Kalifarniya & Syrym Isabaev",
+   "artistId": 1503068955,
+   "artistKey": "kalifarniya",
+   "album": "Bireuge - Single",
+   "year": 2026,
+   "durationMs": 202286,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/ff/ef/40ffef1e-bb49-f3b9-eff5-fe185f60c791/mzaf_3285765366254017612.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/03/09/aa/0309aa70-5481-5826-a822-9c78657fdea6/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/bireuge/1891691322?i=1891691323&uo=4",
+   "tier": 2,
+   "genres": [
+    "rap",
+    "pop"
+   ],
+   "tags": [
+    "rap",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1885539044",
+   "title": "Uaiymdama",
+   "artist": "Kalifarniya & Жугунусов Мирас",
+   "artistId": 1503068955,
+   "artistKey": "kalifarniya",
+   "album": "Uaiymdama - Single",
+   "year": 2026,
+   "durationMs": 163107,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/c6/fa/91c6fac0-9e03-f4e5-0eb7-6b56bd17eb42/mzaf_12090998738439686132.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/57/0c/f8/570cf88b-169e-082d-6ed5-fef2daab5b62/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/uaiymdama/1885538918?i=1885539044&uo=4",
+   "tier": 2,
+   "genres": [
+    "rap",
+    "pop"
+   ],
+   "tags": [
+    "rap",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1889365602",
+   "title": "Quyrshagym",
+   "artist": "Kalifarniya & Turar",
+   "artistId": 1503068955,
+   "artistKey": "kalifarniya",
+   "album": "Quyrshagym - Single",
+   "year": 2026,
+   "durationMs": 169134,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/9e/0a/349e0a7f-dfe5-65ca-5a2a-2e2654200bfb/mzaf_10648222261723371184.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/01/b2/b001b218-4683-4a51-7a3e-76d8a4490b44/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/quyrshagym/1889365250?i=1889365602&uo=4",
+   "tier": 2,
+   "genres": [
+    "rap",
+    "pop"
+   ],
+   "tags": [
+    "rap",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1892457017",
+   "title": "ashy / tatti",
+   "artist": "Ayau & Sadraddin",
+   "artistId": 1640233187,
+   "artistKey": "ayau",
+   "album": "ashy / tatti - Single",
+   "year": 2026,
+   "durationMs": 173637,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/f2/15/abf215da-1250-c15f-257b-c9d28460a711/mzaf_15922031547930040334.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/c5/96/f5c59684-f91b-c720-ab22-189a950f3972/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/ashy-tatti/1892457005?i=1892457017&uo=4",
+   "tier": 2,
+   "genres": [
+    "indie",
+    "rnb"
+   ],
+   "tags": [
+    "indie",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6776541168",
+   "title": "SAĞYNU",
+   "artist": "Ayau & A.Boo",
+   "artistId": 1640233187,
+   "artistKey": "ayau",
+   "album": "LALAGÜL",
+   "year": 2026,
+   "durationMs": 187752,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/d1/2b/85d12b4f-c52b-fda3-c7d7-d861efc348c0/mzaf_435168126751828553.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/1b/d7/6a1bd71a-56b7-db04-dfc0-4835bc119814/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/sa%C4%9Fynu/6776541151?i=6776541168&uo=4",
+   "tier": 2,
+   "genres": [
+    "indie",
+    "rnb"
+   ],
+   "tags": [
+    "indie",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1830256534",
+   "title": "KET",
+   "artist": "Ayau",
+   "artistId": 1640233187,
+   "artistKey": "ayau",
+   "album": "KET - Single",
+   "year": 2025,
+   "durationMs": 222017,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/26/cb/5026cbf6-b585-bffe-1e8c-6f5b6a588096/mzaf_5520691610058750057.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f1/1e/5e/f11e5e1b-0276-3284-5581-505492a03925/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/ket/1830256362?i=1830256534&uo=4",
+   "tier": 2,
+   "genres": [
+    "indie",
+    "rnb"
+   ],
+   "tags": [
+    "indie",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6776541158",
+   "title": "SÜI",
+   "artist": "Ayau",
+   "artistId": 1640233187,
+   "artistKey": "ayau",
+   "album": "LALAGÜL",
+   "year": 2026,
+   "durationMs": 131608,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/44/0d/73440df4-7d66-8d31-0c13-742c61ba25fa/mzaf_13702012274983825773.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/1b/d7/6a1bd71a-56b7-db04-dfc0-4835bc119814/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/s%C3%BCi/6776541151?i=6776541158&uo=4",
+   "tier": 2,
+   "genres": [
+    "indie",
+    "rnb"
+   ],
+   "tags": [
+    "indie",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6776541473",
+   "title": "LALAGÜL",
+   "artist": "Ayau",
+   "artistId": 1640233187,
+   "artistKey": "ayau",
+   "album": "LALAGÜL",
+   "year": 2026,
+   "durationMs": 162040,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/07/6e/6c076e72-50a6-6926-3bd6-a3ad101551c5/mzaf_13696062424107389478.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/1b/d7/6a1bd71a-56b7-db04-dfc0-4835bc119814/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/lalag%C3%BCl/6776541151?i=6776541473&uo=4",
+   "tier": 2,
+   "genres": [
+    "indie",
+    "rnb"
+   ],
+   "tags": [
+    "indie",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1860661803",
+   "title": "JANA JYL",
+   "artist": "Ayau",
+   "artistId": 1640233187,
+   "artistKey": "ayau",
+   "album": "JANA JYL - Single",
+   "year": 2025,
+   "durationMs": 196800,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/e1/f6/17e1f6e2-98be-011f-4234-f373e80c3843/mzaf_11368580399911743939.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/db/4b/1adb4b4a-fd79-2dd0-ae85-d91e42e856d8/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/jana-jyl/1860661797?i=1860661803&uo=4",
+   "tier": 2,
+   "genres": [
+    "indie",
+    "rnb"
+   ],
+   "tags": [
+    "indie",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6776541444",
+   "title": "JALĞYZ SEN",
+   "artist": "Ayau",
+   "artistId": 1640233187,
+   "artistKey": "ayau",
+   "album": "LALAGÜL",
+   "year": 2026,
+   "durationMs": 156030,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/56/e9/9756e971-171e-83d7-bb56-72ed5848d331/mzaf_2792356857376024232.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/1b/d7/6a1bd71a-56b7-db04-dfc0-4835bc119814/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/jal%C4%9Fyz-sen/6776541151?i=6776541444&uo=4",
+   "tier": 2,
+   "genres": [
+    "indie",
+    "rnb"
+   ],
+   "tags": [
+    "indie",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6776541462",
+   "title": "SEN EMES",
+   "artist": "Ayau",
+   "artistId": 1640233187,
+   "artistKey": "ayau",
+   "album": "LALAGÜL",
+   "year": 2026,
+   "durationMs": 154006,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/82/b2/d282b275-83dc-1395-05a3-9639ed73805e/mzaf_1364366289554842752.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/1b/d7/6a1bd71a-56b7-db04-dfc0-4835bc119814/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/sen-emes/6776541151?i=6776541462&uo=4",
+   "tier": 2,
+   "genres": [
+    "indie",
+    "rnb"
+   ],
+   "tags": [
+    "indie",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6776541165",
+   "title": "QYZĞANAMYN",
+   "artist": "Ayau",
+   "artistId": 1640233187,
+   "artistKey": "ayau",
+   "album": "LALAGÜL",
+   "year": 2026,
+   "durationMs": 134467,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/ec/61/dfec6179-f36d-c01d-be33-afe8b6d8728d/mzaf_15227728042279138763.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/1b/d7/6a1bd71a-56b7-db04-dfc0-4835bc119814/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/qyz%C4%9Fanamyn/6776541151?i=6776541165&uo=4",
+   "tier": 2,
+   "genres": [
+    "indie",
+    "rnb"
+   ],
+   "tags": [
+    "indie",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6776541455",
+   "title": "ÄDEMI",
+   "artist": "Ayau & ZAQ",
+   "artistId": 1640233187,
+   "artistKey": "ayau",
+   "album": "LALAGÜL",
+   "year": 2026,
+   "durationMs": 120516,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/8a/72/0e8a7257-966a-537f-4412-dc8fa440896c/mzaf_1192631469120553519.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/1b/d7/6a1bd71a-56b7-db04-dfc0-4835bc119814/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%C3%A4demi/6776541151?i=6776541455&uo=4",
+   "tier": 2,
+   "genres": [
+    "indie",
+    "rnb"
+   ],
+   "tags": [
+    "indie",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1715481843",
+   "title": "bile!",
+   "artist": "Ayau",
+   "artistId": 1640233187,
+   "artistKey": "ayau",
+   "album": "AYAULYM",
+   "year": 2023,
+   "durationMs": 142625,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/7c/c1/577cc174-300b-771e-0733-cbfd086f3c29/mzaf_11710281036733315570.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6e/21/08/6e2108c2-0da0-fbef-7637-43e514931698/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/bile/1715481464?i=1715481843&uo=4",
+   "tier": 2,
+   "genres": [
+    "indie",
+    "rnb"
+   ],
+   "tags": [
+    "indie",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1875943327",
+   "title": "tek sen",
+   "artist": "ORYNKHAN",
+   "artistId": 1482152810,
+   "artistKey": "orynkhan",
+   "album": "tek sen - Single",
+   "year": 2026,
+   "durationMs": 208817,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/97/95/d9979507-05de-9bce-a5ab-530fe439b88a/mzaf_6365895662229758140.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/29/65/132965ba-81b0-0fdd-fbf6-bd448550d8ef/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/tek-sen/1875943321?i=1875943327&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop",
+    "rnb"
+   ],
+   "tags": [
+    "pop",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1778039587",
+   "title": "qanat jaia",
+   "artist": "ORYNKHAN",
+   "artistId": 1482152810,
+   "artistKey": "orynkhan",
+   "album": "qanat jaia - Single",
+   "year": 2024,
+   "durationMs": 219286,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/9c/43/f99c43ab-f32b-5804-5cd0-add6f7a59693/mzaf_16968864253066978427.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/ea/6d/faea6df8-6f69-e77b-36e6-b62e46d63284/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/qanat-jaia/1778039585?i=1778039587&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop",
+    "rnb"
+   ],
+   "tags": [
+    "pop",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6774920155",
+   "title": "Almaty",
+   "artist": "Marhaba Sabi",
+   "artistId": 1495350941,
+   "artistKey": "marhaba-sabi",
+   "album": "Almaty - Single",
+   "year": 2026,
+   "durationMs": 198315,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/31/a2/3431a2b4-182b-c1b6-4557-c578ee600754/mzaf_6087759961821236420.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/58/b0/da58b054-e5e3-fa43-6dc5-344b6a596d8d/artwork.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/almaty/6774920153?i=6774920155&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1799947518",
+   "title": "Boldy",
+   "artist": "Marhaba Sabi",
+   "artistId": 1495350941,
+   "artistKey": "marhaba-sabi",
+   "album": "Boldy - Single",
+   "year": 2025,
+   "durationMs": 203473,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/78/f1/6b78f165-f0b6-5e8e-f684-a89aae697201/mzaf_6935284187083265034.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ea/c1/7b/eac17bf9-9c26-f269-a4f0-546e957e9c38/artwork.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/boldy/1799947517?i=1799947518&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1789903539",
+   "title": "Ömır senen jeñılmespın",
+   "artist": "Marhaba Sabi",
+   "artistId": 1495350941,
+   "artistKey": "marhaba-sabi",
+   "album": "Ömır senen jeñılmespın - Single",
+   "year": 2025,
+   "durationMs": 181500,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/55/b3/7055b3cd-ee7a-123a-145d-79709a738384/mzaf_18445457682308795318.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/33/6c/6c336cec-9b33-9b6f-91f5-65e30604b357/artwork.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%C3%B6m%C4%B1r-senen-je%C3%B1%C4%B1lmesp%C4%B1n/1789903538?i=1789903539&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1809941050",
+   "title": "Jetpeidı",
+   "artist": "Marhaba Sabi",
+   "artistId": 1495350941,
+   "artistKey": "marhaba-sabi",
+   "album": "Jetpeidı - Single",
+   "year": 2025,
+   "durationMs": 193019,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/fb/4b/71fb4b04-e7a8-a66b-7210-dfb6c2f2c7c0/mzaf_4122813789240395254.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/11/d4/af11d47e-7b9d-4cf5-ef86-86bd0b3fa380/artwork.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/jetpeid%C4%B1/1809941049?i=1809941050&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1868096238",
+   "title": "Алып кет OST \"Ғашықпын саған\"",
+   "artist": "Marhaba Sabi",
+   "artistId": 1495350941,
+   "artistKey": "marhaba-sabi",
+   "album": "Алып кет OST \"Ғашықпын саған\" - Single",
+   "year": 2026,
+   "durationMs": 185122,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/46/75/a146753b-1461-c1b4-15f8-fd0a3e28428d/mzaf_5456031058994818896.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7e/0c/f2/7e0cf238-4971-c3c6-ce09-33e94cb331ee/artwork.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B0%D0%BB%D1%8B%D0%BF-%D0%BA%D0%B5%D1%82-ost-%D2%93%D0%B0%D1%88%D1%8B%D2%9B%D0%BF%D1%8B%D0%BD-%D1%81%D0%B0%D2%93%D0%B0%D0%BD/1868096237?i=1868096238&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6786077243",
+   "title": "Men kelem",
+   "artist": "Marhaba Sabi",
+   "artistId": 1495350941,
+   "artistKey": "marhaba-sabi",
+   "album": "Men kelem - Single",
+   "year": 2026,
+   "durationMs": 200171,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/19/3a/c7193a73-e7ed-5e9d-0620-3a5a5a3690d4/mzaf_109133934217927085.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/2b/2d/742b2dd7-6f30-59e1-e935-f6294129c9fe/artwork.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/men-kelem/6786077242?i=6786077243&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1877895992",
+   "title": "Mama, bolma alañ",
+   "artist": "Marhaba Sabi",
+   "artistId": 1495350941,
+   "artistKey": "marhaba-sabi",
+   "album": "Mama, bolma alañ - Single",
+   "year": 2026,
+   "durationMs": 180000,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/61/57/8b615704-c21d-e917-f34a-a206902b1a76/mzaf_18392376372933939517.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ae/50/78/ae507862-570d-c5cd-264d-04c976d77d2b/artwork.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/mama-bolma-ala%C3%B1/1877895721?i=1877895992&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6830719786",
+   "title": "Kuzgı mūñ",
+   "artist": "Marhaba Sabi",
+   "artistId": 1495350941,
+   "artistKey": "marhaba-sabi",
+   "album": "Kuzgı mūñ - Single",
+   "year": 2026,
+   "durationMs": 173739,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/2c/6a/172c6a40-75c8-5d11-d9e2-6f4527c382e6/mzaf_1809578792367642742.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/8e/71/298e71c0-ddda-2e57-ba10-a891a1bca907/artwork.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/kuzg%C4%B1-m%C5%AB%C3%B1/6830719785?i=6830719786&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6809525109",
+   "title": "sät",
+   "artist": "Yenlik",
+   "artistId": 1563189953,
+   "artistKey": "yenlik",
+   "album": "sät - Single",
+   "year": 2026,
+   "durationMs": 118800,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/8f/53/838f5328-6311-2a4d-e463-dd8b6a88291b/mzaf_836169507313530396.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/ba/f8/81baf837-b6c3-943e-7d09-4a7d5b368ff5/8721554469830.png/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/s%C3%A4t/6809524898?i=6809525109&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop",
+    "indie"
+   ],
+   "tags": [
+    "pop",
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6834015535",
+   "title": "Bärin al",
+   "artist": "Yenlik",
+   "artistId": 1563189953,
+   "artistKey": "yenlik",
+   "album": "Bärin al - Single",
+   "year": 2026,
+   "durationMs": 123700,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/24/c8/e524c8bb-f37d-046c-b22b-f08c12639020/mzaf_8284844708423254315.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/bb/8d/4abb8dfb-a963-ee17-e582-35bf966e4eed/129488.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/b%C3%A4rin-al/6834015532?i=6834015535&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop",
+    "indie"
+   ],
+   "tags": [
+    "pop",
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1840687220",
+   "title": "Ökpeletpe",
+   "artist": "Yenlik",
+   "artistId": 1563189953,
+   "artistKey": "yenlik",
+   "album": "Ökpeletpe - Single",
+   "year": 2025,
+   "durationMs": 178065,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/bc/cc/c7bccc0d-f089-8b38-b9f8-74d82cb9122a/mzaf_11356032643430087126.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/34/bb/f5/34bbf517-3bbd-979b-d892-16e0df38b665/3617395631725.png/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%C3%B6kpeletpe/1840687219?i=1840687220&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop",
+    "indie"
+   ],
+   "tags": [
+    "pop",
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6813135122",
+   "title": "Sebep",
+   "artist": "Yenlik & Ulukmanapo",
+   "artistId": 1563189953,
+   "artistKey": "yenlik",
+   "album": "Sebep - Single",
+   "year": 2026,
+   "durationMs": 154080,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/10/69/3110691c-6c87-72d5-3f93-2301a93db7c5/mzaf_7461377982251211440.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/8e/7e/028e7e03-504d-92cb-e672-28871c2318f0/8721554929310.png/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/sebep/6813135121?i=6813135122&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop",
+    "indie"
+   ],
+   "tags": [
+    "pop",
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6776403111",
+   "title": "Qabyl Al",
+   "artist": "Kunzharyq",
+   "artistId": 90790884,
+   "artistKey": "kunzharyq",
+   "album": "Qabyl Al - Single",
+   "year": 2026,
+   "durationMs": 234424,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/27/9b/47279b74-08bd-5835-436b-0ea0705d1a01/mzaf_16094113136163017603.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/83/f4/c6/83f4c6e5-11d5-a468-51b0-19405bd1c3b3/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/qabyl-al/6776403104?i=6776403111&uo=4",
+   "tier": 3,
+   "genres": [
+    "indie"
+   ],
+   "tags": [
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1795742234",
+   "title": "Men barmyn ba?",
+   "artist": "Kunzharyq",
+   "artistId": 90790884,
+   "artistKey": "kunzharyq",
+   "album": "Men barmyn ba? - Single",
+   "year": 2025,
+   "durationMs": 209644,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/31/8a/cf318afb-da2a-8fbb-711b-0237da9436f4/mzaf_14627289401858653502.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/37/f0/9b/37f09b64-1a1d-4a20-10a6-f2761122054d/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/men-barmyn-ba/1795742227?i=1795742234&uo=4",
+   "tier": 3,
+   "genres": [
+    "indie"
+   ],
+   "tags": [
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1822982681",
+   "title": "Korip em (feat. ZAQ)",
+   "artist": "Kunzharyq",
+   "artistId": 90790884,
+   "artistKey": "kunzharyq",
+   "album": "Korip em (feat. ZAQ) - Single",
+   "year": 2025,
+   "durationMs": 179178,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/55/28/4b5528f3-53a5-a3e6-f1a8-225544b733c9/mzaf_8363004578987821581.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/49/08/4149089f-954d-f1e3-46b8-4206c096a793/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/korip-em-feat-zaq/1822982670?i=1822982681&uo=4",
+   "tier": 3,
+   "genres": [
+    "indie"
+   ],
+   "tags": [
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1886653013",
+   "title": "Терең дем ал (From \"Ерекше\")",
+   "artist": "Taspay",
+   "artistId": 1444102191,
+   "artistKey": "taspay",
+   "album": "Терең дем ал (From \"Ерекше\") - Single",
+   "year": 2026,
+   "durationMs": 174750,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/6f/ec/fd6fece7-7bd5-bf96-f75a-0f36c6502705/mzaf_6088610163200391590.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/9b/34/989b3466-93ca-6f2b-323d-feb00b781e84/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D1%82%D0%B5%D1%80%D0%B5%D2%A3-%D0%B4%D0%B5%D0%BC-%D0%B0%D0%BB-from-%D0%B5%D1%80%D0%B5%D0%BA%D1%88%D0%B5/1886653007?i=1886653013&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6813939084",
+   "title": "Әрі Жақын, Әрі Алыс",
+   "artist": "Taspay",
+   "artistId": 1444102191,
+   "artistKey": "taspay",
+   "album": "Әрі Жақын, Әрі Алыс - Single",
+   "year": 2026,
+   "durationMs": 261780,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/88/b7/9a88b7f2-6176-e376-cf1f-bb212978235e/mzaf_3308162746547925782.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/80/f2/c280f23b-a576-c508-25f4-71814a0c79e6/1421999.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D3%99%D1%80%D1%96-%D0%B6%D0%B0%D2%9B%D1%8B%D0%BD-%D3%99%D1%80%D1%96-%D0%B0%D0%BB%D1%8B%D1%81/6813939083?i=6813939084&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1799896386",
+   "title": "Қандай болсаң да",
+   "artist": "Dastan Orazbekov",
+   "artistId": 1564595609,
+   "artistKey": "dastan-orazbekov",
+   "album": "Қандай болсаң да - Single",
+   "year": 2025,
+   "durationMs": 178395,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/25/6b/a8256bc4-04b9-2c8b-2be4-5e51023c2991/mzaf_8669922375572823654.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/60/d1/1e60d10f-4445-8cc6-35ca-cd009a2b1134/0.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D2%9B%D0%B0%D0%BD%D0%B4%D0%B0%D0%B9-%D0%B1%D0%BE%D0%BB%D1%81%D0%B0%D2%A3-%D0%B4%D0%B0/1799896385?i=1799896386&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1880818118",
+   "title": "Kitap",
+   "artist": "Dastan Orazbekov",
+   "artistId": 1564595609,
+   "artistKey": "dastan-orazbekov",
+   "album": "Kitap - Single",
+   "year": 2026,
+   "durationMs": 186931,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/41/a0/2c41a0a2-32b9-f262-3d42-044e9990f758/mzaf_17414130003125724312.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/84/2a/06842af9-8f71-ea1c-cfa6-dd8080fc942a/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/kitap/1880818111?i=1880818118&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6829725939",
+   "title": "Omirdi sui (feat. Аль Nasr)",
+   "artist": "Dastan Orazbekov",
+   "artistId": 1564595609,
+   "artistKey": "dastan-orazbekov",
+   "album": "Omirdi sui (feat. Аль Nasr) - Single",
+   "year": 2026,
+   "durationMs": 221600,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/c6/90/98c69029-16a1-043c-c6cd-1983e7a2e2a0/mzaf_18042513553694754588.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/f6/9b/47f69bb5-0d30-365e-8a12-afffb3d2f289/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/omirdi-sui-feat-%D0%B0%D0%BB%D1%8C-nasr/6829725933?i=6829725939&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1860311491",
+   "title": "Seruen",
+   "artist": "Dastan Orazbekov",
+   "artistId": 1564595609,
+   "artistKey": "dastan-orazbekov",
+   "album": "Seruen - Single",
+   "year": 2025,
+   "durationMs": 196184,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/ca/1a/b9ca1a26-a3dc-5737-20e2-7869b6642004/mzaf_9285525313925644106.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8c/cc/3b/8ccc3baf-6fd2-3ea1-261a-22899a6f5e51/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/seruen/1860311483?i=1860311491&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6764656355",
+   "title": "Ыстық Жүрегіңмен",
+   "artist": "Dastan Orazbekov",
+   "artistId": 1564595609,
+   "artistKey": "dastan-orazbekov",
+   "album": "Ыстық Жүрегіңмен - Single",
+   "year": 2026,
+   "durationMs": 167331,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/45/ee/f445ee83-5d09-c0ed-bc4c-e764cb3bebfa/mzaf_5143205477051289462.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3f/d2/67/3fd2672a-ec4d-0b01-4a7d-4aaaf6049480/7422518039007.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D1%8B%D1%81%D1%82%D1%8B%D2%9B-%D0%B6%D2%AF%D1%80%D0%B5%D0%B3%D1%96%D2%A3%D0%BC%D0%B5%D0%BD/1895866978?i=6764656355&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1870341054",
+   "title": "Qūs joly",
+   "artist": "Dastan Orazbekov",
+   "artistId": 1564595609,
+   "artistKey": "dastan-orazbekov",
+   "album": "Qūs joly - Single",
+   "year": 2026,
+   "durationMs": 190958,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/b6/84/cfb684c8-8c63-d601-19f8-d8043b996dc0/mzaf_17870242102428625546.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/a1/fa/1ba1faf8-8849-f28e-9ae0-344648cb1845/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/q%C5%ABs-joly/1870341050?i=1870341054&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1813088023",
+   "title": "Жаныңда болу",
+   "artist": "Dastan Orazbekov",
+   "artistId": 1564595609,
+   "artistKey": "dastan-orazbekov",
+   "album": "Жаныңда болу - Single",
+   "year": 2025,
+   "durationMs": 259636,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/b7/52/bcb7521d-0276-08c6-1442-de12b6b9d5f4/mzaf_14641649067590374395.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/85/07/04/850704d1-ecc4-5334-6c56-8966abc27902/0.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B6%D0%B0%D0%BD%D1%8B%D2%A3%D0%B4%D0%B0-%D0%B1%D0%BE%D0%BB%D1%83/1813088022?i=1813088023&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6814783560",
+   "title": "Sen barda",
+   "artist": "Dastan Orazbekov & Baglan Zholdasov",
+   "artistId": 1564595609,
+   "artistKey": "dastan-orazbekov",
+   "album": "Sen barda - Single",
+   "year": 2026,
+   "durationMs": 215853,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/0d/1b/050d1b09-fe8d-ed97-a555-0cc348c9159d/mzaf_305333453259081637.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/2a/0a/c12a0a46-72ff-acd8-eb0b-23d0b85e7be2/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/sen-barda/6814783559?i=6814783560&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1793553245",
+   "title": "Dunie",
+   "artist": "Qanay",
+   "artistId": 1566706580,
+   "artistKey": "qanay",
+   "album": "Dunie - Single",
+   "year": 2025,
+   "durationMs": 175819,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/bb/21/90bb219c-7244-feb4-40c9-611d0fa38cd4/mzaf_14078959332109012014.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4b/11/02/4b1102f2-a72b-e416-e2b3-5926351a2fb9/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/dunie/1793553240?i=1793553245&uo=4",
+   "tier": 4,
+   "genres": [
+    "pop",
+    "rnb"
+   ],
+   "tags": [
+    "pop",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1806052269",
+   "title": "kol say",
+   "artist": "Qanay",
+   "artistId": 1566706580,
+   "artistKey": "qanay",
+   "album": "kol say - Single",
+   "year": 2025,
+   "durationMs": 153231,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/a0/90/12a090c5-3a30-93c1-3368-c811a267cf6e/mzaf_8192841581750681467.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ce/6e/89/ce6e89ff-60d6-e8a8-55db-b7dd11c1c43c/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/kol-say/1806052258?i=1806052269&uo=4",
+   "tier": 4,
+   "genres": [
+    "pop",
+    "rnb"
+   ],
+   "tags": [
+    "pop",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6826244717",
+   "title": "Asylym-ai",
+   "artist": "Qanay",
+   "artistId": 1566706580,
+   "artistKey": "qanay",
+   "album": "Asylym-ai - Single",
+   "year": 2026,
+   "durationMs": 197895,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/36/22/21362203-f9d7-7d6f-f674-7921ac652bc7/mzaf_16125358350087550016.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/32/07/3c320735-8761-f3e9-a067-e5d2e422d8d7/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/asylym-ai/6826244632?i=6826244717&uo=4",
+   "tier": 4,
+   "genres": [
+    "pop",
+    "rnb"
+   ],
+   "tags": [
+    "pop",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1835983711",
+   "title": "Өр Өрме",
+   "artist": "Qanay",
+   "artistId": 1566706580,
+   "artistKey": "qanay",
+   "album": "Өр Өрме - Single",
+   "year": 2025,
+   "durationMs": 129000,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/63/a2/4463a219-bcf0-5b4a-d7dd-325eb23277c9/mzaf_10621062134356015259.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/46/4c/10464c0b-61fb-80fd-016d-6c87d3f7a110/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D3%A9%D1%80-%D3%A9%D1%80%D0%BC%D0%B5/1835983483?i=1835983711&uo=4",
+   "tier": 4,
+   "genres": [
+    "pop",
+    "rnb"
+   ],
+   "tags": [
+    "pop",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1884064626",
+   "title": "RAUSHAN GÜL",
+   "artist": "Qanay",
+   "artistId": 1566706580,
+   "artistKey": "qanay",
+   "album": "RAUSHAN GÜL - Single",
+   "year": 2026,
+   "durationMs": 169950,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/1c/f3/ce1cf3ce-8ac6-999c-fe44-39b8ac41c833/mzaf_2375809552074376704.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/db/8b/4d/db8b4d3e-ee44-c3c6-ecc4-d703e70f1357/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/raushan-gu-l/1884064615?i=1884064626&uo=4",
+   "tier": 4,
+   "genres": [
+    "pop",
+    "rnb"
+   ],
+   "tags": [
+    "pop",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6764407894",
+   "title": "Bári ötkinshi",
+   "artist": "Qanay",
+   "artistId": 1566706580,
+   "artistKey": "qanay",
+   "album": "Bári ötkinshi - Single",
+   "year": 2026,
+   "durationMs": 140500,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/5f/5b/bc5f5bc4-f51b-a043-1fd9-81de87ab0922/mzaf_2643488468193038656.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d0/24/2e/d0242e45-c062-cc81-ff89-2edc64b0f2dc/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/ba-ri-o-tkinshi/1895767273?i=6764407894&uo=4",
+   "tier": 4,
+   "genres": [
+    "pop",
+    "rnb"
+   ],
+   "tags": [
+    "pop",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1825575006",
+   "title": "BIZGE NE?!",
+   "artist": "Qanay & Amina Esimzhan",
+   "artistId": 1566706580,
+   "artistKey": "qanay",
+   "album": "BIZGE NE?! - Single",
+   "year": 2025,
+   "durationMs": 151023,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/84/9f/26849f31-faf6-877e-6fbc-66a5205b1695/mzaf_10223353816759486391.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/3b/4e/243b4e7c-0999-1e98-b0f1-5ba759bead98/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/bizge-ne/1825575001?i=1825575006&uo=4",
+   "tier": 4,
+   "genres": [
+    "pop",
+    "rnb"
+   ],
+   "tags": [
+    "pop",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1808948297",
+   "title": "KÜL!",
+   "artist": "jeltoksan.",
+   "artistId": 1442482326,
+   "artistKey": "jeltoksan",
+   "album": "KÜL! - Single",
+   "year": 2025,
+   "durationMs": 184000,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/cf/02/3fcf022c-a0b7-858c-d23a-e3344d38ec43/mzaf_16874493205541952036.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/99/50/619950f7-0360-6a5e-4da0-193ea700813d/2_001_jeltoksan-KUL.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/k%C3%BCl/1808948295?i=1808948297&uo=4",
+   "tier": 4,
+   "genres": [
+    "indie"
+   ],
+   "tags": [
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6838342922",
+   "title": "Laulasyn",
+   "artist": "jeltoksan.",
+   "artistId": 1442482326,
+   "artistKey": "jeltoksan",
+   "album": "Laulasyn - Single",
+   "year": 2026,
+   "durationMs": 243750,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/24/06/e2240680-af1e-ec45-54bb-25a199eb7880/mzaf_4717685607505135728.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/33/f9/5433f965-a24e-aeb4-8ff5-c4c5fc462a26/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/laulasyn/6838342921?i=6838342922&uo=4",
+   "tier": 4,
+   "genres": [
+    "indie"
+   ],
+   "tags": [
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6807321357",
+   "title": "Күттай",
+   "artist": "MYNBAY",
+   "artistId": 1713508621,
+   "artistKey": "mynbay",
+   "album": "Күттай - Single",
+   "year": 2026,
+   "durationMs": 169691,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/ca/8f/daca8f7b-27d6-60fd-77b3-705e89be81a0/mzaf_10867309015291976712.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/94/67/47946753-1cd4-2414-a772-0403ef18e0c5/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%BA%D2%AF%D1%82%D1%82%D0%B0%D0%B9/6807321351?i=6807321357&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1847736465",
+   "title": "Құрбы",
+   "artist": "MYNBAY",
+   "artistId": 1713508621,
+   "artistKey": "mynbay",
+   "album": "Құрбы - Single",
+   "year": 2025,
+   "durationMs": 141322,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/25/b4/5d25b482-dbad-16ce-aef6-43f76ce0e1ec/mzaf_2965701239285190362.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/b9/5a/ebb95acf-d6b4-f97f-0d35-dcd4340f3076/8721416641732.png/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D2%9B%D2%B1%D1%80%D0%B1%D1%8B/1847736464?i=1847736465&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1888152600",
+   "title": "Әтір",
+   "artist": "MYNBAY",
+   "artistId": 1713508621,
+   "artistKey": "mynbay",
+   "album": "Әтір - Single",
+   "year": 2026,
+   "durationMs": 150259,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/58/34/e65834f2-3354-b184-4e23-ac57fed11823/mzaf_13969056348043245030.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/d4/7c/05d47ca0-73c2-e91c-96e2-5a86baca1a60/3618026738677.png/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D3%99%D1%82%D1%96%D1%80/1888152599?i=1888152600&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1847926340",
+   "title": "Махаббатым және дертім",
+   "artist": "MYNBAY",
+   "artistId": 1713508621,
+   "artistKey": "mynbay",
+   "album": "Махаббатым және дертім - Single",
+   "year": 2025,
+   "durationMs": 153470,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/8d/e7/318de792-62a5-178f-d544-f5e46e429dee/mzaf_17822653518965988893.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/1f/38/5c1f38e8-7ff7-a166-bd8f-59b63b6d1b29/3617393831813.png/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%BC%D0%B0%D1%85%D0%B0%D0%B1%D0%B1%D0%B0%D1%82%D1%8B%D0%BC-%D0%B6%D3%99%D0%BD%D0%B5-%D0%B4%D0%B5%D1%80%D1%82%D1%96%D0%BC/1847926339?i=1847926340&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6773527807",
+   "title": "Бақытқа бірге барайық",
+   "artist": "MYNBAY",
+   "artistId": 1713508621,
+   "artistKey": "mynbay",
+   "album": "Бақытқа бірге барайық - Single",
+   "year": 2025,
+   "durationMs": 165017,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/a4/bc/59a4bc9f-eed2-fd8a-b24e-650a65277ea0/mzaf_16717649681199115213.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/f9/03/daf903bd-0289-fa4a-6893-9df72ab6dff5/3617669391942.png/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B1%D0%B0%D2%9B%D1%8B%D1%82%D2%9B%D0%B0-%D0%B1%D1%96%D1%80%D0%B3%D0%B5-%D0%B1%D0%B0%D1%80%D0%B0%D0%B9%D1%8B%D2%9B/6773527806?i=6773527807&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6809739689",
+   "title": "Құшақ",
+   "artist": "MYNBAY",
+   "artistId": 1713508621,
+   "artistKey": "mynbay",
+   "album": "Құшақ - Single",
+   "year": 2025,
+   "durationMs": 164842,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/93/b8/56/93b85685-7937-826c-96ae-3fc9cc572b76/mzaf_14979438702355509071.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/5e/8e/4b5e8e87-7d8c-ef64-5699-281394636bb5/3618020853741.png/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D2%9B%D2%B1%D1%88%D0%B0%D2%9B/6809739688?i=6809739689&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6805473851",
+   "title": "Жүрек",
+   "artist": "MYNBAY",
+   "artistId": 1713508621,
+   "artistKey": "mynbay",
+   "album": "Жүрек - Single",
+   "year": 2026,
+   "durationMs": 177825,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/9f/7a/529f7a23-0922-e5fd-ed18-71d84fc404e5/mzaf_12040383354149236501.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/21/63/bc/2163bcad-41c8-c6dc-e2ce-2a40d99d7683/3618110878791.png/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B6%D2%AF%D1%80%D0%B5%D0%BA/6805473850?i=6805473851&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1851181378",
+   "title": "JAKSY KOREM",
+   "artist": "MEREY",
+   "artistId": 1635939473,
+   "artistKey": "merey",
+   "album": "HIGANBANA",
+   "year": 2025,
+   "durationMs": 189922,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/7f/70/ed7f7075-988b-330a-79b2-269f744faff1/mzaf_13064791006108975691.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/e3/5d/18e35d96-1def-e95e-bc19-22bf7fbf753d/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/jaksy-korem/1851181053?i=1851181378&uo=4",
+   "tier": 4,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1800034085",
+   "title": "DURYS",
+   "artist": "MEREY",
+   "artistId": 1635939473,
+   "artistKey": "merey",
+   "album": "DURYS - Single",
+   "year": 2025,
+   "durationMs": 142759,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/07/32/b9073227-89ab-b374-386b-ca7159480027/mzaf_2089626283987251755.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ea/41/7c/ea417cb0-47aa-26b2-e71b-b5efd91f7ce0/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/durys/1800034076?i=1800034085&uo=4",
+   "tier": 4,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1851181382",
+   "title": "SABYN",
+   "artist": "MEREY",
+   "artistId": 1635939473,
+   "artistKey": "merey",
+   "album": "HIGANBANA",
+   "year": 2025,
+   "durationMs": 175294,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/20/d6/8720d677-9a3d-c555-fea4-4d2e97afe406/mzaf_13461129099977333415.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/e3/5d/18e35d96-1def-e95e-bc19-22bf7fbf753d/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/sabyn/1851181053?i=1851181382&uo=4",
+   "tier": 4,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1851181399",
+   "title": "FARFOR JUREK",
+   "artist": "MEREY",
+   "artistId": 1635939473,
+   "artistKey": "merey",
+   "album": "HIGANBANA",
+   "year": 2025,
+   "durationMs": 243600,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/c8/a4/cec8a49a-9c81-55aa-78a1-f52add40c77b/mzaf_14533119382396687256.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/e3/5d/18e35d96-1def-e95e-bc19-22bf7fbf753d/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/farfor-jurek/1851181053?i=1851181399&uo=4",
+   "tier": 4,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1851181292",
+   "title": "BASQASHA",
+   "artist": "MEREY",
+   "artistId": 1635939473,
+   "artistKey": "merey",
+   "album": "HIGANBANA",
+   "year": 2025,
+   "durationMs": 210000,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/fc/af/30fcafdc-d571-af65-faff-eaea13952117/mzaf_16386989387977634510.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/e3/5d/18e35d96-1def-e95e-bc19-22bf7fbf753d/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/basqasha/1851181053?i=1851181292&uo=4",
+   "tier": 4,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1851181401",
+   "title": "AZYRAQ",
+   "artist": "MEREY",
+   "artistId": 1635939473,
+   "artistKey": "merey",
+   "album": "HIGANBANA",
+   "year": 2025,
+   "durationMs": 251077,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/ca/95/55ca9570-b750-e0f1-172b-938a6a1dd0db/mzaf_1262625583622651058.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/e3/5d/18e35d96-1def-e95e-bc19-22bf7fbf753d/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/azyraq/1851181053?i=1851181401&uo=4",
+   "tier": 4,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1851181386",
+   "title": "KESHIR",
+   "artist": "MEREY",
+   "artistId": 1635939473,
+   "artistKey": "merey",
+   "album": "HIGANBANA",
+   "year": 2025,
+   "durationMs": 205385,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/0c/44/210c4481-6760-a07c-18dc-87eed6fa209b/mzaf_17712740771281849405.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/e3/5d/18e35d96-1def-e95e-bc19-22bf7fbf753d/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/keshir/1851181053?i=1851181386&uo=4",
+   "tier": 4,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1851181062",
+   "title": "JALANASH",
+   "artist": "MEREY",
+   "artistId": 1635939473,
+   "artistKey": "merey",
+   "album": "HIGANBANA",
+   "year": 2025,
+   "durationMs": 193549,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/5d/4a/e35d4aeb-18f2-3cf3-66ce-7c0acad162ac/mzaf_8430226126425787139.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/e3/5d/18e35d96-1def-e95e-bc19-22bf7fbf753d/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/jalanash/1851181053?i=1851181062&uo=4",
+   "tier": 4,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6801065914",
+   "title": "shañ-shañ",
+   "artist": "MEREY & Olzhas Nai",
+   "artistId": 1635939473,
+   "artistKey": "merey",
+   "album": "RUKH MUSIC vol.1",
+   "year": 2026,
+   "durationMs": 129655,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/e6/41/70e6418c-b7aa-88a3-d69a-473617dbad2e/mzaf_17974299179751767284.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/29/28/362928cd-1883-07da-2347-9b41dfd0e64a/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/sha%C3%B1-sha%C3%B1/6801064860?i=6801065914&uo=4",
+   "tier": 4,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1823884446",
+   "title": "Alandama",
+   "artist": "Gassyr",
+   "artistId": 1721795502,
+   "artistKey": "gassyr",
+   "album": "Alandama - Single",
+   "year": 2025,
+   "durationMs": 168000,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/a1/66/69a166b1-44f0-cff2-6e7a-1d9cb205c34f/mzaf_13165058247185741324.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/21/6b/28/216b2825-3f89-f1e7-0f68-68b06b6b7e03/859710183257_cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/alandama/1823884438?i=1823884446&uo=4",
+   "tier": 4,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6805480741",
+   "title": "Qūtqaryp alşy",
+   "artist": "Dosekesh",
+   "artistId": 1686538912,
+   "artistKey": "dosekesh",
+   "album": "Qūtqaryp alşy - Single",
+   "year": 2026,
+   "durationMs": 187714,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/75/93/33759395-5a57-f1ca-0f47-39ac2364a479/mzaf_4021980992455778856.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/2c/0e/622c0e34-f09b-c66b-e763-634d355546c0/3618110092494.png/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/q%C5%ABtqaryp-al%C5%9Fy/6805480738?i=6805480741&uo=4",
+   "tier": 4,
+   "genres": [
+    "pop",
+    "rnb"
+   ],
+   "tags": [
+    "pop",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6805477011",
+   "title": "Bolmai ma?!",
+   "artist": "Dosekesh",
+   "artistId": 1686538912,
+   "artistKey": "dosekesh",
+   "album": "Bolmai ma?! - Single",
+   "year": 2026,
+   "durationMs": 156800,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/74/32/307432f8-88f9-6cb3-0a02-b667efcb5954/mzaf_15017803385338654295.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/44/f2/ca/44f2cace-4dc4-3133-95c0-6f4db2942dec/3618114021292.png/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/bolmai-ma/6805477009?i=6805477011&uo=4",
+   "tier": 4,
+   "genres": [
+    "pop",
+    "rnb"
+   ],
+   "tags": [
+    "pop",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1840948510",
+   "title": "men seni oilaim",
+   "artist": "Dosekesh",
+   "artistId": 1686538912,
+   "artistKey": "dosekesh",
+   "album": "men seni oilaim - Single",
+   "year": 2025,
+   "durationMs": 176569,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/d9/08/95d90811-7372-da84-6e43-d5429c92c2a6/mzaf_15211646068393699938.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/60/78/e2/6078e2af-5f61-0e04-df90-5e47cede2b2d/3617396649101.png/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/men-seni-oilaim/1840948509?i=1840948510&uo=4",
+   "tier": 4,
+   "genres": [
+    "pop",
+    "rnb"
+   ],
+   "tags": [
+    "pop",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6805480271",
+   "title": "Sebepsız",
+   "artist": "Dosekesh",
+   "artistId": 1686538912,
+   "artistKey": "dosekesh",
+   "album": "Sebepsız - Single",
+   "year": 2026,
+   "durationMs": 173773,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/fe/13/e3fe1397-04b0-65eb-a394-4806c5a222ea/mzaf_16304438962500047104.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/70/9a/48709aa6-c35c-4783-a03b-15ced8a0330a/3618111514063.png/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/sebeps%C4%B1z/6805480269?i=6805480271&uo=4",
+   "tier": 4,
+   "genres": [
+    "pop",
+    "rnb"
+   ],
+   "tags": [
+    "pop",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6820583046",
+   "title": "Jaz bıtpedı",
+   "artist": "Dosekesh",
+   "artistId": 1686538912,
+   "artistKey": "dosekesh",
+   "album": "Jaz bıtpedı - Single",
+   "year": 2026,
+   "durationMs": 164471,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/f8/a5/02f8a504-95b7-9e47-0d8f-dc3886d9b70c/mzaf_15289578062636662864.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/ac/4c/b5ac4c31-7660-aacd-6718-8ceb77dae401/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/jaz-b%C4%B1tped%C4%B1/6820583035?i=6820583046&uo=4",
+   "tier": 4,
+   "genres": [
+    "pop",
+    "rnb"
+   ],
+   "tags": [
+    "pop",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1812394376",
+   "title": "Түнгі сыр",
+   "artist": "Еркеш Хасен",
+   "artistId": 1485930620,
+   "artistKey": "erkesh-khasen",
+   "album": "Түнгі сыр - Single",
+   "year": 2025,
+   "durationMs": 190218,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/1a/41/911a4187-6193-f5b5-377b-b305501221d4/mzaf_14656382886115712515.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/65/9c/14/659c14be-4381-a367-84ce-66455c6dc57e/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D1%82%D2%AF%D0%BD%D0%B3%D1%96-%D1%81%D1%8B%D1%80/1812394374?i=1812394376&uo=4",
+   "tier": 4,
+   "genres": [
+    "retro"
+   ],
+   "tags": [
+    "retro"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1789511662",
+   "title": "Хабарлама",
+   "artist": "Еркеш Хасен",
+   "artistId": 1485930620,
+   "artistKey": "erkesh-khasen",
+   "album": "Хабарлама - Single",
+   "year": 2025,
+   "durationMs": 199719,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/d1/fb/78d1fb8a-1ded-e1ed-8f0e-52b35f6973e5/mzaf_11815144282069953156.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b5/6e/e1/b56ee129-40d4-c7b9-97f8-466737eee7c8/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D1%85%D0%B0%D0%B1%D0%B0%D1%80%D0%BB%D0%B0%D0%BC%D0%B0/1789511659?i=1789511662&uo=4",
+   "tier": 4,
+   "genres": [
+    "retro"
+   ],
+   "tags": [
+    "retro"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1807493905",
+   "title": "Біздің жүрек",
+   "artist": "Еркеш Хасен",
+   "artistId": 1485930620,
+   "artistKey": "erkesh-khasen",
+   "album": "Біздің жүрек - Single",
+   "year": 2025,
+   "durationMs": 154156,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/cd/a9/86cda9df-8d31-9945-de55-4d04de3bc094/mzaf_5640951173916130756.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/93/d7/fc93d70b-4f56-5c1a-cf28-dab62650ce48/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B1%D1%96%D0%B7%D0%B4%D1%96%D2%A3-%D0%B6%D2%AF%D1%80%D0%B5%D0%BA/1807493625?i=1807493905&uo=4",
+   "tier": 4,
+   "genres": [
+    "retro"
+   ],
+   "tags": [
+    "retro"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1874393573",
+   "title": "Тағдыр",
+   "artist": "Еркеш Хасен",
+   "artistId": 1485930620,
+   "artistKey": "erkesh-khasen",
+   "album": "Тағдыр - Single",
+   "year": 2026,
+   "durationMs": 175045,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/08/c6/7d08c631-8236-1744-8029-6117fbd541a1/mzaf_10166394814769988715.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/b8/71/cbb8710d-847f-7ff8-8cca-1b57207f719e/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D1%82%D0%B0%D2%93%D0%B4%D1%8B%D1%80/1874393571?i=1874393573&uo=4",
+   "tier": 4,
+   "genres": [
+    "retro"
+   ],
+   "tags": [
+    "retro"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1816696589",
+   "title": "Hanshaiym (feat. Qanay)",
+   "artist": "Еркеш Хасен",
+   "artistId": 1485930620,
+   "artistKey": "erkesh-khasen",
+   "album": "Hanshaiym (feat. Qanay) - Single",
+   "year": 2025,
+   "durationMs": 161411,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/ab/4e/7dab4e6f-71c2-72ef-3ff2-569ef98efa25/mzaf_14915960264400666156.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cb/07/42/cb0742c2-d259-93d8-462e-ef5708bc7e26/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/hanshaiym-feat-qanay/1816696577?i=1816696589&uo=4",
+   "tier": 4,
+   "genres": [
+    "retro"
+   ],
+   "tags": [
+    "retro"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6812754237",
+   "title": "Айта алмай",
+   "artist": "Еркеш Хасен",
+   "artistId": 1485930620,
+   "artistKey": "erkesh-khasen",
+   "album": "Айта алмай - Single",
+   "year": 2026,
+   "durationMs": 196947,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/88/c1/0b88c144-e7b8-1357-a104-76fd2c776835/mzaf_8603433899714874707.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/f3/23/5bf32380-1b93-616d-bbc0-f6bf9a4063ac/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B0%D0%B9%D1%82%D0%B0-%D0%B0%D0%BB%D0%BC%D0%B0%D0%B9/6812754124?i=6812754237&uo=4",
+   "tier": 4,
+   "genres": [
+    "retro"
+   ],
+   "tags": [
+    "retro"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1831348630",
+   "title": "Дос",
+   "artist": "Еркеш Хасен",
+   "artistId": 1485930620,
+   "artistKey": "erkesh-khasen",
+   "album": "Дос - Single",
+   "year": 2025,
+   "durationMs": 185481,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/8e/11/b28e11d3-dcad-5b81-b67a-64d673624be6/mzaf_11003370467295531690.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b4/64/23/b464236d-2b4b-46ec-a1b5-fa4526beee1b/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B4%D0%BE%D1%81/1831348625?i=1831348630&uo=4",
+   "tier": 4,
+   "genres": [
+    "retro"
+   ],
+   "tags": [
+    "retro"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1846276308",
+   "title": "Meni kútpe",
+   "artist": "Еркеш Хасен",
+   "artistId": 1485930620,
+   "artistKey": "erkesh-khasen",
+   "album": "Meni kútpe - Single",
+   "year": 2025,
+   "durationMs": 155339,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/7d/eb/1d7deb89-fe45-9651-e553-cd4058fd5ef7/mzaf_2493712407182927851.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/3b/3c/333b3ca9-07ca-6337-1506-27cb59181ec7/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/meni-k%C3%BAtpe/1846276304?i=1846276308&uo=4",
+   "tier": 4,
+   "genres": [
+    "retro"
+   ],
+   "tags": [
+    "retro"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6838731256",
+   "title": "Бұл сезім",
+   "artist": "Еркеш Хасен",
+   "artistId": 1485930620,
+   "artistKey": "erkesh-khasen",
+   "album": "Бұл сезім - Single",
+   "year": 2026,
+   "durationMs": 197497,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/30/66/7f30660a-a888-5563-2e31-737a95f8475a/mzaf_233015642041841378.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/43/1e/26/431e2666-7dde-90a5-9d38-0496ffb29111/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B1%D2%B1%D0%BB-%D1%81%D0%B5%D0%B7%D1%96%D0%BC/6838730714?i=6838731256&uo=4",
+   "tier": 4,
+   "genres": [
+    "retro"
+   ],
+   "tags": [
+    "retro"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6795144048",
+   "title": "Өнер жолы",
+   "artist": "Мақпал Жүнісова & Айгүл Қосанова",
+   "artistId": 1552184918,
+   "artistKey": "makpal-zhunusova",
+   "album": "Өнер жолы - Single",
+   "year": 2026,
+   "durationMs": 272976,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b3/57/46/b357463b-6871-b4a8-973a-b21ce4710d9d/mzaf_18395146459900910018.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/de/59/63/de5963fd-b917-1ef1-6416-5dd85b16079b/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D3%A9%D0%BD%D0%B5%D1%80-%D0%B6%D0%BE%D0%BB%D1%8B/6795144042?i=6795144048&uo=4",
+   "tier": 3,
+   "genres": [
+    "retro"
+   ],
+   "tags": [
+    "retro"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6812344411",
+   "title": "Өмірімді сүре бердім",
+   "artist": "Мақпал Жүнісова",
+   "artistId": 1552184918,
+   "artistKey": "makpal-zhunusova",
+   "album": "Өмірімді сүре бердім - Single",
+   "year": 2026,
+   "durationMs": 169830,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/6a/63/d36a6397-4d68-52a2-14a6-6ed5dc9a1967/mzaf_4932123807342644011.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/52/cb/b7/52cbb778-3678-9250-f9c4-0e9321827182/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D3%A9%D0%BC%D1%96%D1%80%D1%96%D0%BC%D0%B4%D1%96-%D1%81%D2%AF%D1%80%D0%B5-%D0%B1%D0%B5%D1%80%D0%B4%D1%96%D0%BC/6812344407?i=6812344411&uo=4",
+   "tier": 3,
+   "genres": [
+    "retro"
+   ],
+   "tags": [
+    "retro"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6825348911",
+   "title": "ҚАНДАЙ ТАМАША",
+   "artist": "Мақпал Жүнісова",
+   "artistId": 1552184918,
+   "artistKey": "makpal-zhunusova",
+   "album": "ҚАНДАЙ ТАМАША - Single",
+   "year": 2026,
+   "durationMs": 171196,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/46/cc/6d46ccfb-31f6-7fd0-308e-16e8b129a4f0/mzaf_6919775844921274431.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/50/e9/6c50e99f-a49d-480a-886c-ffd59171d9ee/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D2%9B%D0%B0%D0%BD%D0%B4%D0%B0%D0%B9-%D1%82%D0%B0%D0%BC%D0%B0%D1%88%D0%B0/6825348908?i=6825348911&uo=4",
+   "tier": 3,
+   "genres": [
+    "retro"
+   ],
+   "tags": [
+    "retro"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6796003224",
+   "title": "Аман болыңдар жақын жандарым",
+   "artist": "Мақпал Жүнісова",
+   "artistId": 1552184918,
+   "artistKey": "makpal-zhunusova",
+   "album": "Аман болыңдар жақын жандарым - Single",
+   "year": 2026,
+   "durationMs": 227629,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/5e/8b/c05e8b81-7111-5f75-255c-651367f4db3f/mzaf_8816046244412973215.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/30/a8/fd30a8be-5c14-93a3-662e-9b24efc9a5ef/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B0%D0%BC%D0%B0%D0%BD-%D0%B1%D0%BE%D0%BB%D1%8B%D2%A3%D0%B4%D0%B0%D1%80-%D0%B6%D0%B0%D2%9B%D1%8B%D0%BD-%D0%B6%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%8B%D0%BC/6796003215?i=6796003224&uo=4",
+   "tier": 3,
+   "genres": [
+    "retro"
+   ],
+   "tags": [
+    "retro"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6835792839",
+   "title": "Тұлғаларға сағыныш",
+   "artist": "Мақпал Жүнісова",
+   "artistId": 1552184918,
+   "artistKey": "makpal-zhunusova",
+   "album": "Тұлғаларға сағыныш - Single",
+   "year": 2026,
+   "durationMs": 226762,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/83/e9/5083e965-1070-6f1b-5a68-dbff27d61f0f/mzaf_10469416816991221188.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/74/03/4d74032b-4580-5b56-6f3f-f85b8cf1997d/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D1%82%D2%B1%D0%BB%D2%93%D0%B0%D0%BB%D0%B0%D1%80%D2%93%D0%B0-%D1%81%D0%B0%D2%93%D1%8B%D0%BD%D1%8B%D1%88/6835792834?i=6835792839&uo=4",
+   "tier": 3,
+   "genres": [
+    "retro"
+   ],
+   "tags": [
+    "retro"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6812274907",
+   "title": "Әкеге сағыныш",
+   "artist": "Мақпал Жүнісова",
+   "artistId": 1552184918,
+   "artistKey": "makpal-zhunusova",
+   "album": "Әкеге сағыныш - Single",
+   "year": 2026,
+   "durationMs": 225750,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/50/6f/45506f5e-c4f6-1dea-55b0-44d02d27454c/mzaf_14864454509926519807.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/98/70/13987038-4b46-289a-0353-23ed335ac249/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D3%99%D0%BA%D0%B5%D0%B3%D0%B5-%D1%81%D0%B0%D2%93%D1%8B%D0%BD%D1%8B%D1%88/6812274684?i=6812274907&uo=4",
+   "tier": 3,
+   "genres": [
+    "retro"
+   ],
+   "tags": [
+    "retro"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1801949244",
+   "title": "Бақыт құшағында",
+   "artist": "Мақпал Жүнісова",
+   "artistId": 1681477453,
+   "artistKey": "makpal-zhunusova",
+   "album": "Бақыт құшағында - Single",
+   "year": 2025,
+   "durationMs": 236033,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/22/9c/2a229c41-ae79-c726-8188-8a1a96451ccc/mzaf_9294823807052933993.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d1/e1/1c/d1e11cc4-a019-4471-7a8c-c936065b0da9/199282957581_cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B1%D0%B0%D2%9B%D1%8B%D1%82-%D2%9B%D2%B1%D1%88%D0%B0%D2%93%D1%8B%D0%BD%D0%B4%D0%B0/1801949241?i=1801949244&uo=4",
+   "tier": 3,
+   "genres": [
+    "retro"
+   ],
+   "tags": [
+    "retro"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6833825758",
+   "title": "Жылдар-ай",
+   "artist": "Мақпал Жүнісова & ALIYA ABIKEN",
+   "artistId": 1552184918,
+   "artistKey": "makpal-zhunusova",
+   "album": "Жылдар-ай - Single",
+   "year": 2026,
+   "durationMs": 199714,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/4c/e4/624ce458-1d1b-49f0-d263-a453de5d4586/mzaf_4026147967893978493.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/44/11/1d4411ed-2c53-8677-373f-808b6a969978/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B6%D1%8B%D0%BB%D0%B4%D0%B0%D1%80-%D0%B0%D0%B9/6833825755?i=6833825758&uo=4",
+   "tier": 3,
+   "genres": [
+    "retro"
+   ],
+   "tags": [
+    "retro"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1812400011",
+   "title": "Сүю қандай бір арман",
+   "artist": "Мақпал Жүнісова & Мақсат Жәутіков",
+   "artistId": 1552184918,
+   "artistKey": "makpal-zhunusova",
+   "album": "Сүю қандай бір арман - Single",
+   "year": 2025,
+   "durationMs": 241006,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/b8/0b/81b80bff-8827-b6b2-6ec4-8cd9435cd142/mzaf_9660535992228431458.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/8d/b9/d58db976-4a67-8473-e2d7-660762c70e8b/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D1%81%D2%AF%D1%8E-%D2%9B%D0%B0%D0%BD%D0%B4%D0%B0%D0%B9-%D0%B1%D1%96%D1%80-%D0%B0%D1%80%D0%BC%D0%B0%D0%BD/1812399846?i=1812400011&uo=4",
+   "tier": 3,
+   "genres": [
+    "retro"
+   ],
+   "tags": [
+    "retro"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1827636292",
+   "title": "Ағам барда",
+   "artist": "Бекжан Тұрлыбеков",
+   "artistId": 1659561765,
+   "artistKey": "bekzhan-turlybekov",
+   "album": "Ағам барда - Single",
+   "year": 2025,
+   "durationMs": 166015,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/b3/3a/6ab33a2f-1c5e-09a6-bec0-b42ed4939df8/mzaf_6542870148915981867.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/66/7f/b4/667fb40c-232f-edb6-c9a0-17329c53f9cd/859712232106_cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B0%D2%93%D0%B0%D0%BC-%D0%B1%D0%B0%D1%80%D0%B4%D0%B0/1827636289?i=1827636292&uo=4",
+   "tier": 3,
+   "genres": [
+    "toi",
+    "folk",
+    "patriotic"
+   ],
+   "tags": [
+    "toi",
+    "folk",
+    "patriotic"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1858182826",
+   "title": "Ауылдастар",
+   "artist": "Бекжан Тұрлыбеков",
+   "artistId": 1659561765,
+   "artistKey": "bekzhan-turlybekov",
+   "album": "Ауылдастар - Single",
+   "year": 2025,
+   "durationMs": 166857,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/f9/a7/fff9a733-5126-b4b3-d885-32230cb56bad/mzaf_12952873239206886776.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/3b/23/f53b2344-52e4-14e8-7c47-f1ef4141c6fc/859724610183_cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B0%D1%83%D1%8B%D0%BB%D0%B4%D0%B0%D1%81%D1%82%D0%B0%D1%80/1858182819?i=1858182826&uo=4",
+   "tier": 3,
+   "genres": [
+    "toi",
+    "folk",
+    "patriotic"
+   ],
+   "tags": [
+    "toi",
+    "folk",
+    "patriotic"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1788928900",
+   "title": "Биле қазағым",
+   "artist": "Бекжан Тұрлыбеков",
+   "artistId": 1659561765,
+   "artistKey": "bekzhan-turlybekov",
+   "album": "Биле қазағым - Single",
+   "year": 2025,
+   "durationMs": 179112,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/1b/b6/df1bb6b2-a5a2-3c38-63fa-d95e8d8e8767/mzaf_15554139477698955258.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5d/5a/43/5d5a434c-f201-d485-990a-c4520cbfe09c/859799994645_cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B1%D0%B8%D0%BB%D0%B5-%D2%9B%D0%B0%D0%B7%D0%B0%D2%93%D1%8B%D0%BC/1788928724?i=1788928900&uo=4",
+   "tier": 3,
+   "genres": [
+    "toi",
+    "folk",
+    "patriotic"
+   ],
+   "tags": [
+    "toi",
+    "folk",
+    "patriotic"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1796988022",
+   "title": "Менің Әкем",
+   "artist": "Бекжан Тұрлыбеков",
+   "artistId": 1659561765,
+   "artistKey": "bekzhan-turlybekov",
+   "album": "Менің Әкем - Single",
+   "year": 2025,
+   "durationMs": 193448,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/08/07/b50807e3-d08b-3105-0a2e-7ff5e5c809d6/mzaf_13470014732709352743.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/f1/9c/c5f19cf9-6857-ddb3-2820-cd3a30007b62/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%BC%D0%B5%D0%BD%D1%96%D2%A3-%D3%99%D0%BA%D0%B5%D0%BC/1796987807?i=1796988022&uo=4",
+   "tier": 3,
+   "genres": [
+    "toi",
+    "folk",
+    "patriotic"
+   ],
+   "tags": [
+    "toi",
+    "folk",
+    "patriotic"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1870015576",
+   "title": "Мен қазақпын",
+   "artist": "Бекжан Тұрлыбеков",
+   "artistId": 1659561765,
+   "artistKey": "bekzhan-turlybekov",
+   "album": "Мен қазақпын - Single",
+   "year": 2026,
+   "durationMs": 178636,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/09/cc/7309cc57-796d-1ac6-dbcb-b9d134381783/mzaf_11509162728858384111.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/09/19/05091914-38be-8ea0-14dc-5f1b8c644f7c/859729207951_cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%BC%D0%B5%D0%BD-%D2%9B%D0%B0%D0%B7%D0%B0%D2%9B%D0%BF%D1%8B%D0%BD/1870015570?i=1870015576&uo=4",
+   "tier": 3,
+   "genres": [
+    "toi",
+    "folk",
+    "patriotic"
+   ],
+   "tags": [
+    "toi",
+    "folk",
+    "patriotic"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6780435807",
+   "title": "Дүрс-дүрс",
+   "artist": "Бекжан Тұрлыбеков",
+   "artistId": 1659561765,
+   "artistKey": "bekzhan-turlybekov",
+   "album": "Дүрс-дүрс - Single",
+   "year": 2026,
+   "durationMs": 224049,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/06/37/980637f0-dade-1fa8-e85c-1e898a2105ea/mzaf_4461709406314673839.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/0c/b3/e10cb39a-2f8c-b57c-8d73-097ca42a93a1/859740453559_cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B4%D2%AF%D1%80%D1%81-%D0%B4%D2%AF%D1%80%D1%81/6780435802?i=6780435807&uo=4",
+   "tier": 3,
+   "genres": [
+    "toi",
+    "folk",
+    "patriotic"
+   ],
+   "tags": [
+    "toi",
+    "folk",
+    "patriotic"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1789267292",
+   "title": "Алпамыс батыр",
+   "artist": "Бекжан Тұрлыбеков",
+   "artistId": 1659561765,
+   "artistKey": "bekzhan-turlybekov",
+   "album": "Алпамыс батыр - Single",
+   "year": 2025,
+   "durationMs": 194808,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/ea/5d/d4ea5da8-f800-cd0f-05a7-499d1236376e/mzaf_18076842752632037831.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/09/45/b1/0945b1a7-36f5-234d-cf05-83869fa99029/196056090963_cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B0%D0%BB%D0%BF%D0%B0%D0%BC%D1%8B%D1%81-%D0%B1%D0%B0%D1%82%D1%8B%D1%80/1789267290?i=1789267292&uo=4",
+   "tier": 3,
+   "genres": [
+    "toi",
+    "folk",
+    "patriotic"
+   ],
+   "tags": [
+    "toi",
+    "folk",
+    "patriotic"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1858183167",
+   "title": "Ана қартайдым деме",
+   "artist": "Бекжан Тұрлыбеков",
+   "artistId": 1659561765,
+   "artistKey": "bekzhan-turlybekov",
+   "album": "Ана қартайдым деме - Single",
+   "year": 2025,
+   "durationMs": 184790,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/ea/37/d3ea3733-5122-3276-c858-a34b94583f53/mzaf_9090982581376516019.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7d/23/d6/7d23d6e1-a049-bd6a-e25f-c3ec7494cb8b/859724610206_cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B0%D0%BD%D0%B0-%D2%9B%D0%B0%D1%80%D1%82%D0%B0%D0%B9%D0%B4%D1%8B%D0%BC-%D0%B4%D0%B5%D0%BC%D0%B5/1858183157?i=1858183167&uo=4",
+   "tier": 3,
+   "genres": [
+    "toi",
+    "folk",
+    "patriotic"
+   ],
+   "tags": [
+    "toi",
+    "folk",
+    "patriotic"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1839517055",
+   "title": "Бәрі тамаша",
+   "artist": "Бекжан Тұрлыбеков",
+   "artistId": 1659561765,
+   "artistKey": "bekzhan-turlybekov",
+   "album": "Бәрі тамаша - Single",
+   "year": 2025,
+   "durationMs": 185701,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/a2/41/f9a241f8-60d8-30c5-5111-0b624fef4000/mzaf_17242005139009593843.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8f/65/8c/8f658cf9-99e1-ff49-65e2-2e8e92cd8757/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B1%D3%99%D1%80%D1%96-%D1%82%D0%B0%D0%BC%D0%B0%D1%88%D0%B0/1839516577?i=1839517055&uo=4",
+   "tier": 3,
+   "genres": [
+    "toi",
+    "folk",
+    "patriotic"
+   ],
+   "tags": [
+    "toi",
+    "folk",
+    "patriotic"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1827655482",
+   "title": "Тәттім",
+   "artist": "Бекжан Тұрлыбеков",
+   "artistId": 1659561765,
+   "artistKey": "bekzhan-turlybekov",
+   "album": "Тәттім - Single",
+   "year": 2025,
+   "durationMs": 185514,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/5e/96/cb5e9649-eb56-c5c0-952d-69a2ca12a8e5/mzaf_8724725011479172204.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/b8/03/edb80316-4f79-09a2-3a05-a4c377a71b34/859712257536_cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D1%82%D3%99%D1%82%D1%82%D1%96%D0%BC/1827655481?i=1827655482&uo=4",
+   "tier": 3,
+   "genres": [
+    "toi",
+    "folk",
+    "patriotic"
+   ],
+   "tags": [
+    "toi",
+    "folk",
+    "patriotic"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1789486309",
+   "title": "Дос",
+   "artist": "Бекжан Тұрлыбеков",
+   "artistId": 1659561765,
+   "artistKey": "bekzhan-turlybekov",
+   "album": "Дос - Single",
+   "year": 2025,
+   "durationMs": 177173,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/31/c5/7331c589-a197-f3d3-2784-ccbb9517dd2b/mzaf_15127426301578130519.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/35/09/4935097e-c665-aceb-372a-1e9e89d4c349/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B4%D0%BE%D1%81/1789486063?i=1789486309&uo=4",
+   "tier": 3,
+   "genres": [
+    "toi",
+    "folk",
+    "patriotic"
+   ],
+   "tags": [
+    "toi",
+    "folk",
+    "patriotic"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1869029658",
+   "title": "Қазақстан",
+   "artist": "Асылхан Шалқаров & Елнұр Қадірбек",
+   "artistId": 1653506135,
+   "artistKey": "asylkhan-shalkarov",
+   "album": "Қазақстан - Single",
+   "year": 2025,
+   "durationMs": 182021,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/6a/07/f06a07a2-739e-14d5-c3ba-bf140e2b9d75/mzaf_5808602013100323946.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/88/9b/1a889b73-91d9-f204-00d4-80c449527843/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D2%9B%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD/1869029637?i=1869029658&uo=4",
+   "tier": 4,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1848812043",
+   "title": "Достарым",
+   "artist": "Асылхан Шалқаров",
+   "artistId": 1653506135,
+   "artistKey": "asylkhan-shalkarov",
+   "album": "Достарым - Single",
+   "year": 2025,
+   "durationMs": 221910,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/c8/39/05c8396f-4d05-b1b3-0aa5-564f70f1f7fe/mzaf_2851183024753129982.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4f/6c/df/4f6cdfa0-1667-4548-3513-bde5d2456b0f/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D1%80%D1%8B%D0%BC/1848812034?i=1848812043&uo=4",
+   "tier": 4,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1847838074",
+   "title": "Жан әке",
+   "artist": "Асылхан Шалқаров",
+   "artistId": 1653506135,
+   "artistKey": "asylkhan-shalkarov",
+   "album": "Жан әке - Single",
+   "year": 2025,
+   "durationMs": 253910,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/19/81/3f1981e3-5db8-6934-1d51-8e9dcc95b1df/mzaf_3186347099283708202.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5f/a2/2c/5fa22ca8-7181-204d-fa49-390291b66f0c/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B6%D0%B0%D0%BD-%D3%99%D0%BA%D0%B5/1847838069?i=1847838074&uo=4",
+   "tier": 4,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6806295357",
+   "title": "Дос керек",
+   "artist": "Асылхан Шалқаров",
+   "artistId": 1653506135,
+   "artistKey": "asylkhan-shalkarov",
+   "album": "Дос керек - Single",
+   "year": 2026,
+   "durationMs": 230713,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/cf/2d/dbcf2df2-b89c-a77b-407b-9aefefcf62e3/mzaf_16716207651558387982.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/fe/7e/0cfe7e10-7d72-bde9-55e9-e5d8b01a8888/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B4%D0%BE%D1%81-%D0%BA%D0%B5%D1%80%D0%B5%D0%BA/6806295351?i=6806295357&uo=4",
+   "tier": 4,
+   "genres": [
+    "toi",
+    "pop"
+   ],
+   "tags": [
+    "toi",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1813602225",
+   "title": "Үйлену бақыты",
+   "artist": "Жақсыбек Қалелбек",
+   "artistId": 1729996594,
+   "artistKey": "zhaksybek-kalelbek",
+   "album": "Үйлену бақыты - Single",
+   "year": 2025,
+   "durationMs": 217443,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/1e/56/f11e566a-0826-95bd-af07-feaa827e3091/mzaf_15567072074698387038.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/bd/cd/15bdcd97-325a-99b4-6a81-246a0f0eccfa/859706016705_cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D2%AF%D0%B9%D0%BB%D0%B5%D0%BD%D1%83-%D0%B1%D0%B0%D2%9B%D1%8B%D1%82%D1%8B/1813602224?i=1813602225&uo=4",
+   "tier": 5,
+   "genres": [
+    "folk",
+    "toi"
+   ],
+   "tags": [
+    "folk",
+    "toi"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1873717553",
+   "title": "Тарбағатай",
+   "artist": "Жақсыбек Қалелбек",
+   "artistId": 1729996594,
+   "artistKey": "zhaksybek-kalelbek",
+   "album": "Тарбағатай - Single",
+   "year": 2026,
+   "durationMs": 238002,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/48/bb/0048bb4c-4c73-0e42-7e56-8ebd4512e0f8/mzaf_13147338175796299716.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/06/3d/6f063d5a-52d2-ab69-5cc0-03f3da2b5545/859730390758_cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D1%82%D0%B0%D1%80%D0%B1%D0%B0%D2%93%D0%B0%D1%82%D0%B0%D0%B9/1873717552?i=1873717553&uo=4",
+   "tier": 5,
+   "genres": [
+    "folk",
+    "toi"
+   ],
+   "tags": [
+    "folk",
+    "toi"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1865130372",
+   "title": "Сарыала қаз",
+   "artist": "Жақсыбек Қалелбек",
+   "artistId": 1729996594,
+   "artistKey": "zhaksybek-kalelbek",
+   "album": "Сарыала қаз - Single",
+   "year": 2025,
+   "durationMs": 259605,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/a4/10/ffa410f5-55d0-e7c1-fde8-a6b45c62f3f5/mzaf_1880208468709942831.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2f/d2/48/2fd248da-7be9-68bf-35b7-9554da87a14a/859727427566_cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D1%81%D0%B0%D1%80%D1%8B%D0%B0%D0%BB%D0%B0-%D2%9B%D0%B0%D0%B7/1865130364?i=1865130372&uo=4",
+   "tier": 5,
+   "genres": [
+    "folk",
+    "toi"
+   ],
+   "tags": [
+    "folk",
+    "toi"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1838443370",
+   "title": "Жеңіс",
+   "artist": "Abyroy & Президенттік оркестр",
+   "artistId": 1750679948,
+   "artistKey": "abyroy",
+   "album": "Жеңіс - Single",
+   "year": 2025,
+   "durationMs": 217600,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/69/18/6b69187d-277c-b28c-3977-46b7b652e742/mzaf_16268087998082772857.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/6d/85/626d8589-539f-0eee-8e81-48654e33105b/859716793641_cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B6%D0%B5%D2%A3%D1%96%D1%81/1838443366?i=1838443370&uo=4",
+   "tier": 4,
+   "genres": [
+    "rap",
+    "patriotic"
+   ],
+   "tags": [
+    "rap",
+    "patriotic"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1864954959",
+   "title": "Абырой",
+   "artist": "Abyroy & Президенттік оркестр",
+   "artistId": 1750679948,
+   "artistKey": "abyroy",
+   "album": "Абырой - Single",
+   "year": 2026,
+   "durationMs": 198221,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/43/a2/5743a2e9-ad25-b395-04d5-a1480d68e6ba/mzaf_6849792260474478957.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/b0/70/fdb070b1-ad23-6d7b-1c72-fa526734e046/859727358884_cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B0%D0%B1%D1%8B%D1%80%D0%BE%D0%B9/1864954699?i=1864954959&uo=4",
+   "tier": 4,
+   "genres": [
+    "rap",
+    "patriotic"
+   ],
+   "tags": [
+    "rap",
+    "patriotic"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6797030433",
+   "title": "Ел үшін",
+   "artist": "Abyroy & Президенттік оркестр",
+   "artistId": 1750679948,
+   "artistKey": "abyroy",
+   "album": "Ел үшін - Single",
+   "year": 2026,
+   "durationMs": 166229,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/4b/5e/6c4b5e1e-91f3-bfbc-c831-b4a895f89b03/mzaf_2178914554830878012.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/b7/83/a7b783a7-389f-f903-cbb1-f75cf8ce33ff/859743371225_cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B5%D0%BB-%D2%AF%D1%88%D1%96%D0%BD/6797030432?i=6797030433&uo=4",
+   "tier": 4,
+   "genres": [
+    "rap",
+    "patriotic"
+   ],
+   "tags": [
+    "rap",
+    "patriotic"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1852344536",
+   "title": "Қазақ деген",
+   "artist": "Abyroy & Президенттік оркестр",
+   "artistId": 1750679948,
+   "artistKey": "abyroy",
+   "album": "Қазақ деген - Single",
+   "year": 2025,
+   "durationMs": 208571,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/d7/6a/41d76ad4-4621-83b6-20fc-78eebfb7920e/mzaf_5218691287567106915.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/31/31/183131ef-9350-5dac-d6dd-921c91bacaaf/859722302639_cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D2%9B%D0%B0%D0%B7%D0%B0%D2%9B-%D0%B4%D0%B5%D0%B3%D0%B5%D0%BD/1852344522?i=1852344536&uo=4",
+   "tier": 4,
+   "genres": [
+    "rap",
+    "patriotic"
+   ],
+   "tags": [
+    "rap",
+    "patriotic"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1864969633",
+   "title": "Рух 3",
+   "artist": "Abyroy & PUZA",
+   "artistId": 1750679948,
+   "artistKey": "abyroy",
+   "album": "Рух 3 - Single",
+   "year": 2026,
+   "durationMs": 176144,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/04/be/6e04be08-230b-e2ac-3775-441f86bde652/mzaf_15573589813648565463.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/a8/32/d3a83260-9bba-2815-e4cd-0b28234ff6fd/859727366742_cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D1%80%D1%83%D1%85-3/1864969630?i=1864969633&uo=4",
+   "tier": 4,
+   "genres": [
+    "rap",
+    "patriotic"
+   ],
+   "tags": [
+    "rap",
+    "patriotic"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6828000182",
+   "title": "Өмір үшін",
+   "artist": "Abyroy, Дариға Бадықова & Олжас Абай",
+   "artistId": 1750679948,
+   "artistKey": "abyroy",
+   "album": "Өмір үшін - Single",
+   "year": 2026,
+   "durationMs": 180500,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/09/da/3e09da82-c210-3814-cefb-eb494f187442/mzaf_7285640719207795705.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/d7/2d/1fd72d4e-dbc3-a45d-2262-6bf7f5ae30ba/859749744184_cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D3%A9%D0%BC%D1%96%D1%80-%D2%AF%D1%88%D1%96%D0%BD/6828000180?i=6828000182&uo=4",
+   "tier": 4,
+   "genres": [
+    "rap",
+    "patriotic"
+   ],
+   "tags": [
+    "rap",
+    "patriotic"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6774936107",
+   "title": "tek sagan",
+   "artist": "plecto & kanuraichik",
+   "artistId": 1534188892,
+   "artistKey": "plecto",
+   "album": "tek sagan - Single",
+   "year": 2026,
+   "durationMs": 150968,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/29/fd/b029fddb-4ebb-6948-2377-2bfc88282eaa/mzaf_6912009074748280857.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/06/3e/c1063e17-b341-2bfd-2c92-6276dbee701a/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/tek-sagan/6774936098?i=6774936107&uo=4",
+   "tier": 4,
+   "genres": [
+    "indie"
+   ],
+   "tags": [
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6773773192",
+   "title": "Ruqsat ber",
+   "artist": "ESKO & Dastan Orazbekov",
+   "artistId": 1594821962,
+   "artistKey": "esko",
+   "album": "Ruqsat ber - Single",
+   "year": 2026,
+   "durationMs": 151055,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/ca/04/05ca048f-50b7-7f45-2977-4ae8ad4f03ce/mzaf_15091372720986053759.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/aa/c7/b0aac70e-fc6a-02ac-dcf7-107ca19e7c4e/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/ruqsat-ber/6773773189?i=6773773192&uo=4",
+   "tier": 3,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6772216125",
+   "title": "Bari uaqytsha",
+   "artist": "Жугунусов Мирас",
+   "artistId": 1486813384,
+   "artistKey": "miras-zhugunusov",
+   "album": "Bari uaqytsha - Single",
+   "year": 2026,
+   "durationMs": 180559,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/68/e0/5b68e0a9-8414-1f9e-d97c-1e73b673edc6/mzaf_12116381560295110804.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/2e/61/782e617c-5147-ce67-b064-19e23eae9792/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/bari-uaqytsha/6772216117?i=6772216125&uo=4",
+   "tier": 2,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1750215155",
+   "title": "Daiynbyz ba?",
+   "artist": "ALEM",
+   "artistId": 1750846331,
+   "artistKey": "alem",
+   "album": "Daiynbyz ba? - Single",
+   "year": 2024,
+   "durationMs": 218261,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/b0/83/deb083e6-6060-89c1-1825-ae96bd75f017/mzaf_4031179927115660452.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/fc/f2/08fcf247-259d-9c5b-21d5-53452588b6e7/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/daiynbyz-ba/1750215146?i=1750215155&uo=4",
+   "tier": 2,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1893048811",
+   "title": "şartarap",
+   "artist": "dudeontheguitar",
+   "artistId": 1476447874,
+   "artistKey": "dudeontheguitar",
+   "album": "Дәптер",
+   "year": 2021,
+   "durationMs": 192524,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/89/eb/ba89ebe3-ea97-851f-8065-e440d01b4cc9/mzaf_1009760669252224011.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/b4/45/3ab445e7-4b85-062a-4750-e6fb41caddf7/3617220874396.png/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%C5%9Fartarap/1893048549?i=1893048811&uo=4",
+   "tier": 3,
+   "genres": [
+    "indie"
+   ],
+   "tags": [
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1849108342",
+   "title": "Tänım men janym",
+   "artist": "AMIRA, Mars&Sea & Sultone",
+   "artistId": 1896237681,
+   "artistKey": "amira-marssea",
+   "album": "Tänım men janym - Single",
+   "year": 2025,
+   "durationMs": 215459,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/af/19/0eaf19d1-b3a8-5e3a-5303-d61365681953/mzaf_11482470003768740497.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/02/0f/76020fed-c070-e4d2-42b5-3a8327f6462a/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/t%C3%A4n%C4%B1m-men-janym/1849108250?i=1849108342&uo=4",
+   "tier": 4,
+   "genres": [
+    "rnb",
+    "pop"
+   ],
+   "tags": [
+    "rnb",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1862298266",
+   "title": "QIYALMADYM",
+   "artist": "Alpha",
+   "artistId": 1608971657,
+   "artistKey": "alpha",
+   "album": "QIYALMADYM - Single",
+   "year": 2025,
+   "durationMs": 216369,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/4f/fd/ea4ffdca-ce0e-fbc4-9320-6d0a1dd6d8bf/mzaf_3420540483610002102.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8f/d0/ef/8fd0ef20-7dfc-f3a0-ef3d-7f335b8c11bf/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/qiyalmadym/1862298258?i=1862298266&uo=4",
+   "tier": 3,
+   "genres": [
+    "qpop",
+    "pop"
+   ],
+   "tags": [
+    "qpop",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1687636124",
+   "title": "Tek Sen",
+   "artist": "Rusha",
+   "artistId": 1642341390,
+   "artistKey": "rusha",
+   "album": "Tek Sen - Single",
+   "year": 2023,
+   "durationMs": 197452,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/1e/95/a1/1e95a104-bad0-c9a8-7875-42ee7ddccc67/mzaf_1288963601354928203.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7e/9f/be/7e9fbe54-0e64-02b1-d9e4-a82471ad827a/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/tek-sen/1687636118?i=1687636124&uo=4",
+   "tier": 4,
+   "genres": [
+    "rnb",
+    "indie"
+   ],
+   "tags": [
+    "rnb",
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1656832733",
+   "title": "Qolshatyr",
+   "artist": "Rusha & M'Dee",
+   "artistId": 1642341390,
+   "artistKey": "rusha",
+   "album": "Qolshatyr - Single",
+   "year": 2022,
+   "durationMs": 193000,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/4c/a9/b94ca919-ed81-f869-ce8e-d2ce61d1d638/mzaf_15754785163215459376.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/30/9b/95/309b951c-8ee9-2980-c371-221320d16c6e/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/qolshatyr/1656832541?i=1656832733&uo=4",
+   "tier": 4,
+   "genres": [
+    "rnb",
+    "indie"
+   ],
+   "tags": [
+    "rnb",
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1883082720",
+   "title": "KEREKSIN",
+   "artist": "SALSERI",
+   "artistId": 1896321811,
+   "artistKey": "salseri",
+   "album": "KEREKSIN - Single",
+   "year": 2026,
+   "durationMs": 198261,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/8e/1a/528e1abc-cc6e-ba72-cd3e-cd805146ce75/mzaf_3697790779255924722.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b2/65/51/b2655133-6ba4-27e0-ab94-95db88f3472c/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/kereksin/1883082711?i=1883082720&uo=4",
+   "tier": 3,
+   "genres": [
+    "rap",
+    "pop"
+   ],
+   "tags": [
+    "rap",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6783340228",
+   "title": "kunim",
+   "artist": "beysenbi & kilemger",
+   "artistId": 1710353390,
+   "artistKey": "beysenbi",
+   "album": "kunim - Single",
+   "year": 2023,
+   "durationMs": 272200,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/31/2a/ba312a4a-ec0b-3ab7-d8c0-412cdda976c3/mzaf_1545985543063844380.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/93/97/dd/9397dd4c-f16a-10a1-a23b-ac8df89181cb/3617059836084.png/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/kunim/6783340045?i=6783340228&uo=4",
+   "tier": 4,
+   "genres": [
+    "indie",
+    "pop"
+   ],
+   "tags": [
+    "indie",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1786121927",
+   "title": "Mahabbat",
+   "artist": "ACE",
+   "artistId": 1763601714,
+   "artistKey": "ace",
+   "album": "Baqytty Bol - EP",
+   "year": 2024,
+   "durationMs": 184500,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/9b/27/249b27f5-41d3-6569-f195-3ffafc9faf3c/mzaf_8926414659708214220.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/bc/9c/85bc9cbd-14bc-6766-5eda-aca1e0afcb09/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/mahabbat/1786121722?i=1786121927&uo=4",
+   "tier": 3,
+   "genres": [
+    "qpop",
+    "pop"
+   ],
+   "tags": [
+    "qpop",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1765720546",
+   "title": "Баяғы",
+   "artist": "Kazybek Kuraiysh",
+   "artistId": 1566702041,
+   "artistKey": "kazybek-kuraiysh",
+   "album": "Баяғы - Single",
+   "year": 2024,
+   "durationMs": 193653,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/7c/e4/3b7ce42b-e63f-3452-f06f-489abc469222/mzaf_12094460303686179008.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d0/d6/56/d0d656cb-a60e-2d53-ce1c-1267e016db12/859793359891_cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/%D0%B1%D0%B0%D1%8F%D2%93%D1%8B/1765720533?i=1765720546&uo=4",
+   "tier": 2,
+   "genres": [
+    "pop",
+    "rnb"
+   ],
+   "tags": [
+    "pop",
+    "rnb"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6783280657",
+   "title": "jürekten jürekke",
+   "artist": "Manara",
+   "artistId": 1657144439,
+   "artistKey": "manara",
+   "album": "jürekten jürekke - Single",
+   "year": 2024,
+   "durationMs": 169196,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/6f/47/b86f4787-5d7e-ac88-7f50-db8bccdbee6f/mzaf_2189008770628620294.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/81/4a/dd/814add12-00c1-dff8-9c14-7286703ba3f5/3617666574676.png/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/j%C3%BCrekten-j%C3%BCrekke/6783280656?i=6783280657&uo=4",
+   "tier": 4,
+   "genres": [
+    "indie",
+    "pop"
+   ],
+   "tags": [
+    "indie",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1721478863",
+   "title": "Jeltoqsan",
+   "artist": "tynyq & evgeneru",
+   "artistId": 1721478861,
+   "artistKey": "tynyq",
+   "album": "Jeltoqsan - Single",
+   "year": 2023,
+   "durationMs": 248864,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e5/ff/52/e5ff5244-0481-9eec-8ad7-3537285a95e0/mzaf_16988312872183530264.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/96/00/cd/9600cdd9-9761-15a6-dd43-303b85cf0949/artwork.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/jeltoqsan/1721478860?i=1721478863&uo=4",
+   "tier": 4,
+   "genres": [
+    "indie",
+    "pop"
+   ],
+   "tags": [
+    "indie",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1746049159",
+   "title": "Tolgan ai",
+   "artist": "Asiya",
+   "artistId": 1455488219,
+   "artistKey": "asiya",
+   "album": "Tolgan ai - Single",
+   "year": 2024,
+   "durationMs": 138562,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/40/8a/9d408aaa-25b3-3113-9484-2cc87f493efd/mzaf_14402694546103418243.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7e/13/12/7e1312fd-c898-c8ae-e570-f9020f2adf4d/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/tolgan-ai/1746049028?i=1746049159&uo=4",
+   "tier": 4,
+   "genres": [
+    "indie",
+    "pop"
+   ],
+   "tags": [
+    "indie",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1741711693",
+   "title": "tosyp",
+   "artist": "plecto",
+   "artistId": 1534188892,
+   "artistKey": "plecto",
+   "album": "tosyp - Single",
+   "year": 2024,
+   "durationMs": 160000,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/da/7a/e6da7adb-0f39-f6ac-7466-936d73a92013/mzaf_250146420823732980.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/94/74/aa/9474aac5-f3e2-1ac9-c450-8149237ac399/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/tosyp/1741711676?i=1741711693&uo=4",
+   "tier": 4,
+   "genres": [
+    "indie"
+   ],
+   "tags": [
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1832848732",
+   "title": "Bola almadyq",
+   "artist": "Aroojeanne",
+   "artistId": 1502894507,
+   "artistKey": "aroojeanne",
+   "album": "Bola almadyq - Single",
+   "year": 2025,
+   "durationMs": 202110,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/ef/0c/c2ef0c61-1d46-3a0d-0821-fe86cf3fc726/mzaf_449625415566300610.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/60/34/e4603489-da57-75c8-aaa6-e6635ca67d1d/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/bola-almadyq/1832848441?i=1832848732&uo=4",
+   "tier": 4,
+   "genres": [
+    "rnb",
+    "indie"
+   ],
+   "tags": [
+    "rnb",
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1849896297",
+   "title": "Kim?",
+   "artist": "ALEM",
+   "artistId": 1750846331,
+   "artistKey": "alem",
+   "album": "Kim? - Single",
+   "year": 2025,
+   "durationMs": 197301,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/94/41/3c944111-3e59-7c3e-3722-8d2b95793341/mzaf_12775033322594644365.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/39/d1/eb39d12e-eac6-8dea-eaa0-6728a6b0e415/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/kim/1849896290?i=1849896297&uo=4",
+   "tier": 2,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "6796697774",
+   "title": "BÄRI BÜGIN BASTALADY",
+   "artist": "Kezeń",
+   "artistId": 1640491911,
+   "artistKey": "kezen",
+   "album": "Kezeń",
+   "year": 2024,
+   "durationMs": 172114,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/de/40/0dde4042-c1ef-7272-376a-337c961f4af6/mzaf_15394775393809500286.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/7c/ba/387cba3c-e490-1869-400c-dfee6922e377/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/b%C3%A4ri-b%C3%BCgin-bastalady/6796697756?i=6796697774&uo=4",
+   "tier": 4,
+   "genres": [
+    "qpop",
+    "pop"
+   ],
+   "tags": [
+    "qpop",
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1692642198",
+   "title": "armanqus",
+   "artist": "Indi Edilbayeva",
+   "artistId": 1355848971,
+   "artistKey": "indi-edilbayeva",
+   "album": "armanqus - Single",
+   "year": 2023,
+   "durationMs": 144469,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/73/7c/58/737c58a1-a00a-a6c4-0f38-213e7213acec/mzaf_6979900716994568094.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/00/27/54/00275482-d33b-bb01-6db0-e37226b69b68/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/armanqus/1692642018?i=1692642198&uo=4",
+   "tier": 5,
+   "genres": [
+    "indie"
+   ],
+   "tags": [
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1710366447",
+   "title": "Bata",
+   "artist": "Moldanazar & Ирина Кайратовна",
+   "artistId": 885269979,
+   "artistKey": "moldanazar",
+   "album": "Bata - Single",
+   "year": 2023,
+   "durationMs": 216124,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/3b/ce/403bce66-b6c5-3037-3e51-76661c2809bc/mzaf_12665008067025826911.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ff/d6/29/ffd6291b-4685-72da-c7af-ad4817f188b5/cover.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/bata/1710366437?i=1710366447&uo=4",
+   "tier": 2,
+   "genres": [
+    "indie"
+   ],
+   "tags": [
+    "indie"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  },
+  {
+   "id": "1725135887",
+   "title": "Oyau",
+   "artist": "Akha",
+   "artistId": 1466810909,
+   "artistKey": "akha",
+   "album": "Oyau - Single",
+   "year": 2024,
+   "durationMs": 132571,
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/8a/71/a78a7155-e267-1354-b581-ddff4dfcf638/mzaf_15830057007652597417.plus.aac.p.m4a",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/84/88/b8/8488b8c0-810f-10d3-a8b7-48c80e9d1830/0.jpg/600x600bb.jpg",
+   "appleUrl": "https://music.apple.com/kz/album/oyau/1725135766?i=1725135887&uo=4",
+   "tier": 4,
+   "genres": [
+    "pop"
+   ],
+   "tags": [
+    "pop"
+   ],
+   "age": "family",
+   "era": "2010s-now"
+  }
+ ]
+}

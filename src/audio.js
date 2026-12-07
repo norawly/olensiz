@@ -16,6 +16,40 @@
 
 import { CONFIG } from './config.js';
 
+const abortError = () => Object.assign(new Error('audio-aborted'), { name: 'AbortError' });
+const audioError = (code) => Object.assign(new Error(code), { code });
+const MAX_PREVIEW_BYTES = 16 * 1024 * 1024;
+
+async function readPreview(response, signal) {
+  const declared = Number(response.headers?.get?.('content-length'));
+  if (declared > MAX_PREVIEW_BYTES) throw audioError('audio-file-too-large');
+  if (!response.body?.getReader) {
+    const raw = await response.arrayBuffer();
+    if (raw.byteLength > MAX_PREVIEW_BYTES) throw audioError('audio-file-too-large');
+    return raw;
+  }
+  const reader = response.body.getReader();
+  const chunks = [];
+  let length = 0;
+  try {
+    while (true) {
+      if (signal.aborted) throw abortError();
+      const { done, value } = await reader.read();
+      if (done) break;
+      length += value.byteLength;
+      if (length > MAX_PREVIEW_BYTES) throw audioError('audio-file-too-large');
+      chunks.push(value);
+    }
+  } catch (error) {
+    await reader.cancel().catch(() => {});
+    throw error;
+  } finally { reader.releaseLock(); }
+  const bytes = new Uint8Array(length);
+  let offset = 0;
+  for (const chunk of chunks) { bytes.set(chunk, offset); offset += chunk.byteLength; }
+  return bytes.buffer;
+}
+
 /* ------------------------------------------------------------------ */
 /* Параметры детектора тишины                                          */
 /* ------------------------------------------------------------------ */
@@ -224,7 +258,15 @@ export function detectStartOffset(buffer) {
 /* ================================================================== */
 
 export class AudioEngine {
-  constructor() {
+  constructor({ maxConcurrentLoads = 2, maxQueuedLoads = 8, maxDecodedBytes = 96 * 1024 * 1024 } = {}) {
+    this.maxConcurrentLoads = maxConcurrentLoads;
+    this.maxQueuedLoads = maxQueuedLoads;
+    this.maxDecodedBytes = maxDecodedBytes;
+    this.loadRecords = new Map();
+    this.loadQueue = [];
+    this.activeLoads = 0;
+    this.playGeneration = 0;
+    this.playController = null;
     /** @type {AudioContext|null} */
     this.ctx = null;
     /** @type {AnalyserNode|null} */
@@ -349,45 +391,122 @@ export class AudioEngine {
     return this.analyser;
   }
 
-  /** Загружает и декодирует превью. Повторные вызовы бесплатны. */
-  async load(track, { timeoutMs } = {}) {
-    if (this.buffers.has(track.id)) return this.buffers.get(track.id);
-    if (this.inflight.has(track.id)) return this.inflight.get(track.id);
-
-    const p = (async () => {
-      const ctx = this.ensureContext();
-      if (!ctx) throw new Error('no-web-audio');
-
-      const ctrl = new AbortController();
-      const timer = timeoutMs ? setTimeout(() => ctrl.abort(), timeoutMs) : null;
-      let raw;
-      try {
-        const res = await fetch(track.preview, { mode: 'cors', signal: ctrl.signal });
-        if (!res.ok) throw new Error(`preview HTTP ${res.status}`);
-        raw = await res.arrayBuffer();
-      } finally {
-        if (timer) clearTimeout(timer);
+  /** Shared loads have bounded concurrency, bytes and a fetch+decode deadline. */
+  async load(track, { timeoutMs = CONFIG.TRACK_LOAD_TIMEOUT_MS, queueTimeoutMs = 35000, signal } = {}) {
+    if (signal?.aborted) throw abortError();
+    if (this.buffers.has(track.id)) {
+      const hot = this.buffers.get(track.id);
+      this.buffers.delete(track.id);
+      this.buffers.set(track.id, hot);
+      return hot;
+    }
+    let record = this.loadRecords.get(track.id);
+    if (!record) {
+      if (this.activeLoads >= this.maxConcurrentLoads && this.loadQueue.length >= this.maxQueuedLoads) {
+        throw audioError('audio-load-busy');
       }
+      record = { track, controller: new AbortController(), consumers: 0, settled: false };
+      record.promise = new Promise((resolve, reject) => { record.resolve = resolve; record.reject = reject; });
+      record.promise.catch(() => {});
+      record.timeoutMs = Number.isFinite(timeoutMs) && timeoutMs > 0 ? timeoutMs : CONFIG.TRACK_LOAD_TIMEOUT_MS;
+      // Waiting for a slot must not consume a valid track's fetch/decode budget.
+      const queueDeadline = Number.isFinite(queueTimeoutMs) && queueTimeoutMs > 0 ? queueTimeoutMs : 35000;
+      record.queueTimer = setTimeout(() => {
+        this._settleLoad(record, audioError('audio-load-queue-timeout'));
+        record.controller.abort();
+        this.loadQueue = this.loadQueue.filter((item) => item !== record);
+      }, queueDeadline);
+      this.loadRecords.set(track.id, record);
+      this.inflight.set(track.id, record.promise);
+      this.loadQueue.push(record);
+    }
+    const pending = this._joinLoad(record, signal);
+    this._pumpLoads();
+    return pending;
+  }
 
-      const buf = await ctx.decodeAudioData(raw);
-      this.buffers.set(track.id, buf);
+  _joinLoad(record, signal) {
+    record.consumers++;
+    return new Promise((resolve, reject) => {
+      let done = false;
+      const finish = (error, value) => {
+        if (done) return;
+        done = true;
+        signal?.removeEventListener('abort', cancelled);
+        record.consumers--;
+        if (error) reject(error); else resolve(value);
+      };
+      const cancelled = () => {
+        finish(abortError());
+        if (!record.consumers && !record.settled) {
+          this._settleLoad(record, abortError());
+          record.controller.abort();
+          this.loadQueue = this.loadQueue.filter((item) => item !== record);
+        }
+      };
+      signal?.addEventListener('abort', cancelled, { once: true });
+      record.promise.then((value) => finish(null, value), (error) => finish(error));
+    });
+  }
 
+  _settleLoad(record, error, buffer) {
+    if (record.settled) return;
+    record.settled = true;
+    clearTimeout(record.timer);
+    clearTimeout(record.queueTimer);
+    if (this.loadRecords.get(record.track.id) === record) {
+      this.loadRecords.delete(record.track.id);
+      this.inflight.delete(record.track.id);
+    }
+    if (error) record.reject(error); else record.resolve(buffer);
+  }
+
+  _pumpLoads() {
+    while (this.activeLoads < this.maxConcurrentLoads && this.loadQueue.length) {
+      const record = this.loadQueue.shift();
+      if (record.settled || record.controller.signal.aborted) continue;
+      clearTimeout(record.queueTimer);
+      record.timer = setTimeout(() => {
+        this._settleLoad(record, audioError('audio-load-timeout'));
+        record.controller.abort();
+      }, record.timeoutMs);
+      this.activeLoads++;
+      this._runLoad(record).finally(() => {
+        // decodeAudioData cannot be aborted. Keep its slot until it really settles.
+        this.activeLoads--;
+        this._pumpLoads();
+      });
+    }
+  }
+
+  async _runLoad(record) {
+    const { track, controller } = record;
+    try {
+      const ctx = this.ensureContext();
+      if (!ctx) throw audioError('no-web-audio');
+      const response = await fetch(track.preview, { mode: 'cors', signal: controller.signal });
+      if (!response.ok) throw audioError(`preview HTTP ${response.status}`);
+      const raw = await readPreview(response, controller.signal);
+      if (controller.signal.aborted || record.settled) return;
+      const buffer = await ctx.decodeAudioData(raw);
+      if (controller.signal.aborted || record.settled) return;
+      const bytesOf = (buf) => buf.length * buf.numberOfChannels * 4;
+      if (bytesOf(buffer) > this.maxDecodedBytes) throw audioError('audio-buffer-too-large');
+      this.buffers.set(track.id, buffer);
+      const countLimit = window.matchMedia('(max-width: 760px)').matches ? 8 : 14;
+      const cacheBytes = () => [...this.buffers.values()].reduce((total, buf) => total + bytesOf(buf), 0);
+      while (this.buffers.size > countLimit || cacheBytes() > this.maxDecodedBytes) {
+        this.buffers.delete(this.buffers.keys().next().value);
+      }
       if (this.offsets[track.id] === undefined) {
-        const { offset, reason } = detectStartOffset(buf);
+        const { offset } = detectStartOffset(buffer);
         this.offsets[track.id] = Number(offset.toFixed(3));
         saveOffsetCache(this.offsets);
-        if (window.__OLENSIZ_DEBUG) {
-          console.info(`[offset] ${track.artist} — ${track.title}: ${offset.toFixed(3)}s (${reason})`);
-        }
       }
-      return buf;
-    })();
-
-    this.inflight.set(track.id, p);
-    try {
-      return await p;
-    } finally {
-      this.inflight.delete(track.id);
+      this._settleLoad(record, null, buffer);
+    } catch (error) {
+      this._settleLoad(record, error);
+      controller.abort(); // Also stop response transfer on declared-size/decode failure.
     }
   }
 
@@ -400,22 +519,34 @@ export class AudioEngine {
    * @param {(done:number,total:number)=>void} onProgress
    * @returns {Promise<{tracks: object[], replaced: number}>}
    */
-  async preloadGame(picked, spares, onProgress) {
+  async preloadGame(picked, spares, onProgress, {
+    signal, maxAlternatives = 1, deadlineMs = 35000,
+  } = {}) {
+    if (signal?.aborted) throw abortError();
     this.ensureContext();
+    const controller = new AbortController();
+    const abort = () => controller.abort();
+    signal?.addEventListener('abort', abort, { once: true });
+    let timedOut = false;
+    const cancelled = () => timedOut ? audioError('audio-preload-timeout') : abortError();
+    const timer = setTimeout(() => { timedOut = true; controller.abort(); }, deadlineMs);
     const total = picked.length;
     let done = 0;
     let replaced = 0;
     const bump = () => onProgress?.(++done, total);
 
     const resolveOne = async (main, alts) => {
-      const queue = [main, ...(alts || [])];
+      const queue = [main, ...(alts || []).slice(0, Math.max(0, maxAlternatives))];
       for (const track of queue) {
+        if (controller.signal.aborted) throw cancelled();
         try {
-          await this.load(track, { timeoutMs: CONFIG.TRACK_LOAD_TIMEOUT_MS });
+          await this.load(track, { timeoutMs: CONFIG.TRACK_LOAD_TIMEOUT_MS, signal: controller.signal });
+          if (controller.signal.aborted) throw cancelled();
           if (track !== main) replaced++;
           bump();
           return track;
         } catch (err) {
+          if (controller.signal.aborted) throw cancelled();
           if (window.__OLENSIZ_DEBUG) {
             console.warn(`[preload] ${track.artist} — ${track.title}: ${err.message}`);
           }
@@ -426,8 +557,14 @@ export class AudioEngine {
       return main;
     };
 
-    const tracks = await Promise.all(picked.map((t, i) => resolveOne(t, spares?.[i])));
-    return { tracks, replaced };
+    try {
+      const tracks = await Promise.all(picked.map((t, i) => resolveOne(t, spares?.[i])));
+      return { tracks, replaced };
+    } finally {
+      clearTimeout(timer);
+      signal?.removeEventListener('abort', abort);
+      controller.abort();
+    }
   }
 
   /**
@@ -443,6 +580,9 @@ export class AudioEngine {
   }
 
   stop(fadeMs = 0) {
+    this.playGeneration++;
+    this.playController?.abort();
+    this.playController = null;
     if (!this.current) return;
     const { source, gain } = this.current;
     const ctx = this.ctx;
@@ -475,11 +615,19 @@ export class AudioEngine {
    */
   async play(track, durationMs, opts = {}) {
     this.stop();
+    const generation = this.playGeneration;
+    const controller = new AbortController();
+    this.playController = controller;
+    const stale = () => generation !== this.playGeneration || controller.signal.aborted;
     // Контекст будим ПЕРВЫМ делом и дожидаемся: если он спит, планировщик
     // примет узел, но звука не будет.
     const ctx = this.ensureContext();
     if (ctx && ctx.state !== 'running') await this.resumeIfNeeded();
-    const buf = await this.load(track);
+    if (stale()) throw abortError();
+    if (!ctx || ctx.state !== 'running') throw audioError('audio-not-running');
+    const buf = await this.load(track, { signal: controller.signal });
+    if (stale()) throw abortError();
+    if (ctx.state !== 'running') throw audioError('audio-not-running');
 
     const fromS = Math.max(0, (opts.fromMs || 0) / 1000);
     const offset = (opts.fromZero ? 0 : this.startOffsetOf(track)) + fromS;

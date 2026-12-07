@@ -84,6 +84,7 @@ export class Game {
     this.roundIndex = 0;
     this.step = 0;
     this.results = [];
+    this.rankedId = null;
     this.error = null;
     this.loadProgress = { done: 0, total: ROUNDS };
     this.loadNote = null;
@@ -187,6 +188,7 @@ export class Game {
     this.roundIndex = 0;
     this.step = 0;
     this.results = [];
+    this.rankedId = null;
     this.loadProgress = { done: 0, total: ROUNDS };
     this.loadNote = null;
     this._resetRoundTiming();
@@ -283,6 +285,7 @@ export class Game {
     // Поле очищено в ноль — предыдущий «первый ввод» аннулируется.
     if (text === '') {
       this.firstInputAt = null;
+      this.recognizedAt = null;
       return;
     }
     if (this.fragmentEndedAt === null) return; // ввод до конца фрагмента не считается
@@ -426,6 +429,7 @@ export class Game {
   }
 
   _closeRound(solved) {
+    const elapsedMs = Math.max(0, performance.now() - this.roundStartedAt);
     const score = roundScore({
       solved,
       stepIndex: this.step,
@@ -441,7 +445,13 @@ export class Game {
       stepsTotal: this.stepsTotal,
       mode: this.filters.difficulty,
       // Сколько прошло от начала раунда до ответа — показывается в финале.
-      elapsedMs: Math.max(0, performance.now() - this.roundStartedAt),
+      elapsedMs,
+      proof: {
+        id: this.track.id,
+        guesses: [...this.guesses.map((track) => track?.id ?? null), ...(solved ? [this.track.id] : [])],
+        elapsedMs,
+        reactionMs: solved ? this.timeToFirstInputMs : null,
+      },
       guesses: this.guesses.slice(),
       stepStates: this.stepStates.slice(),
       ...score,

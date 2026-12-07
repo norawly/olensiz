@@ -1,12 +1,18 @@
 {
   "name": "olensiz",
-  "version": "3.0.0",
-  "description": "Óleńsiz — угадай казахскую песню по короткому фрагменту. Статичный сайт без бэкенда.",
+  "version": "4.0.0",
+  "description": "Óleńsiz — угадай казахскую песню по короткому фрагменту. Статичная игра с лидербордом Cloudflare.",
   "type": "module",
   "private": true,
   "license": "UNLICENSED",
   "scripts": {
     "start": "node scripts/verify-scoring.mjs > /dev/null && node scripts/serve.mjs",
+    "cf:build": "node scripts/build-cloudflare.mjs",
+    "cf:migrate:local": "npx --yes wrangler@4.167.0 d1 migrations apply DB --local",
+    "cf:dev": "npm run cf:build && npm run cf:migrate:local && npx --yes wrangler@4.167.0 dev --local --ip 127.0.0.1 --port 8787",
+    "cf:verify": "node scripts/verify-cloudflare.mjs",
+    "cf:check": "npm run cf:build && npx --yes wrangler@4.167.0 deploy --dry-run",
+    "catalog:curate": "node scripts/catalog-curation.mjs",
     "dev": "node scripts/serve.mjs",
     "verify": "node scripts/verify-scoring.mjs && node scripts/verify-search.mjs && node scripts/verify-contrast.mjs",
     "verify:scoring": "node scripts/verify-scoring.mjs",
@@ -19,7 +25,10 @@
     "og": "node scripts/make-og.mjs",
     "icons": "node scripts/make-icons.mjs",
     "seo": "node scripts/make-seo.mjs",
-    "editor": "node scripts/editor-server.mjs"
+    "editor": "node scripts/editor-server.mjs",
+    "verify:ranking": "python3 scripts/verify-publication-sql.py && node scripts/verify-leaderboard-client.mjs && node scripts/verify-legacy-validation.mjs",
+    "verify:audio": "node scripts/verify-audio-lifecycle.mjs",
+    "catalog:availability": "node scripts/check-track-availability.mjs"
   },
   "engines": {
     "node": ">=18"

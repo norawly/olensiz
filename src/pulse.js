@@ -108,7 +108,7 @@ export class Pulse {
     this.phase = 0;
     this.last = 0;
     this.mode = 'glow';
-    this.light = window.matchMedia(LIGHT_QUERY).matches;
+    this.light = true; // Opt-in effects use the lightweight renderer on every screen.
     this.lastWrite = 0;
     /** Множители характера трека (src/mood.js) — только для режима обложки. */
     this.speed = 1;

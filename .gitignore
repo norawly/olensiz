@@ -2,3 +2,14 @@
 .cache/
 node_modules/
 .DS_Store
+
+.dist/
+.wrangler/
+.dev.vars*
+.env*
+.build/
+
+# Local research, private snapshots and rejected design experiments
+reports/
+research_notes/
+.design/tap-anda/v4/

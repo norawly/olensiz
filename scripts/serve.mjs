@@ -60,7 +60,7 @@ const server = createServer(async (req, res) => {
   }
 });
 
-server.listen(PORT, () => {
+server.listen(PORT, '127.0.0.1', () => {
   console.log(`\n  ТАП ӘНДІ → http://localhost:${PORT}\n`);
   console.log('  Отладка детектора тишины: добавь ?debug=1 к адресу.\n');
 });

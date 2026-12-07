@@ -23,6 +23,7 @@ import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { foldKey, norm } from '../src/normalize.js';
+import { applyOverride, curateCatalog } from './catalog-curation.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const CSV = join(ROOT, 'data', 'artists-v2.csv');
@@ -631,31 +632,6 @@ async function loadOverrides() {
   }
 }
 
-/**
- * Накладывает ручные правки поверх собранного трека.
- * Пересборка каталога НИКОГДА не затирает переопределения: они живут в
- * отдельном файле и применяются последними.
- */
-function applyOverride(track, ov) {
-  if (!ov) return track;
-  const out = { ...track };
-  if (Number.isFinite(ov.startOffset)) out.startOffset = Number(ov.startOffset);
-  if (Number.isFinite(ov.tier)) out.tier = Math.min(5, Math.max(1, Math.round(ov.tier)));
-  if (Array.isArray(ov.genres) && ov.genres.length) {
-    out.genres = ov.genres.filter((g) => CANON_GENRES.includes(g));
-    if (!out.genres.length) out.genres = track.genres;
-  }
-  if (ov.age === 'family' || ov.age === '18plus') out.age = ov.age;
-  // Мемы остаются 18+ даже если в переопределении стоит family: это правило
-  // каталога, а не предпочтение.
-  if ((out.genres || []).includes('memes')) out.age = '18plus';
-  if (typeof ov.note === 'string' && ov.note.trim()) out.note = ov.note.trim();
-  if (ov.hidden === true) out.hidden = true;
-  out.edited = true;
-  return out;
-}
-
-/** id → пометка «это мем». Файла может не быть — тогда категория пустая. */
 async function loadMemes() {
   try {
     const rows = parseCsv(await readFile(MEMES_CSV, 'utf8'));
@@ -791,7 +767,7 @@ async function main() {
         report.artistVideos++;
       }
 
-      tracks.push(applyOverride(base, overrides[base.id]));
+      tracks.push(applyOverride(base, overrides[base.id], CANON_GENRES));
     }
 
     report.resolved++;
@@ -807,13 +783,14 @@ async function main() {
 
   // --- финальная дедупликация по trackId между артистами (фиты) ---
   const seenId = new Set();
-  const unique = tracks.filter((t) => {
+  const deduped = tracks.filter((t) => {
     if (t.hidden) return false; // скрыт вручную в редакторе
     if (seenId.has(t.id)) return false;
     seenId.add(t.id);
     return true;
   });
 
+  const unique = await curateCatalog(deduped, overrides, CANON_GENRES);
   const withVideo = unique.filter((t) => t.video).length;
   const withArtistVideo = unique.filter((t) => t.artistVideo).length;
   const byTier = {};
@@ -830,7 +807,7 @@ async function main() {
 
   const payload = {
     generatedAt: new Date().toISOString(),
-    source: 'iTunes lookup by artistId (whitelist: data/artists-v2.csv)',
+    source: 'iTunes lookup by artistId and curated Apple Music track IDs',
     note:
       'Треки собраны строго по одному artistId из whitelist. Свободный текстовый ' +
       'поиск по названиям не используется. Только метаданные и ссылки на официальные ' +
@@ -857,7 +834,7 @@ async function main() {
     '# Отчёт сборки каталога',
     '',
     `Дата: ${new Date().toISOString()}`,
-    `Источник: \`data/artists-v2.csv\` → iTunes lookup по одному \`artistId\``,
+    `Источники: \`data/artists-v2.csv\` и \`data/catalog-curation.json\``,
     '',
     '## Итог',
     '',

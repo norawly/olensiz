@@ -20,7 +20,7 @@
  * списке — подняли номер, старый кэш удалится сам.
  */
 
-const VERSION = 'olensiz-v2';
+const VERSION = 'olensiz-v4';
 const SHELL = [
   '/',
   '/index.html',
@@ -33,6 +33,7 @@ const SHELL = [
   '/src/config.js',
   '/src/i18n.js',
   '/src/catalog.js',
+  '/src/catalog-filter.js',
   '/src/audio.js',
   '/src/ambient.js',
   '/src/pulse.js',
@@ -45,9 +46,9 @@ const SHELL = [
   '/src/ui.js',
   '/src/fit.js',
   '/src/leaderboard.js',
+  '/src/nick.js',
   '/i18n/kk.json',
   '/i18n/ru.json',
-  '/data/tracks.json',
   '/icons/icon-192.png',
   '/icons/icon-512.png',
   '/manifest.webmanifest',
@@ -66,7 +67,7 @@ self.addEventListener('install', (e) => {
 self.addEventListener('activate', (e) => {
   e.waitUntil((async () => {
     const names = await caches.keys();
-    await Promise.all(names.filter((n) => n !== VERSION).map((n) => caches.delete(n)));
+    await Promise.all(names.filter((n) => n.startsWith('olensiz-') && n !== VERSION).map((n) => caches.delete(n)));
     await self.clients.claim();
   })());
 });
@@ -77,7 +78,8 @@ self.addEventListener('fetch', (e) => {
 
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;      // Apple CDN и прочее чужое
-  if (url.pathname.startsWith('/scripts/')) return;      // редактор в офлайне не нужен
+  if (url.pathname === '/api' || url.pathname.startsWith('/api/') || url.pathname.startsWith('/scripts/')) return;
+  if (!SHELL.includes(url.pathname) && url.pathname !== '/data/tracks.json') return;
 
   const isHtml = req.mode === 'navigate'
     || (req.headers.get('accept') || '').includes('text/html');
@@ -87,7 +89,7 @@ self.addEventListener('fetch', (e) => {
       try {
         const fresh = await fetch(req);
         const cache = await caches.open(VERSION);
-        cache.put(req, fresh.clone());
+        if (fresh.ok) await cache.put(req, fresh.clone());
         return fresh;
       } catch {
         return (await caches.match(req)) || (await caches.match('/index.html'));
@@ -97,11 +99,26 @@ self.addEventListener('fetch', (e) => {
   }
 
   e.respondWith((async () => {
-    const hit = await caches.match(req);
-    const network = fetch(req).then((res) => {
-      if (res && res.ok) caches.open(VERSION).then((c) => c.put(req, res.clone()));
-      return res;
-    }).catch(() => null);
-    return hit || (await network) || new Response('offline', { status: 503 });
+    const cache = await caches.open(VERSION);
+    if (url.pathname === '/data/tracks.json') {
+      try {
+        const fresh = await fetch(req);
+        if (fresh.ok) {
+          await cache.put(req, fresh.clone());
+          return fresh;
+        }
+      } catch { /* use the last catalog if available */ }
+      return (await cache.match(req)) || new Response('offline', { status: 503 });
+    }
+
+    const hit = await cache.match(req);
+    const network = fetch(req).catch(() => null);
+    if (hit) {
+      e.waitUntil(network.then((res) => res?.ok ? cache.put(req, res) : undefined));
+      return hit;
+    }
+    const res = await network;
+    if (res?.ok) await cache.put(req, res.clone());
+    return res || new Response('offline', { status: 503 });
   })());
 });

@@ -38,6 +38,16 @@ let game = null;
 const audio = new AudioEngine();
 const ambient = new Ambient(audio);
 let pulse = null;
+let effectsEnabled = false;
+try { effectsEnabled = localStorage.getItem('olensiz:effects:v1') === 'on'; } catch {}
+function setupEffects() {
+  pulse?.stop();
+  document.documentElement.classList.toggle('quiet-effects', !effectsEnabled);
+  pulse = effectsEnabled ? new Pulse(document.getElementById('song-bg')) : {
+    start() {}, stop() {}, show() {}, clear() {}, setMode() {}, setColors() {}, setMood() {},
+  };
+}
+
 
 /** Отправляли ли уже результат этой партии — клиентский rate-limit. */
 let submittedThisGame = false;
@@ -192,7 +202,7 @@ function registerServiceWorker() {
 async function boot() {
   watchViewportHeight();
   registerServiceWorker();
-  pulse = new Pulse(document.getElementById('song-bg'));
+  setupEffects();
   wireFirstGesture();
 
   try {
@@ -308,8 +318,10 @@ function videoAllowed() {
 
 let videoTimer = 0;
 let videoFreeze = 0;
+let videoUnload = 0;
+let videoGeneration = 0;
 /**
- * Когда в последний раз начинали качать клип.
+ * Когда в последний раз показали первый кадр клипа.
  *
  * Превью клипа весит 15–20 МБ, а треки в фоне сменяются каждые двадцать с
  * лишним секунд. Клип к каждому — это десятки мегабайт в минуту. Раньше стоял
@@ -359,7 +371,7 @@ function bgLayers(bg) {
 function startVideoBg(track) {
   stopVideoBg();
   const bg = document.getElementById('song-bg');
-  if (!bg || reduceMotion()) return;
+  if (!bg || !effectsEnabled || document.hidden || reduceMotion()) return;
 
   const { art } = bgLayers(bg);
   if (track.art) {
@@ -371,7 +383,6 @@ function startVideoBg(track) {
   const src = track.video || track.artistVideo;
   const fresh = Date.now() - videoStartedAt > VIDEO_COOLDOWN_MS;
   if (!src || !fresh || !videoAllowed()) return;
-  videoStartedAt = Date.now();
   // Небольшая пауза перед загрузкой: кто сразу нажал «Играть», не скачает
   // ни байта.
   videoTimer = setTimeout(() => playClip(bg, src), 300);
@@ -381,12 +392,21 @@ function startVideoBg(track) {
 function playClip(bg, src) {
   if (game.screen !== SCREEN.START) return;
   const { video } = bgLayers(bg);
+  clearTimeout(videoUnload);
+  const generation = videoGeneration;
+  const current = () => generation === videoGeneration && game.screen === SCREEN.START;
   // Показываем по первому кадру, а не по концу загрузки: ждать целиком —
   // это десяток секунд.
-  video.oncanplay = () => video.classList.add('is-on');
+  const show = () => {
+    if (!current() || video.classList.contains('is-on')) return;
+    video.classList.add('is-on');
+    videoStartedAt = Date.now();
+  };
+  video.oncanplay = show;
   video.src = src;
   video.play().then(() => {
-    video.classList.add('is-on');
+    if (!current()) return;
+    show();
     // Через четверть минуты ставим на паузу и оставляем кадр.
     //
     // Apple отдаёт превью клипа единственным качеством — 1920 в ширину,
@@ -403,15 +423,18 @@ function playClip(bg, src) {
 }
 
 function stopVideoBg() {
+  videoGeneration++;
   clearTimeout(videoTimer);
   clearTimeout(videoFreeze);
+  clearTimeout(videoUnload);
   const art = document.querySelector('.song-art');
   if (art) art.classList.remove('is-on');
   const node = document.querySelector('.song-video');
   if (!node) return;
   node.classList.remove('is-on');
+  node.oncanplay = null;
   // Даём затухнуть и только потом снимаем источник: иначе кадр моргнёт чёрным.
-  setTimeout(() => {
+  videoUnload = setTimeout(() => {
     if (node.classList.contains('is-on')) return;
     node.pause();
     node.removeAttribute('src');
@@ -433,7 +456,7 @@ function wireFirstGesture() {
     audio.ensureContext();
     audio.unlock();
     liveBg();
-    if (!audio.muted && game && game.screen === SCREEN.START) ambient.start(game.filters);
+    if (effectsEnabled && !audio.muted && game && game.screen === SCREEN.START) ambient.start(game.filters);
   };
   document.addEventListener('pointerdown', go, { once: false });
   document.addEventListener('keydown', go, { once: false });
@@ -446,7 +469,10 @@ function wireFirstGesture() {
   document.addEventListener('pointerdown', wake, { passive: true });
   document.addEventListener('touchend', wake, { passive: true });
   document.addEventListener('visibilitychange', () => {
-    if (!document.hidden) audio.resumeIfNeeded();
+    if (document.hidden) {
+      ambient.stop(0); audio.stop(0); pulse?.stop();
+      audio.ctx?.suspend().catch(() => {});
+    }
     // Вкладку свернули — видео на фоне незачем крутить и тем более докачивать.
     const v = document.querySelector('.song-video');
     if (!v) return;
@@ -458,7 +484,7 @@ function wireFirstGesture() {
 /** Фон играет только на стартовом экране — в партии звучит сама игра. */
 function syncAmbient() {
   if (!game) return;
-  if (game.screen === SCREEN.START && !audio.muted) {
+  if (effectsEnabled && !document.hidden && game.screen === SCREEN.START && !audio.muted) {
     if (audio.ctx) ambient.start(game.filters);
   } else {
     ambient.stop();
@@ -530,6 +556,10 @@ function renderChrome() {
       </nav>`
     : `
       <nav class="chrome__nav">
+        <button class="btn btn--icon" data-privacy type="button"
+                aria-label="${esc(t('privacy.title'))}" title="${esc(t('privacy.title'))}">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-2.8 7.9-7 10-4.2-2.1-7-5.5-7-10V6l7-3z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+        </button>
         <button class="btn btn--icon" data-about type="button"
                 aria-label="${esc(t('nav.about'))}" title="${esc(t('nav.about'))}">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 11v6M12 7.6v.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
@@ -563,6 +593,7 @@ function renderChrome() {
 /** Кнопка фоновой музыки и общая громкость — один блок в шапке и в шторке. */
 function soundMarkup() {
   return `
+    <button class="btn btn--ghost btn--sm" data-effects type="button" aria-pressed="${effectsEnabled}">${esc(t(effectsEnabled ? 'effects.on' : 'effects.off'))}</button>
     <div class="sound" role="group" aria-label="${esc(t('nav.volume'))}">
       <button class="btn btn--icon" data-sound type="button"
               aria-pressed="${!audio.muted}"
@@ -593,6 +624,16 @@ function langMarkup(showHint) {
 
 /** Ползунок громкости живёт и в шапке, и в шторке — вешаем на оба. */
 function wireVolume(root) {
+  root.querySelector('[data-effects]')?.addEventListener('click', (e) => {
+    effectsEnabled = !effectsEnabled;
+    try { localStorage.setItem('olensiz:effects:v1', effectsEnabled ? 'on' : 'off'); } catch {}
+    pulse?.clear(); stopVideoBg(); ambient.stop(0); setupEffects();
+    if (effectsEnabled && !document.hidden) liveBg();
+    for (const button of document.querySelectorAll('[data-effects]')) {
+      button.setAttribute('aria-pressed', String(effectsEnabled));
+      button.textContent = t(effectsEnabled ? 'effects.on' : 'effects.off');
+    }
+  });
   root.querySelector('[data-volume]')?.addEventListener('input', (e) => {
     audio.setVolume(Number(e.target.value) / 100);
   });
@@ -613,6 +654,7 @@ function showMenu() {
         </div>
         <button class="menu__item" data-rules type="button">${esc(t('nav.rules'))}</button>
         <button class="menu__item" data-about type="button">${esc(t('nav.about'))}</button>
+        <button class="menu__item" data-privacy type="button">${esc(t('privacy.title'))}</button>
         <button class="menu__item" data-install type="button" hidden>${esc(t('nav.install'))}</button>
       </div>`,
     onMount(p) {
@@ -623,6 +665,7 @@ function showMenu() {
         if (e.target.closest('[data-sound]')) return toggleAmbient();
         if (e.target.closest('[data-rules]')) return showRules();
         if (e.target.closest('[data-about]')) return showAbout();
+        if (e.target.closest('[data-privacy]')) return showPrivacy();
         if (e.target.closest('[data-install]')) return showInstall();
       });
     },
@@ -645,7 +688,7 @@ function toggleAmbient() {
   if (on) {
     audio.ensureContext();
     liveBg();
-    if (game?.screen === SCREEN.START) ambient.start(game.filters);
+    if (effectsEnabled && game?.screen === SCREEN.START) ambient.start(game.filters);
   } else ambient.stop(0.4);
 }
 
@@ -662,6 +705,7 @@ function onChromeClick(e) {
   }
   if (e.target.closest('[data-sound]')) return toggleAmbient();
   if (e.target.closest('[data-menu]')) return showMenu();
+  if (e.target.closest('[data-privacy]')) return showPrivacy();
   if (e.target.closest('[data-install]')) return showInstall();
   if (e.target.closest('[data-rules]')) return showRules();
   if (e.target.closest('[data-about]')) return showAbout();
@@ -693,7 +737,7 @@ function goHome() {
 }
 
 function resetToStart() {
-  if (game?.screen === SCREEN.FINAL) autoSubmitGuest();
+
   audio.stop(160);
   submittedThisGame = false;
   game.reset();
@@ -738,6 +782,14 @@ function render() {
   const same = mounted.screen === game.screen;
   if (same && game.screen === SCREEN.START && $('.screen--start')) {
     patchStart();
+    return;
+  }
+  if (same && game.screen === SCREEN.LOADING && $('.screen--loading')) {
+    const { done, total } = game.loadProgress;
+    const bar = $('.loading__bar');
+    bar.setAttribute('aria-valuenow', String(done));
+    bar.querySelector('i').style.width = `${total ? 100 * done / total : 0}%`;
+    $('.loading__count').textContent = t('start.preparingCount', { done, total });
     return;
   }
   if (same && game.screen === SCREEN.ROUND && mounted.round === game.roundIndex
@@ -955,9 +1007,11 @@ function settingsFieldsMarkup() {
 function showSettings() {
   sheet({
     title: t('start.settings'),
-    bodyHtml: `<div class="settings-sheet">${settingsFieldsMarkup()}</div>`,
+    bodyHtml: `<div class="settings-sheet">${settingsFieldsMarkup()}</div>
+      <div class="sheet__actions"><button class="btn btn--ghost" data-privacy type="button">${esc(t('privacy.title'))}</button></div>`,
     onMount(panel) {
       panel.addEventListener('click', (e) => {
+        if (e.target.closest('[data-privacy]')) return showPrivacy();
         if (!handleFilterClick(e)) return;
         // Экран под шторкой перерисовался сам (game.onChange), а её
         // содержимое нужно обновить здесь: иначе нажатая кнопка не выглядит
@@ -973,6 +1027,48 @@ function showSettings() {
  * Клик по фильтру. Общий для панели десктопа и шторки телефона.
  * @returns {boolean} был ли клик по фильтру
  */
+function showPrivacy() {
+  sheet({
+    title: t('privacy.title'),
+    bodyHtml: `
+      <p>${esc(t('privacy.about'))}</p>
+      <p>${esc(t('privacy.retention'))}</p>
+      <div class="sheet__actions">
+        <button class="btn btn--ghost" data-close type="button">${esc(t('nav.close'))}</button>
+        <button class="btn btn--ghost" data-delete-data type="button" ${game?.inProgress ? 'disabled' : ''}>${esc(t('privacy.delete'))}</button>
+      </div>
+      <p data-delete-status role="status">${game?.inProgress ? esc(t('privacy.afterGame')) : ''}</p>`,
+    onMount(panel) {
+      const status = panel.querySelector('[data-delete-status]');
+      const button = panel.querySelector('[data-delete-data]');
+      let confirmed = false;
+      button.addEventListener('click', async () => {
+        if (!confirmed) {
+          confirmed = true;
+          status.textContent = t('privacy.confirm');
+          button.textContent = t('privacy.confirmButton');
+          return;
+        }
+        button.disabled = true;
+        try {
+          await LB.deleteProfile();
+          game.rankedId = null;
+          LB.clearBoards();
+          try {
+            for (const key of Object.keys(localStorage)) {
+              if (key.startsWith('olensiz:')) localStorage.removeItem(key);
+            }
+          } catch { /* storage may be disabled */ }
+          location.reload();
+        } catch {
+          status.textContent = t('privacy.error');
+          button.disabled = false;
+        }
+      });
+    },
+  });
+}
+
 function handleFilterClick(e) {
   const diff = e.target.closest('[data-diff]');
   if (diff) {
@@ -1101,23 +1197,8 @@ async function loadBoards() {
   setBoardsBusy(true);
   try {
     const fresh = await LB.fetchBoards(slice, limit);
-    // Экран мог смениться, пока шёл запрос: Apps Script отвечает секундами.
+    // Экран или выбранный срез могли смениться, пока шёл запрос.
     if (!$('[data-board]') || game.sliceKey !== slice) return;
-
-    // Общий зачёт не зависит от категории. Если сервер его не считает
-    // (старая версия скрипта), берём сохранённый и обновляем раз в час —
-    // собирать его из категорий на каждый чих слишком дорого.
-    if (fresh.global === null) {
-      fresh.global = cached?.global ?? null;
-      if (LB.globalAge() > 60 * 60 * 1000 || fresh.global === null) {
-        LB.fetchGlobalFallback(fresh.categories, limit).then((rows) => {
-          if (!rows.length || !$('[data-board="global"]')) return;
-          boardsCache.global = rows;
-          LB.saveBoards(slice, boardsCache);
-          paintBoard('global');
-        }).catch(() => {});
-      }
-    }
 
     boardsCache = fresh;
     boardsSlice = slice;
@@ -1233,7 +1314,7 @@ function leaderboardTable(rows, highlightNick = null, { head = false, slice = fa
         <th scope="col" class="num">${esc(t('lb.score'))}</th>
       </tr></thead>` : ''}
       <tbody>${rows.map((r, i) => {
-        const me = highlightNick && r.nick === highlightNick;
+        const me = r.me === true;
         return `
         <tr${me ? ' class="is-me"' : ''} data-rank="${i + 1}">
           <td class="lb__rank">${i + 1}</td>
@@ -1344,15 +1425,6 @@ async function showFullBoard(kind = 'allTime', slice = game.sliceKey, highlight 
       const boards = await LB.fetchBoards(current, CONFIG.LEADERBOARD_FULL_N);
       if (!body.isConnected) return;
       fillSelect(boards.categories);
-      // Общий зачёт отдаёт только свежая версия скрипта в таблице. Со старой
-      // прячем сам переключатель, чтобы он не вёл в пустоту.
-      if (boards.global === null && period === 'global') {
-        // Старый скрипт: собираем общий зачёт из категорий на месте.
-        const rows = await LB.fetchGlobalFallback(boards.categories, CONFIG.LEADERBOARD_FULL_N);
-        if (!body.isConnected) return;
-        paintRows(rows);
-        return;
-      }
       paintRows(boards[period] || []);
     } catch {
       if (!body.isConnected) return;
@@ -1396,13 +1468,43 @@ async function startGame() {
     return;
   }
 
-  const { tracks, replaced } = await audio.preloadGame(
-    picked, spares, (done, total) => game.setLoadProgress(done, total)
-  );
+  const local = { picked, spares };
+  const sessionId = game.sessionId;
+  const stillLoading = () => game.sessionId === sessionId && game.screen === SCREEN.LOADING;
+  let ranked = null;
+  if (LB.enabled()) {
+    try {
+      const entry = await LB.openGame(game.sliceKey);
+      const groups = entry.answers.map((ids) =>
+        ids.map((id) => catalog.get(id)).filter((track) => track && !ambient.usedIds.has(track.id)));
+      if (groups.length === ROUNDS && groups.every((group) => group.length)) {
+        picked = groups.map(([first]) => first);
+        spares = groups.map(([, ...alternatives]) => alternatives);
+        ranked = entry.id;
+        recycled = [];
+      }
+    } catch { /* the local game remains playable */ }
+  }
+  if (!stillLoading()) return;
 
-  const missing = tracks.filter((tr) => !audio.isReady(tr.id));
+  let { tracks, replaced } = await audio.preloadGame(
+    picked, spares, (done, total) => { if (stillLoading()) game.setLoadProgress(done, total); }
+  );
+  if (!stillLoading()) return;
+  if (ranked && tracks.some((tr) => !audio.isReady(tr.id))) {
+    ranked = null;
+    ({ tracks, replaced } = await audio.preloadGame(
+      local.picked, local.spares, (done, total) => { if (stillLoading()) game.setLoadProgress(done, total); }
+    ));
+    if (!stillLoading()) return;
+  }
+  if (tracks.some((tr) => !audio.isReady(tr.id))) {
+    game.fail(t('error.loadFailed'));
+    return;
+  }
+  game.rankedId = ranked;
   let note = null;
-  if (replaced > 0 || missing.length) note = t('error.loadFailed');
+  if (replaced) note = t('error.loadFailed');
   else if (recycled?.length) note = t('start.recycled', { levels: recycled.join(', ') });
 
   // Обложки тянем заранее, пока идёт раунд. Иначе первая же карточка ответа
@@ -2232,15 +2334,15 @@ function renderFinal() {
       </div>
 
       <div class="final__bottom">
-        ${LB.enabled() ? `
-          <form class="lb-form" novalidate>
+        ${game.rankedId && total > 0 ? `
+          <form class="lb-form" novalidate><h2 class="lb-form__title">${esc(t('lb.saveTitle'))}</h2>
             <label class="field__label" for="nick">${esc(t('lb.nick'))}</label>
             <input class="input" id="nick" name="nick" maxlength="20" autocomplete="nickname"
                    value="${esc(LB.savedNick())}"
                    placeholder="${esc(t('lb.nickPlaceholder'))}">
             <button class="btn btn--primary" type="submit">${esc(t('lb.submit'))}</button>
             <span class="lb-status" role="status" data-lb-status></span>
-          </form>` : `<p class="hint">${esc(t('final.hoverHint'))}</p>`}
+          </form>` : `<p class="hint">${esc(t(total === 0 ? 'lb.zeroScore' : LB.enabled() ? 'lb.unranked' : 'final.hoverHint'))}</p>`}
 
         <div class="final__actions">
           <button class="btn btn--ghost" data-share type="button">${esc(t('final.share'))}</button>
@@ -2256,15 +2358,15 @@ function renderFinal() {
   $('[data-again]').addEventListener('click', () => {
     audio.stop(160);
     // Не подписался — уходит в таблицу гостем, а не в никуда.
-    autoSubmitGuest();
+
     submittedThisGame = false;
     game.reset();
     render();
   });
 
   if (LB.enabled()) {
-    wireSubmit(total);
-    armSignPrompt();
+    wireSubmit();
+
   }
 
   // Раскрытие: все карточки стартуют одновременно, stagger — сдвиг фазы.
@@ -2403,7 +2505,7 @@ function showTrackSheet(id) {
   });
 }
 
-function wireSubmit(total) {
+function wireSubmit() {
   const form = $('.lb-form');
   if (!form) return;
   const status = $('[data-lb-status]');
@@ -2429,26 +2531,24 @@ function wireSubmit(total) {
     btn.disabled = true;
     status.textContent = t('lb.sending');
     try {
-      const res = await LB.submitScore({
-        nick,
-        score: total,
-        rounds: game.results.map((r) => ({
-          level: r.level, step: r.stepIndex + 1, points: r.total, solved: r.solved,
-        })),
-        slice: game.sliceKey,
-        sessionHash: game.sessionId,
-      });
+      const id = game.rankedId;
+      const slice = game.sliceKey;
       submittedThisGame = true;
+      const res = await LB.submitScore(id, nick, game.results.map((round) => round.proof));
+      if (game.rankedId !== id || !form.isConnected) return;
       if (nick) LB.rememberNick(nick);
       status.textContent = res.placeAllTime
         ? t('lb.myPlace', { place: res.placeAllTime })
         : t('lb.sent');
       btn.textContent = t('lb.sent');
       // Открываем срез, в котором игрок играл, и подсвечиваем его строку.
-      showFullBoard('allTime', game.sliceKey, res.nick || nick);
+      showFullBoard('allTime', slice);
     } catch (err) {
-      console.warn('leaderboard:', err);
-      status.textContent = err.message === 'nick-bad' ? t('lb.nickBad') : t('lb.error');
+      if (!form.isConnected) return;
+      submittedThisGame = false;
+      status.textContent = err.message === 'nick-bad' ? t('lb.nickBad')
+        : err.message === 'nick-invalid' ? t('lb.nickInvalid')
+        : ['game-too-fast', 'rate-limited'].includes(err.message) ? t('lb.rateLimit', { seconds: Math.ceil((err.retryAfterMs || 10000) / 1000) }) : t('lb.error');
       btn.disabled = false;
     }
   });
@@ -2463,20 +2563,12 @@ function wireSubmit(total) {
  * это не должно задерживать переход на новый экран.
  */
 function autoSubmitGuest() {
-  if (!LB.enabled() || submittedThisGame) return;
-  if (!game.results || game.results.length !== ROUNDS) return;
+  const id = game.rankedId;
+  if (!id || submittedThisGame || game.totalScore <= 0 || game.results.length !== ROUNDS) return;
   submittedThisGame = true;
-  LB.submitScore({
-    nick: '',
-    score: game.totalScore,
-    rounds: game.results.map((r) => ({
-      level: r.level, step: r.stepIndex + 1, points: r.total, solved: r.solved,
-    })),
-    slice: game.sliceKey,
-    sessionHash: game.sessionId,
-  })
-    .then((res) => toast(res?.nick ? `${t('lb.guestSent')}: ${res.nick}` : t('lb.guestSent')))
-    .catch(() => { submittedThisGame = false; });
+  LB.submitScore(id, '', game.results.map((round) => round.proof))
+    .then((res) => toast(`${t('lb.guestSent')}: ${res.nick}`))
+    .catch(() => { if (game.rankedId === id) submittedThisGame = false; });
 }
 
 /**
@@ -2487,7 +2579,7 @@ function autoSubmitGuest() {
  * адресной строке. Показываем ровно один раз за сессию; отказ уважаем.
  */
 function armSignPrompt() {
-  if (signPromptShown || submittedThisGame) return;
+  if (!game.rankedId || signPromptShown || submittedThisGame) return;
 
   const onLeave = (e) => {
     if (e.clientY > 8) return;
@@ -2617,16 +2709,18 @@ function renderRuntimeError() {
 
 /* ================================================================== */
 
-if (new URLSearchParams(location.search).has('debug')) window.__OLENSIZ_DEBUG = true;
+const localDebug = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
+if (localDebug && new URLSearchParams(location.search).has('debug')) window.__OLENSIZ_DEBUG = true;
 
 boot();
 
-// Небольшая поверхность для ручной проверки и e2e-скрипта.
-window.__olensiz = {
-  get game() { return game; },
-  get catalog() { return catalog; },
-  audio,
-  get pulse() { return pulse; },
-  buildGrid: () => buildGrid(game.results),
-  savedLocale, otherLocale, localeShort, stepCount,
-};
+if (localDebug) {
+  window.__olensiz = {
+    get game() { return game; },
+    get catalog() { return catalog; },
+    audio,
+    get pulse() { return pulse; },
+    buildGrid: () => buildGrid(game.results),
+    savedLocale, otherLocale, localeShort, stepCount,
+  };
+}

@@ -11,6 +11,7 @@
  * латиница ↔ кириллица.
  */
 
+import { DEFAULT_LEVEL_TIERS, levelPool, trackMatches } from './catalog-filter.js';
 import { CONFIG } from './config.js';
 import { norm, foldKey, tightKey, skeleton, levenshtein, trigramSim } from './normalize.js';
 import { ROUNDS } from './scoring.js';
@@ -105,9 +106,7 @@ export const PICK_SPARE = 3;
 export class Catalog {
   constructor(payload) {
     this.meta = payload;
-    this.levelTiers = payload.levelTiers || {
-      1: [1], 2: [1, 2], 3: [2, 3], 4: [3, 4], 5: [4, 5],
-    };
+    this.levelTiers = payload.levelTiers || DEFAULT_LEVEL_TIERS;
     // Экспертный режим подмешивает тир 5 и андеграунд в верхние уровни.
     this.levelTiersExpert = payload.levelTiersExpert || this.levelTiers;
     /** Категории, которые вообще показываются игроку (порог из сборщика). */
@@ -165,40 +164,15 @@ export class Catalog {
    * то, что на ней написано.
    */
   matches(track, filters) {
-    if (filters.age === 'family' && track.age !== 'family') return false;
-    if (filters.age === '18plus' && track.age !== '18plus') return false;
-    if (filters.genres && filters.genres.length) {
-      const has = (track.genres || []).some((g) => filters.genres.includes(g));
-      if (!has) return false;
-    }
-    return true;
+    return trackMatches(track, filters);
   }
 
   filtered(filters = {}) {
     return this.tracks.filter((t) => this.matches(t, filters));
   }
 
-  /** Карта «уровень → тиры» для выбранного режима подачи. */
-  tiersFor(filters = {}) {
-    return filters.difficulty === 'expert' ? this.levelTiersExpert : this.levelTiers;
-  }
-
-  /**
-   * Треки, допустимые на уровне `level` при данных фильтрах.
-   *
-   * В экспертном режиме на уровнях 4–5 к тирам добавляется андеграунд
-   * независимо от тира: это ровно то «подмешивание», которого требует блок B1,
-   * и оно делает верхние раунды по-настоящему трудными.
-   */
   poolForLevel(level, filters = {}) {
-    const map = this.tiersFor(filters);
-    const tiers = map[level] || map[String(level)] || [];
-    const mixUnderground = filters.difficulty === 'expert' && level >= 4;
-    return this.tracks.filter((t) => {
-      if (!this.matches(t, filters)) return false;
-      if (tiers.includes(t.tier)) return true;
-      return mixUnderground && (t.genres || []).includes('underground');
-    });
+    return levelPool(this.tracks, this, level, filters);
   }
 
   /**
